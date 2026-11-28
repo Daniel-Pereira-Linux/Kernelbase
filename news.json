@@ -1,5 +1,32 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances",
+    "title_pt": "SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances",
+    "summary_en": "No area of the Linux kernel is immune these days from seeing bug reports and patches driven by AI/LLMs. One of the latest areas seeing a lot of patches flowing out has been the SquashFS read-only file-system code...",
+    "summary_pt": "No area of the Linux kernel is immune these days from seeing bug reports and patches driven by AI/LLMs. One of the latest areas seeing a lot of patches flowing out has been the SquashFS read-only file-system code...",
+    "link": "https://www.phoronix.com/news/SquashFS-AI-Patches",
+    "date": "Sat, 28 Nov 2026 16:35:02 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "FreeBSD 15.2-RC1 Brings Last Minute Fixes",
+    "title_pt": "FreeBSD 15.2-RC1 Brings Last Minute Fixes",
+    "summary_en": "If all goes well the FreeBSD 15.2 stable release should be out on 8 December while today marks the last planned test release...",
+    "summary_pt": "If all goes well the FreeBSD 15.2 stable release should be out on 8 December while today marks the last planned test release...",
+    "link": "https://www.phoronix.com/news/FreeBSD-15.2-RC1",
+    "date": "Sat, 28 Nov 2026 15:14:04 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Nouveau Driver Seeing Video Acceleration Fixes For Old NVIDIA GPUs",
+    "title_pt": "Nouveau Driver Seeing Video Acceleration Fixes For Old NVIDIA GPUs",
+    "summary_en": "The open-source Nouveau Linux driver has fixes pending for addressing video acceleration shortcomings that have existed on this open-source driver for graphics cards approaching two decades old...",
+    "summary_pt": "The open-source Nouveau Linux driver has fixes pending for addressing video acceleration shortcomings that have existed on this open-source driver for graphics cards approaching two decades old...",
+    "link": "https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video",
+    "date": "Sat, 28 Nov 2026 14:11:01 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "NixOS 26.11 “Zokor” Released with GNOME 51, KDE Plasma 6.8, and Linux 7.3",
     "title_pt": "NixOS 26.11 “Zokor” Released with GNOME 51, KDE Plasma 6.8, and Linux 7.3",
