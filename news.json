@@ -1,5 +1,68 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "NixOS 26.11 “Zokor” Released with GNOME 51, KDE Plasma 6.8, and Linux 7.3",
+    "title_pt": "NixOS 26.11 “Zokor” Released with GNOME 51, KDE Plasma 6.8, and Linux 7.3",
+    "summary_en": "NixOS 26.11 independent distribution is now available for download with Linux 6.18 LTS and Linux 7.3 kernels, GNOME 51 and KDE Plasma 6.8 desktops, and other changes. \n The post  NixOS 26.11 “Zokor” Released with GNOME 51, KDE Plasma 6.8, and Linux 7.3  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "NixOS 26.11 independent distribution is now available for download with Linux 6.18 LTS and Linux 7.3 kernels, GNOME 51 and KDE Plasma 6.8 desktops, and other changes. \n The post  NixOS 26.11 “Zokor” Released with GNOME 51, KDE Plasma 6.8, and Linux 7.3  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/nixos-26-11-zokor-released-with-gnome-51-kde-plasma-6-8-and-linux-7-3",
+    "date": "Sat, 28 Nov 2026 15:40:53 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Debian 14 “Forky” Now Runs on the Steam Deck with Most Hardware Working",
+    "title_pt": "Debian 14 “Forky” Now Runs on the Steam Deck with Most Hardware Working",
+    "summary_en": "Debian 14 \"Forky\" is running on the Steam Deck handheld gaming PC after an effort led by YouTuber Jerko Cilas and Debian maintainer Aryan Karamtoth. \n The post  Debian 14 “Forky” Now Runs on the Steam Deck with Most Hardware Working  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Debian 14 \"Forky\" is running on the Steam Deck handheld gaming PC after an effort led by YouTuber Jerko Cilas and Debian maintainer Aryan Karamtoth. \n The post  Debian 14 “Forky” Now Runs on the Steam Deck with Most Hardware Working  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/debian-14-forky-now-runs-on-the-steam-deck-with-most-hardware-working",
+    "date": "Sat, 28 Nov 2026 10:21:12 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Armbian Now Offering \"Agentic Desktop\" Version With Hyprland",
+    "title_pt": "Armbian Now Offering \"Agentic Desktop\" Version With Hyprland",
+    "summary_en": "Armbian, the Linux distribution based on Debian and known for working with a wide variety of ARM single board computers, is the latest distro joining the \"agentic desktop\" space. Armbian Hyprland was announced today as its new agentic desktop variant...",
+    "summary_pt": "Armbian, the Linux distribution based on Debian and known for working with a wide variety of ARM single board computers, is the latest distro joining the \"agentic desktop\" space. Armbian Hyprland was announced today as its new agentic desktop variant...",
+    "link": "https://www.phoronix.com/news/Armbian-Agentic-Desktop",
+    "date": "Sat, 28 Nov 2026 10:44:06 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Wine-Staging 11.23 Released With Fix For Steam",
+    "title_pt": "Wine-Staging 11.23 Released With Fix For Steam",
+    "summary_en": "Building off yesterday's release of Wine 11.23 is now Wine-Staging 11.23 with a total of 272 patches over the upstream codebase...",
+    "summary_pt": "Building off yesterday's release of Wine 11.23 is now Wine-Staging 11.23 with a total of 272 patches over the upstream codebase...",
+    "link": "https://www.phoronix.com/news/Wine-Staging-11.23",
+    "date": "Sat, 28 Nov 2026 08:20:58 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Intel Contributes oneVPL AI Super Resolution Integration To FFmpeg",
+    "title_pt": "Intel Contributes oneVPL AI Super Resolution Integration To FFmpeg",
+    "summary_en": "Intel contributed a new video filter to the upstream FFmpeg library for supporting oneVPL AI Super Resolution for video upscaling on modern Intel graphics hardware...",
+    "summary_pt": "Intel contributed a new video filter to the upstream FFmpeg library for supporting oneVPL AI Super Resolution for video upscaling on modern Intel graphics hardware...",
+    "link": "https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution",
+    "date": "Sat, 28 Nov 2026 06:35:39 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AI & Reverse Engineering Lead To New Linux Driver For Microsoft's ReFS",
+    "title_pt": "AI & Reverse Engineering Lead To New Linux Driver For Microsoft's ReFS",
+    "summary_en": "While Microsoft's Resilient File System (ReFS) has been around since Windows Server 2012, more than a decade later there is no widespread support for this NTFS successor on Linux. There is though a new ReFS driver for Linux that's recently begun working in read-only capacity thanks to reverse engineering and the help of Anthropic's Claude Code...",
+    "summary_pt": "While Microsoft's Resilient File System (ReFS) has been around since Windows Server 2012, more than a decade later there is no widespread support for this NTFS successor on Linux. There is though a new ReFS driver for Linux that's recently begun working in read-only capacity thanks to reverse engineering and the help of Anthropic's Claude Code...",
+    "link": "https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026",
+    "date": "Sat, 28 Nov 2026 06:20:34 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "KDE Plasma 6.9 Lands More Improvements Ahead Of The Holidays",
+    "title_pt": "KDE Plasma 6.9 Lands More Improvements Ahead Of The Holidays",
+    "summary_en": "Even with various end of year holidays approaching, development work on the KDE Plasma 6.9 desktop hasn't been slowing down. More features and other improvements continued to land this week for Plasma 6.9...",
+    "summary_pt": "Even with various end of year holidays approaching, development work on the KDE Plasma 6.9 desktop hasn't been slowing down. More features and other improvements continued to land this week for Plasma 6.9...",
+    "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-End-November",
+    "date": "Sat, 28 Nov 2026 05:54:07 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64",
     "title_pt": "Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64",
