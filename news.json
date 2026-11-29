@@ -1,5 +1,68 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "Marknote 1.7 WYSIWYG Note-Taking App Brings a Revamped Rich Text Editor",
+    "title_pt": "Marknote 1.7 WYSIWYG Note-Taking App Brings a Revamped Rich Text Editor",
+    "summary_en": "Marknote 1.7 open-source WYSIWYG note-taking application is now available for download with a revamped rich text editor, improvements to tables and code blocks, and more. \n The post  Marknote 1.7 WYSIWYG Note-Taking App Brings a Revamped Rich Text Editor  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Marknote 1.7 open-source WYSIWYG note-taking application is now available for download with a revamped rich text editor, improvements to tables and code blocks, and more. \n The post  Marknote 1.7 WYSIWYG Note-Taking App Brings a Revamped Rich Text Editor  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/marknote-1-7-wysiwyg-note-taking-app-brings-a-revamped-rich-text-editor",
+    "date": "Sun, 29 Nov 2026 17:14:07 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "9to5Linux Weekly Roundup: November 29th, 2026",
+    "title_pt": "9to5Linux Weekly Roundup: November 29th, 2026",
+    "summary_en": "9to5Linux Weekly Roundup for November 29th 2026, brings news about Pop!_OS 26.04 LTS, Firefox 161, CachyOS's November ISO, digiKam 9.2, KaOS 2026.11, PipeWire 1.6.12, Clonezilla Live 3.3.5, DXVK 3.2, NixOS 26.11, Proton 11.0-3, Peppermint OS Void, Qt Creator 21, IPFire 2.29 Core Update 206, Thunderbird 161, Lutris 0.5.23, qBittorrent 5.3.1, and more. \n The post  9to5Linux Weekly Roundup: Novemb...",
+    "summary_pt": "9to5Linux Weekly Roundup for November 29th 2026, brings news about Pop!_OS 26.04 LTS, Firefox 161, CachyOS's November ISO, digiKam 9.2, KaOS 2026.11, PipeWire 1.6.12, Clonezilla Live 3.3.5, DXVK 3.2, NixOS 26.11, Proton 11.0-3, Peppermint OS Void, Qt Creator 21, IPFire 2.29 Core Update 206, Thunderbird 161, Lutris 0.5.23, qBittorrent 5.3.1, and more. \n The post  9to5Linux Weekly Roundup: Novemb...",
+    "link": "https://9to5linux.com/9to5linux-weekly-roundup-november-29th-2026",
+    "date": "Sun, 29 Nov 2026 15:59:26 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.4's I/O Performance Gains Shown On The System76 Thelio Prime",
+    "title_pt": "Linux 7.4's I/O Performance Gains Shown On The System76 Thelio Prime",
+    "summary_en": "With the recently redesigned System76 Thelio Prime AMD-powered SFF PC, I ran some benchmarks exploring the performance of the upcoming Linux 7.4 kernel on this Linux desktop computer...",
+    "summary_pt": "With the recently redesigned System76 Thelio Prime AMD-powered SFF PC, I ran some benchmarks exploring the performance of the upcoming Linux 7.4 kernel on this Linux desktop computer...",
+    "link": "https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime",
+    "date": "Sun, 29 Nov 2026 11:30:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD Releases GAIA 0.27 With gaiacpp Lightweight Alternative To Python Code",
+    "title_pt": "AMD Releases GAIA 0.27 With gaiacpp Lightweight Alternative To Python Code",
+    "summary_en": "AMD released GAIA 0.27 this weekend as the newest version of their \"Generative AI is Awesome\" project for building AI agents on your PC whether it's Windows, Linux, or macOS...",
+    "summary_pt": "AMD released GAIA 0.27 this weekend as the newest version of their \"Generative AI is Awesome\" project for building AI agents on your PC whether it's Windows, Linux, or macOS...",
+    "link": "https://www.phoronix.com/news/AMD-GAIA-0.27",
+    "date": "Sun, 29 Nov 2026 09:51:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AI Fueled Fork Of Haiku OS Working On Vulkan Support",
+    "title_pt": "AI Fueled Fork Of Haiku OS Working On Vulkan Support",
+    "summary_en": "RenkuOS was forked from the BeOS-inspired Haiku operating system in September. Renku is leveraging AI for speeding up development of this operating system and expanding the range of hardware supported, etc. It's now working on improved Vulkan support among other activities...",
+    "summary_pt": "RenkuOS was forked from the BeOS-inspired Haiku operating system in September. Renku is leveraging AI for speeding up development of this operating system and expanding the range of hardware supported, etc. It's now working on improved Vulkan support among other activities...",
+    "link": "https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan",
+    "date": "Sun, 29 Nov 2026 06:31:19 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Snapdragon X2 Elite USB4 Router Firmware Upstreamed To linux-firmware.git",
+    "title_pt": "Snapdragon X2 Elite USB4 Router Firmware Upstreamed To linux-firmware.git",
+    "summary_en": "Upstreamed today to linux-firmware.git is the initial USB4 router firmware for the Qualcomm Snapdragon X2 Elite \"Glymur\" USB4 router firmware...",
+    "summary_pt": "Upstreamed today to linux-firmware.git is the initial USB4 router firmware for the Qualcomm Snapdragon X2 Elite \"Glymur\" USB4 router firmware...",
+    "link": "https://www.phoronix.com/news/Snapdragon-X2E-USB4-Firmware",
+    "date": "Sun, 29 Nov 2026 06:18:30 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "digiKam 9.2 Released With Natural Language Search",
+    "title_pt": "digiKam 9.2 Released With Natural Language Search",
+    "summary_en": "For those using the KDE/Qt-aligned digiKam photo manager/editor, digiKam 9.2 is out today as the project's latest feature release...",
+    "summary_pt": "For those using the KDE/Qt-aligned digiKam photo manager/editor, digiKam 9.2 is out today as the project's latest feature release...",
+    "link": "https://www.phoronix.com/news/digiKam-9.2-Released",
+    "date": "Sun, 29 Nov 2026 06:08:58 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances",
     "title_pt": "SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances",
