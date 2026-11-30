@@ -1,5 +1,41 @@
 [
   {
+    "source": "LWN",
+    "title_en": "Kernel prepatch 7.4-rc5",
+    "title_pt": "Kernel prepatch 7.4-rc5",
+    "summary_en": "The  7.4-rc5  kernel prepatch is out for\ntesting.\n \n \n\tA little bit of everything, in other words. Or, to put it more\n\taccurately, not so much \"little\" bit. Nothing looks particularly\n\tstrange - there's a *lot* if small fixes for error paths\n\tetc. Things those LLM's are so good at catching, and that seldom\n\ttriggers in reality... But when it triggers, it's oh-so-good to get\n\tit right...\n \n\tPlea...",
+    "summary_pt": "The  7.4-rc5  kernel prepatch is out for\ntesting.\n \n \n\tA little bit of everything, in other words. Or, to put it more\n\taccurately, not so much \"little\" bit. Nothing looks particularly\n\tstrange - there's a *lot* if small fixes for error paths\n\tetc. Things those LLM's are so good at catching, and that seldom\n\ttriggers in reality... But when it triggers, it's oh-so-good to get\n\tit right...\n \n\tPlea...",
+    "link": "https://lwn.net/Articles/1110302/",
+    "date": "Sun, 29 Nov 2026 23:44:31 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.4-rc5 Released: \"Another Huge RC\" With All The AI Activity",
+    "title_pt": "Linux 7.4-rc5 Released: \"Another Huge RC\" With All The AI Activity",
+    "summary_en": "Linux 7.4-rc5 is now available and the stable Linux 7.4 kernel release will hopefully be out in three weeks...",
+    "summary_pt": "Linux 7.4-rc5 is now available and the stable Linux 7.4 kernel release will hopefully be out in three weeks...",
+    "link": "https://www.phoronix.com/news/Linux-7.4-rc5-Released",
+    "date": "Sun, 29 Nov 2026 17:38:25 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux Overhauls Documentation For Reporting Kernel Security Bugs",
+    "title_pt": "Linux Overhauls Documentation For Reporting Kernel Security Bugs",
+    "summary_en": "Merged minutes ago ahead of the Linux 7.4-rc5 release due out later today is an overhaul to the documentation on reporting kernel security bugs...",
+    "summary_pt": "Merged minutes ago ahead of the Linux 7.4-rc5 release due out later today is an overhaul to the documentation on reporting kernel security bugs...",
+    "link": "https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc",
+    "date": "Sun, 29 Nov 2026 16:02:56 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AI Generated, Reverse Engineered NVDRIVER v0.1 Released With Lofty Goals",
+    "title_pt": "AI Generated, Reverse Engineered NVDRIVER v0.1 Released With Lofty Goals",
+    "summary_en": "In addition to the official NVIDIA Linux graphics driver stack that is with modern open-source kernel modules and the rest of the stack proprietary, the upstream but featured limited Nouveau kernel driver, and the in-development but not yet complete Rust-written Nova driver, there is now yet another NVIDIA Linux driver option... NVDRIVER is reverse engineered with the help of AI and Rust-based ...",
+    "summary_pt": "In addition to the official NVIDIA Linux graphics driver stack that is with modern open-source kernel modules and the rest of the stack proprietary, the upstream but featured limited Nouveau kernel driver, and the in-development but not yet complete Rust-written Nova driver, there is now yet another NVIDIA Linux driver option... NVDRIVER is reverse engineered with the help of AI and Rust-based ...",
+    "link": "https://www.phoronix.com/news/NVDRIVER-0.1",
+    "date": "Sun, 29 Nov 2026 12:58:10 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "Marknote 1.7 WYSIWYG Note-Taking App Brings a Revamped Rich Text Editor",
     "title_pt": "Marknote 1.7 WYSIWYG Note-Taking App Brings a Revamped Rich Text Editor",
