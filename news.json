@@ -1,5 +1,59 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "4MLinux 53.0 Released with Mesa 26.1, 4MLinux Firewall Improvements, and More",
+    "title_pt": "4MLinux 53.0 Released with Mesa 26.1, 4MLinux Firewall Improvements, and More",
+    "summary_en": "4MLinux 53.0 distribution is now available for download with improved support for legacy Intel graphics cards, an improved 4MLinux Firewall, and updated components. \n The post  4MLinux 53.0 Released with Mesa 26.1, 4MLinux Firewall Improvements, and More  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "4MLinux 53.0 distribution is now available for download with improved support for legacy Intel graphics cards, an improved 4MLinux Firewall, and updated components. \n The post  4MLinux 53.0 Released with Mesa 26.1, 4MLinux Firewall Improvements, and More  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/4mlinux-53-0-released-with-mesa-26-1-4mlinux-firewall-improvements-and-more",
+    "date": "Mon, 30 Nov 2026 10:24:39 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "openSUSE 2026 board election results",
+    "title_pt": "openSUSE 2026 board election results",
+    "summary_en": "The openSUSE Project has  announced\nthe results  of its recent board election. There were five candidates for\nthree open seats; the winners are Ihno Krumreich, Jeff Mahoney, and Martin\nPluskal. 548 members of the openSUSE Project were eligible to vote, and a total\nof 268 voted for a turnout of 48.9%. \n \n If you like digging through the past, the full election history, including\ntoday's results,...",
+    "summary_pt": "The openSUSE Project has  announced\nthe results  of its recent board election. There were five candidates for\nthree open seats; the winners are Ihno Krumreich, Jeff Mahoney, and Martin\nPluskal. 548 members of the openSUSE Project were eligible to vote, and a total\nof 268 voted for a turnout of 48.9%. \n \n If you like digging through the past, the full election history, including\ntoday's results,...",
+    "link": "https://lwn.net/Articles/1110329/",
+    "date": "Mon, 30 Nov 2026 13:30:24 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "FreeRDP 3.34 Adds Experimental AV2 & HEVC Codec Support",
+    "title_pt": "FreeRDP 3.34 Adds Experimental AV2 & HEVC Codec Support",
+    "summary_en": "FreeRDP 3.34 is out today as a major update to this open-source Remote Desktop Protocol (RDP) implementation that works across platforms with both client and server functionality...",
+    "summary_pt": "FreeRDP 3.34 is out today as a major update to this open-source Remote Desktop Protocol (RDP) implementation that works across platforms with both client and server functionality...",
+    "link": "https://www.phoronix.com/news/FreeRDP-3.34-Released",
+    "date": "Mon, 30 Nov 2026 07:57:46 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 To Introduce \"slab_tiny\" Boot Option For Systems With Extremely Limited RAM",
+    "title_pt": "Linux 7.5 To Introduce \"slab_tiny\" Boot Option For Systems With Extremely Limited RAM",
+    "summary_en": "A few months back the \"slub_tiny\" boot option was proposed for systems with very limited amounts of RAM as an alternative to the existing CONFIG_SLUB_TINY Kconfig build option. That feature is now expected to be submitted for the upcoming Linux 7.5 kernel cycle...",
+    "summary_pt": "A few months back the \"slub_tiny\" boot option was proposed for systems with very limited amounts of RAM as an alternative to the existing CONFIG_SLUB_TINY Kconfig build option. That feature is now expected to be submitted for the upcoming Linux 7.5 kernel cycle...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Slab-Tiny",
+    "date": "Mon, 30 Nov 2026 06:23:42 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux Patches Bring Up The Razer Edge Handheld Gaming Console",
+    "title_pt": "Linux Patches Bring Up The Razer Edge Handheld Gaming Console",
+    "summary_en": "The Razer Edge is an Android-based handheld gaming console released by the gaming company backed in 2023. Razer Edge shipped with Android while now there are patches pending for the mainline Linux kernel to open it up to new Linux uses...",
+    "summary_pt": "The Razer Edge is an Android-based handheld gaming console released by the gaming company backed in 2023. Razer Edge shipped with Android while now there are patches pending for the mainline Linux kernel to open it up to new Linux uses...",
+    "link": "https://www.phoronix.com/news/Razer-Edge-Linux-Patches",
+    "date": "Mon, 30 Nov 2026 06:09:10 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "LLVM/Clang Lands Missed Optimization For Old AMD Bulldozer CPUs",
+    "title_pt": "LLVM/Clang Lands Missed Optimization For Old AMD Bulldozer CPUs",
+    "summary_en": "It's taken until now to uncover and fix a missed optimization within the LLVM/Clang compiler codebase for targeting the AMD Bulldozer processors that go back 15 years. With the latest Clang code will be improved multi-threaded performance on AMD Bulldozer systems...",
+    "summary_pt": "It's taken until now to uncover and fix a missed optimization within the LLVM/Clang compiler codebase for targeting the AMD Bulldozer processors that go back 15 years. With the latest Clang code will be improved multi-threaded performance on AMD Bulldozer systems...",
+    "link": "https://www.phoronix.com/news/LLVM-Clang-Missed-Bulldozer-Opt",
+    "date": "Mon, 30 Nov 2026 05:54:03 -0500"
+  },
+  {
     "source": "LWN",
     "title_en": "Kernel prepatch 7.4-rc5",
     "title_pt": "Kernel prepatch 7.4-rc5",
