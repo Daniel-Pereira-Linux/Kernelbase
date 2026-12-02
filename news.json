@@ -1,6 +1,195 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "COSMIC 1.12 Desktop Environment Released with COSMIC Theme Constellations",
+    "title_pt": "COSMIC 1.12 Desktop Environment Released with COSMIC Theme Constellations",
+    "summary_en": "COSMIC 1.12 desktop environment is now available with built-in themes bundled with wallpaper, colors, icons, and fonts, for both dark and light modes. \n The post  COSMIC 1.12 Desktop Environment Released with COSMIC Theme Constellations  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "COSMIC 1.12 desktop environment is now available with built-in themes bundled with wallpaper, colors, icons, and fonts, for both dark and light modes. \n The post  COSMIC 1.12 Desktop Environment Released with COSMIC Theme Constellations  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/cosmic-1-12-desktop-environment-released-with-cosmic-theme-constellations",
+    "date": "Tue, 01 Dec 2026 16:49:08 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "OpenSSL 4.1.1 Is Out as a Security Patch Release Addressing 16 Vulnerabilities",
+    "title_pt": "OpenSSL 4.1.1 Is Out as a Security Patch Release Addressing 16 Vulnerabilities",
+    "summary_en": "OpenSSL 4.1.1 open-source TLS/SSL and crypto library is now available for download with various security patches and bug fixes. \n The post  OpenSSL 4.1.1 Is Out as a Security Patch Release Addressing 16 Vulnerabilities  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "OpenSSL 4.1.1 open-source TLS/SSL and crypto library is now available for download with various security patches and bug fixes. \n The post  OpenSSL 4.1.1 Is Out as a Security Patch Release Addressing 16 Vulnerabilities  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/openssl-4-1-1-is-out-as-a-security-patch-release-addressing-16-vulnerabilities",
+    "date": "Tue, 01 Dec 2026 14:39:03 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "KDE Plasma 6.8.4 Improves Support for HDR Games, Intel GPUs, and More",
+    "title_pt": "KDE Plasma 6.8.4 Improves Support for HDR Games, Intel GPUs, and More",
+    "summary_en": "KDE Plasma 6.8.4 is now available as the fourth maintenance update to the latest KDE Plasma 6.8 desktop environment series with various UI improvements and more bug fixes. \n The post  KDE Plasma 6.8.4 Improves Support for HDR Games, Intel GPUs, and More  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "KDE Plasma 6.8.4 is now available as the fourth maintenance update to the latest KDE Plasma 6.8 desktop environment series with various UI improvements and more bug fixes. \n The post  KDE Plasma 6.8.4 Improves Support for HDR Games, Intel GPUs, and More  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/kde-plasma-6-8-4-improves-support-for-hdr-games-intel-gpus-and-more",
+    "date": "Tue, 01 Dec 2026 09:54:35 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life",
+    "title_pt": "The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life",
+    "summary_en": "Linux 5.10 and 5.15 kernels reached end of life and all users are now recommended to upgrade their systems to a newer Linux kernel in the 6.x series as soon as possible. \n The post  The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Linux 5.10 and 5.15 kernels reached end of life and all users are now recommended to upgrade their systems to a newer Linux kernel in the 6.x series as soon as possible. \n The post  The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/the-last-supported-kernels-of-the-linux-5-x-series-have-reached-end-of-life",
+    "date": "Tue, 01 Dec 2026 08:21:26 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Slax Linux 2026.12 Released with Saved States, Slax Status Indicator",
+    "title_pt": "Slax Linux 2026.12 Released with Saved States, Slax Status Indicator",
+    "summary_en": "Slax Linux 2026.12 portable Linux distribution based on Debian is now available for download with support for saved states, new Slax Status indicator, and more. \n The post  Slax Linux 2026.12 Released with Saved States, Slax Status Indicator  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Slax Linux 2026.12 portable Linux distribution based on Debian is now available for download with support for saved states, new Slax Status indicator, and more. \n The post  Slax Linux 2026.12 Released with Saved States, Slax Status Indicator  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/slax-linux-2026-12-released-with-saved-states-slax-status-indicator",
+    "date": "Tue, 01 Dec 2026 07:40:23 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] Asymmetric cryptography is feeling the squeeze",
+    "title_pt": "[$] Asymmetric cryptography is feeling the squeeze",
+    "summary_en": "Asymmetric cryptography depends on having problems that are easy to solve if some\nprivate information is known, and hard to solve otherwise. What exactly \"easy\" and\n\"hard\" mean in this context may need some rethinking, however, following recent\nmathematical discoveries.\nInteger factorization (which\n \nRSA  encryption relies on)\n \nhas been discovered to be easier  than previously thought.\nResearc...",
+    "summary_pt": "Asymmetric cryptography depends on having problems that are easy to solve if some\nprivate information is known, and hard to solve otherwise. What exactly \"easy\" and\n\"hard\" mean in this context may need some rethinking, however, following recent\nmathematical discoveries.\nInteger factorization (which\n \nRSA  encryption relies on)\n \nhas been discovered to be easier  than previously thought.\nResearc...",
+    "link": "https://lwn.net/Articles/1110270/",
+    "date": "Tue, 01 Dec 2026 14:03:14 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Tuesday",
+    "title_pt": "Security updates for Tuesday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat),  Debian  (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, libreoffice, opensaml, pdns, poetry, shibboleth-sp, and wordpress),  Fedora  (coturn, mariadb12.3, perl-JSON-XS, perl-libnet, perl-Mail-...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat),  Debian  (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, libreoffice, opensaml, pdns, poetry, shibboleth-sp, and wordpress),  Fedora  (coturn, mariadb12.3, perl-JSON-XS, perl-libnet, perl-Mail-...",
+    "link": "https://lwn.net/Articles/1110805/",
+    "date": "Tue, 01 Dec 2026 13:29:04 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Final 5.x stable kernels",
+    "title_pt": "Final 5.x stable kernels",
+    "summary_en": "Greg Kroah-Hartman has announced the release of the  5.15.227  and  5.10.276  kernels. These are the last releases for\nthe 5.15.x and 5.10.x series, they are now at their end of life. Users are\nadvised to move to a newer kernel series.\n \nIn fact, they are  strongly\nadvised  to do so:\n \n \n\tFor some \"proof\" for why no one should be using these trees anymore, as\n\tof this moment in time, the last 5...",
+    "summary_pt": "Greg Kroah-Hartman has announced the release of the  5.15.227  and  5.10.276  kernels. These are the last releases for\nthe 5.15.x and 5.10.x series, they are now at their end of life. Users are\nadvised to move to a newer kernel series.\n \nIn fact, they are  strongly\nadvised  to do so:\n \n \n\tFor some \"proof\" for why no one should be using these trees anymore, as\n\tof this moment in time, the last 5...",
+    "link": "https://lwn.net/Articles/1110634/",
+    "date": "Tue, 01 Dec 2026 13:25:49 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Steam On Linux Use Back Above 4% During November 2026",
+    "title_pt": "Steam On Linux Use Back Above 4% During November 2026",
+    "summary_en": "Steam on Linux during October 2026 was just under 4% after hovering around the 3% range the past number of months. The Steam Survey results for November 2026 were published tonight and Linux has returned back above 4%...",
+    "summary_pt": "Steam on Linux during October 2026 was just under 4% after hovering around the 3% range the past number of months. The Steam Survey results for November 2026 were published tonight and Linux has returned back above 4%...",
+    "link": "https://www.phoronix.com/news/Steam-Survey-November-2026",
+    "date": "Tue, 01 Dec 2026 20:21:57 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "NVIDIA 620.85.02 Linux Driver Brings More \"Minor Bug Fixes & Improvements\"",
+    "title_pt": "NVIDIA 620.85.02 Linux Driver Brings More \"Minor Bug Fixes & Improvements\"",
+    "summary_en": "NVIDIA is out today with their newest stable bug-fix release for their latest NVIDIA R620 Linux driver release branch...",
+    "summary_pt": "NVIDIA is out today with their newest stable bug-fix release for their latest NVIDIA R620 Linux driver release branch...",
+    "link": "https://www.phoronix.com/news/NVIDIA-620.85.02-Linux",
+    "date": "Tue, 01 Dec 2026 20:15:30 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Debian Expands Its AI Inference Portal",
+    "title_pt": "Debian Expands Its AI Inference Portal",
+    "summary_en": "Back in September the Debian Inference Portal was announced for providing free AI/LLM inferencing to registered Debian developers. The Debian Inference Portal is now expanded with another sponsor onboard to offer additional inference capacity to Debian developers and maintainers...",
+    "summary_pt": "Back in September the Debian Inference Portal was announced for providing free AI/LLM inferencing to registered Debian developers. The Debian Inference Portal is now expanded with another sponsor onboard to offer additional inference capacity to Debian developers and maintainers...",
+    "link": "https://www.phoronix.com/news/Debian-Expands-Inference-Portal",
+    "date": "Tue, 01 Dec 2026 16:43:04 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "KDE Linux Improves Its /etc Handling",
+    "title_pt": "KDE Linux Improves Its /etc Handling",
+    "summary_en": "KDE Linux as the in-house distribution of the KDE project has overhauled its /etc so now it should be more robust...",
+    "summary_pt": "KDE Linux as the in-house distribution of the KDE project has overhauled its /etc so now it should be more robust...",
+    "link": "https://www.phoronix.com/news/KDE-Linux-Improves-etc",
+    "date": "Tue, 01 Dec 2026 14:21:02 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "COSMIC Epoch 1.12 Released With Theme Bundles, Other Improvements",
+    "title_pt": "COSMIC Epoch 1.12 Released With Theme Bundles, Other Improvements",
+    "summary_en": "Following the recent release of Pop!_OS 26.04 LTS and a delay due to the US Thanksgiving holiday, COSMIC Epoch 1.12 is now available for this Rust-based desktop environment...",
+    "summary_pt": "Following the recent release of Pop!_OS 26.04 LTS and a delay due to the US Thanksgiving holiday, COSMIC Epoch 1.12 is now available for this Rust-based desktop environment...",
+    "link": "https://www.phoronix.com/news/COSMIC-Epoch-1.12",
+    "date": "Tue, 01 Dec 2026 12:49:10 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Dell XPS 14 Performance With Omarchy vs. Ubuntu Linux",
+    "title_pt": "Dell XPS 14 Performance With Omarchy vs. Ubuntu Linux",
+    "summary_en": "In addition to Dell offering Ubuntu 26.04 LTS on their new XPS 14 laptop powered by Intel Panther Lake, new this year is Dell beginning to support the Omarchy Linux distribution on their XPS hardware with usable \"day one\" support. Given Dell's announcement from earlier this year, I decided to try out Omarchy on the XPS 14 Panther Lake laptop.",
+    "summary_pt": "In addition to Dell offering Ubuntu 26.04 LTS on their new XPS 14 laptop powered by Intel Panther Lake, new this year is Dell beginning to support the Omarchy Linux distribution on their XPS hardware with usable \"day one\" support. Given Dell's announcement from earlier this year, I decided to try out Omarchy on the XPS 14 Panther Lake laptop.",
+    "link": "https://www.phoronix.com/review/dell-xps-14-omarchy",
+    "date": "Tue, 01 Dec 2026 11:27:41 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 To Introduce An In-Kernel QUIC Implementation",
+    "title_pt": "Linux 7.5 To Introduce An In-Kernel QUIC Implementation",
+    "summary_en": "A very exciting feature addition to look forward to with the upcoming Linux 7.5 kernel cycle is the addition of a kernel implementation of QUIC as the modern transport layer network protocol designed for lower latency and greater performance over traditional TCP while also being encrypted by default...",
+    "summary_pt": "A very exciting feature addition to look forward to with the upcoming Linux 7.5 kernel cycle is the addition of a kernel implementation of QUIC as the modern transport layer network protocol designed for lower latency and greater performance over traditional TCP while also being encrypted by default...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Networking-QUIC",
+    "date": "Tue, 01 Dec 2026 09:16:40 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Ubuntu Concept ISOs Released For NVIDIA RTX Spark Systems",
+    "title_pt": "Ubuntu Concept ISOs Released For NVIDIA RTX Spark Systems",
+    "summary_en": "Similar to the Ubuntu Concept ISOs released by Canonical for getting Ubuntu Linux running well on Qualcomm Snapdragon X laptops, they have now released an Ubuntu Concept image as a specialized variant for running on NVIDIA RTX Spark systems...",
+    "summary_pt": "Similar to the Ubuntu Concept ISOs released by Canonical for getting Ubuntu Linux running well on Qualcomm Snapdragon X laptops, they have now released an Ubuntu Concept image as a specialized variant for running on NVIDIA RTX Spark systems...",
+    "link": "https://www.phoronix.com/news/Ubuntu-Concept-RTX-Spark",
+    "date": "Tue, 01 Dec 2026 09:01:17 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "NVIDIA's CUDA-Oxide 0.5 Brings Support For Provably Safe GPU Kernels",
+    "title_pt": "NVIDIA's CUDA-Oxide 0.5 Brings Support For Provably Safe GPU Kernels",
+    "summary_en": "One of the great open-source projects out of NVIDIA this year has been CUDA-Oxide as their experimental Rust to CUDA compiler. Out today is CUDA-Oxide 0.5 with preview support for provably safe GPU kernels...",
+    "summary_pt": "One of the great open-source projects out of NVIDIA this year has been CUDA-Oxide as their experimental Rust to CUDA compiler. Out today is CUDA-Oxide 0.5 with preview support for provably safe GPU kernels...",
+    "link": "https://www.phoronix.com/news/NVIDIA-CUDA-Oxide-0.5",
+    "date": "Tue, 01 Dec 2026 08:09:18 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 5.10 LTS & 5.15 LTS Kernels Reach End Of Life",
+    "title_pt": "Linux 5.10 LTS & 5.15 LTS Kernels Reach End Of Life",
+    "summary_en": "The Linux 5.10 kernel that was the Long Term Support (LTS) kernel version for 2020 and the Linux 5.15 kernel as the 2021 LTS versions are now both end-of-life...",
+    "summary_pt": "The Linux 5.10 kernel that was the Long Term Support (LTS) kernel version for 2020 and the Linux 5.15 kernel as the 2021 LTS versions are now both end-of-life...",
+    "link": "https://www.phoronix.com/news/Linux-5.10-5.15-LTS-EOL",
+    "date": "Tue, 01 Dec 2026 06:30:36 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "New AVX2 Optimizations For SHA-512 Heading To Linux 7.5",
+    "title_pt": "New AVX2 Optimizations For SHA-512 Heading To Linux 7.5",
+    "summary_en": "The libcrypto code within the kernel is set to see some more performance optimizations on Linux 7.5 for all the AMD and Intel CPUs out there supporting Advanced Vector Extensions 2 (AVX2) and focused on the SHA-512 hashing performance...",
+    "summary_pt": "The libcrypto code within the kernel is set to see some more performance optimizations on Linux 7.5 for all the AMD and Intel CPUs out there supporting Advanced Vector Extensions 2 (AVX2) and focused on the SHA-512 hashing performance...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-SHA-512-More-AVX2",
+    "date": "Tue, 01 Dec 2026 06:23:02 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux PCIe Initialization ~20% Faster At Boot With Pending Patch",
+    "title_pt": "Linux PCIe Initialization ~20% Faster At Boot With Pending Patch",
+    "summary_en": "Up to now the Linux kernel uses IO-based accesses for the first 256 bytes of configuration space with PCI Express, even when MMCONFIG is present that allows for mapping the PCIe device configuration space into memory so reads/writes can be done directly via memory accesses. The IO-based accesses are serialized while fortunately a patch is pending to use MMCONFIG to allow for faster PCIe initial...",
+    "summary_pt": "Up to now the Linux kernel uses IO-based accesses for the first 256 bytes of configuration space with PCI Express, even when MMCONFIG is present that allows for mapping the PCIe device configuration space into memory so reads/writes can be done directly via memory accesses. The IO-based accesses are serialized while fortunately a patch is pending to use MMCONFIG to allow for faster PCIe initial...",
+    "link": "https://www.phoronix.com/news/Linux-PCI-Init-Use-MMCONFIG",
+    "date": "Tue, 01 Dec 2026 06:13:01 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "KDE Plasma 6.8.4 Released With More Wayland Fixes, Few Crash Fixes",
+    "title_pt": "KDE Plasma 6.8.4 Released With More Wayland Fixes, Few Crash Fixes",
+    "summary_en": "KDE Plasma 6.8.4 is out this morning as December's bug fix update for the Plasma 6.8 desktop...",
+    "summary_pt": "KDE Plasma 6.8.4 is out this morning as December's bug fix update for the Plasma 6.8 desktop...",
+    "link": "https://www.phoronix.com/news/KDE-Plasma-6.8.4-Released",
+    "date": "Tue, 01 Dec 2026 05:58:22 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Armbian 26.11 Released with Debian Trixie Build Base, Bootable UEFI Live ISOs",
     "title_pt": "Armbian 26.11 Released with Debian Trixie Build Base, Bootable UEFI Live ISOs",
     "summary_en": "Armbian 26.11 Linux distribution based on Debian and designed for ARM devices is now available for download with support for new boards, Debian 13 base, and revamped installer. \n The post  Armbian 26.11 Released with Debian Trixie Build Base, Bootable UEFI Live ISOs  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scra...",
