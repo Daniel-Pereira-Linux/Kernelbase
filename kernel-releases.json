@@ -37,24 +37,6 @@
       "diffview": "https://git.kernel.org/stable/ds/v7.3.7/v7.3.6"
     },
     {
-      "moniker": "stable",
-      "version": "7.2.15",
-      "iseol": true,
-      "released": {
-        "timestamp": 1793537096,
-        "isodate": "2026-11-01"
-      },
-      "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.15.tar.xz",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.15.tar.sign",
-      "patch": {
-        "full": "https://cdn.kernel.org/pub/linux/kernel/v7.x/patch-7.2.15.xz",
-        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v7.x/incr/patch-7.2.14-15.xz"
-      },
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.2.15",
-      "gitweb": "https://git.kernel.org/stable/h/v7.2.15",
-      "diffview": "https://git.kernel.org/stable/ds/v7.2.15/v7.2.14"
-    },
-    {
       "moniker": "longterm",
       "version": "6.18.66",
       "iseol": false,
@@ -128,47 +110,47 @@
     },
     {
       "moniker": "longterm",
-      "version": "5.15.226",
-      "iseol": false,
+      "version": "5.15.227",
+      "iseol": true,
       "released": {
-        "timestamp": 1795417981,
-        "isodate": "2026-11-23"
+        "timestamp": 1796107537,
+        "isodate": "2026-12-01"
       },
-      "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.226.tar.xz",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.226.tar.sign",
+      "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
+      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.sign",
       "patch": {
-        "full": "https://cdn.kernel.org/pub/linux/kernel/v5.x/patch-5.15.226.xz",
-        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v5.x/incr/patch-5.15.225-226.xz"
+        "full": "https://cdn.kernel.org/pub/linux/kernel/v5.x/patch-5.15.227.xz",
+        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v5.x/incr/patch-5.15.226-227.xz"
       },
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.15.226",
-      "gitweb": "https://git.kernel.org/stable/h/v5.15.226",
-      "diffview": "https://git.kernel.org/stable/ds/v5.15.226/v5.15.225"
+      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.15.227",
+      "gitweb": "https://git.kernel.org/stable/h/v5.15.227",
+      "diffview": "https://git.kernel.org/stable/ds/v5.15.227/v5.15.226"
     },
     {
       "moniker": "longterm",
-      "version": "5.10.275",
-      "iseol": false,
+      "version": "5.10.276",
+      "iseol": true,
       "released": {
-        "timestamp": 1795417720,
-        "isodate": "2026-11-23"
+        "timestamp": 1796107410,
+        "isodate": "2026-12-01"
       },
-      "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.10.275.tar.xz",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.10.275.tar.sign",
+      "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.10.276.tar.xz",
+      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.10.276.tar.sign",
       "patch": {
-        "full": "https://cdn.kernel.org/pub/linux/kernel/v5.x/patch-5.10.275.xz",
-        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v5.x/incr/patch-5.10.274-275.xz"
+        "full": "https://cdn.kernel.org/pub/linux/kernel/v5.x/patch-5.10.276.xz",
+        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v5.x/incr/patch-5.10.275-276.xz"
       },
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.10.275",
-      "gitweb": "https://git.kernel.org/stable/h/v5.10.275",
-      "diffview": "https://git.kernel.org/stable/ds/v5.10.275/v5.10.274"
+      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.10.276",
+      "gitweb": "https://git.kernel.org/stable/h/v5.10.276",
+      "diffview": "https://git.kernel.org/stable/ds/v5.10.276/v5.10.275"
     },
     {
       "moniker": "linux-next",
-      "version": "next-20261130",
+      "version": "next-20261201",
       "iseol": false,
       "released": {
-        "timestamp": 1796066116,
-        "isodate": "2026-11-30"
+        "timestamp": 1796139120,
+        "isodate": "2026-12-01"
       },
       "source": null,
       "pgp": null,
@@ -177,7 +159,7 @@
         "incremental": null
       },
       "changelog": null,
-      "gitweb": "https://git.kernel.org/next/linux-next/h/next-20261130",
+      "gitweb": "https://git.kernel.org/next/linux-next/h/next-20261201",
       "diffview": null
     }
   ],
