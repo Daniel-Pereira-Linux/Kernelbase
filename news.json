@@ -1,6 +1,186 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "Wireshark 5.0 Open-Source Network Protocol Analyzer Is Here as a Major Update",
+    "title_pt": "Wireshark 5.0 Open-Source Network Protocol Analyzer Is Here as a Major Update",
+    "summary_en": "Wireshark 5.0 open-source network protocol analyzer is now available for download as a major update with new features and enhancements. \n The post  Wireshark 5.0 Open-Source Network Protocol Analyzer Is Here as a Major Update  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Wireshark 5.0 open-source network protocol analyzer is now available for download as a major update with new features and enhancements. \n The post  Wireshark 5.0 Open-Source Network Protocol Analyzer Is Here as a Major Update  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/wireshark-5-0-open-source-network-protocol-analyzer-is-here-as-a-major-update",
+    "date": "Thu, 03 Dec 2026 00:33:09 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Epic Games Brings Fortnite to Linux with Easy Anti-Cheat via Proton",
+    "title_pt": "Epic Games Brings Fortnite to Linux with Easy Anti-Cheat via Proton",
+    "summary_en": "Epic Games launches Fortnite on Linux with Easy Anti-Cheat via Valve's Proton compatibility layer for Steam Play, based on Wine. \n The post  Epic Games Brings Fortnite to Linux with Easy Anti-Cheat via Proton  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Epic Games launches Fortnite on Linux with Easy Anti-Cheat via Valve's Proton compatibility layer for Steam Play, based on Wine. \n The post  Epic Games Brings Fortnite to Linux with Easy Anti-Cheat via Proton  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/epic-games-brings-fortnite-to-linux-with-easy-anti-cheat-via-proton",
+    "date": "Wed, 02 Dec 2026 16:38:40 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "MocaccinoOS 26.12 Released with COSMIC 1.12, GRUB 2.16, Mesa 26.3, and More",
+    "title_pt": "MocaccinoOS 26.12 Released with COSMIC 1.12, GRUB 2.16, Mesa 26.3, and More",
+    "summary_en": "MocaccinoOS 26.12 distribution is now available for download with Linux kernel 6.18.65 LTS, KDE Plasma 6.7.6, COSMIC 1.12, Mesa 26.3.1, GRUB 2.16, and more. \n The post  MocaccinoOS 26.12 Released with COSMIC 1.12, GRUB 2.16, Mesa 26.3, and More  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "MocaccinoOS 26.12 distribution is now available for download with Linux kernel 6.18.65 LTS, KDE Plasma 6.7.6, COSMIC 1.12, Mesa 26.3.1, GRUB 2.16, and more. \n The post  MocaccinoOS 26.12 Released with COSMIC 1.12, GRUB 2.16, Mesa 26.3, and More  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/mocaccinoos-26-12-released-with-cosmic-1-12-grub-2-16-mesa-26-3-and-more",
+    "date": "Wed, 02 Dec 2026 15:25:04 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Firefox 161.0.1 Fixes Severe Memory Leak on KDE Plasma/Wayland with AMD GPUs",
+    "title_pt": "Firefox 161.0.1 Fixes Severe Memory Leak on KDE Plasma/Wayland with AMD GPUs",
+    "summary_en": "Mozilla Firefox 161.0.1 open-source web browser is now available for download with a fix for a severe system memory leak on some Linux systems using KDE Plasma on Wayland with AMD GPUs. \n The post  Firefox 161.0.1 Fixes Severe Memory Leak on KDE Plasma/Wayland with AMD GPUs  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, ...",
+    "summary_pt": "Mozilla Firefox 161.0.1 open-source web browser is now available for download with a fix for a severe system memory leak on some Linux systems using KDE Plasma on Wayland with AMD GPUs. \n The post  Firefox 161.0.1 Fixes Severe Memory Leak on KDE Plasma/Wayland with AMD GPUs  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, ...",
+    "link": "https://9to5linux.com/firefox-161-0-1-fixes-severe-memory-leak-on-kde-plasma-wayland-with-amd-gpus",
+    "date": "Wed, 02 Dec 2026 14:44:37 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Mabox Linux 26.11 Is Out with New Welcome Screen, Linux Kernel 7.3",
+    "title_pt": "Mabox Linux 26.11 Is Out with New Welcome Screen, Linux Kernel 7.3",
+    "summary_en": "Mabox Linux 26.11 is now available for download with a new welcome screen, a preconfigured package repository for ArtCraft Suite, and Linux kernel 7.3. \n The post  Mabox Linux 26.11 Is Out with New Welcome Screen, Linux Kernel 7.3  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Mabox Linux 26.11 is now available for download with a new welcome screen, a preconfigured package repository for ArtCraft Suite, and Linux kernel 7.3. \n The post  Mabox Linux 26.11 Is Out with New Welcome Screen, Linux Kernel 7.3  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/mabox-linux-26-11-is-out-with-new-welcome-screen-linux-kernel-7-3",
+    "date": "Wed, 02 Dec 2026 14:12:45 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] LWN.net Weekly Edition for December 3, 2026",
+    "title_pt": "[$] LWN.net Weekly Edition for December 3, 2026",
+    "summary_en": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : Assymetric cryptography; System-call dispatch; Tainting manual driver binding; DNF4 going away; Larger BPF programs; Agama and Tumbleweed.\n               Briefs : PHP fixes; Last 5.x kernls; CachyOS release; openSUSE election; Pop!_OS 26.04; Firefox 161.0; LLVM relicencing; Quotes; ...\n               Announcements : Newsletters, ...",
+    "summary_pt": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : Assymetric cryptography; System-call dispatch; Tainting manual driver binding; DNF4 going away; Larger BPF programs; Agama and Tumbleweed.\n               Briefs : PHP fixes; Last 5.x kernls; CachyOS release; openSUSE election; Pop!_OS 26.04; Firefox 161.0; LLVM relicencing; Quotes; ...\n               Announcements : Newsletters, ...",
+    "link": "https://lwn.net/Articles/1108400/",
+    "date": "Thu, 03 Dec 2026 00:07:35 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Mastodon 5.0 released",
+    "title_pt": "Mastodon 5.0 released",
+    "summary_en": "Version 5.0 \nof the Mastodon fediverse platform has been released. Notable changes in this\nrelease include a number of user-interface changes, moving moderation tools into\na single page, a performance fix that reduces the number of notifications sent\nto other servers when accounts are deleted, and more.",
+    "summary_pt": "Version 5.0 \nof the Mastodon fediverse platform has been released. Notable changes in this\nrelease include a number of user-interface changes, moving moderation tools into\na single page, a performance fix that reduces the number of notifications sent\nto other servers when accounts are deleted, and more.",
+    "link": "https://lwn.net/Articles/1111126/",
+    "date": "Wed, 02 Dec 2026 17:57:49 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] Hardening system-call dispatch",
+    "title_pt": "[$] Hardening system-call dispatch",
+    "summary_en": "Much of the work the kernel does is in response to system calls, each of\nwhich is identified by a unique number.  When the kernel receives a\nsystem-call request, it must map that number to a specific function to call\nwithin the kernel.  This dispatch operation, clearly, must be carefully\ndone; if dispatch goes off the rails, the integrity and security of the\nsystem will be lost in the ensuing w...",
+    "summary_pt": "Much of the work the kernel does is in response to system calls, each of\nwhich is identified by a unique number.  When the kernel receives a\nsystem-call request, it must map that number to a specific function to call\nwithin the kernel.  This dispatch operation, clearly, must be carefully\ndone; if dispatch goes off the rails, the integrity and security of the\nsystem will be lost in the ensuing w...",
+    "link": "https://lwn.net/Articles/1110591/",
+    "date": "Wed, 02 Dec 2026 15:45:19 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Wednesday",
+    "title_pt": "Security updates for Wednesday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (emacs, fence-agents, frr, gimp, gimp:2.8, git, grafana, grafana-pcp, json-glib, kernel, kernel-rt, krb5, libfontenc, libgsf, libmodulemd, maven:3.9, nodejs:22, nodejs:24, nodejs:26, perl-Net-DNS, postgresql16, postgresql:18, python-markdown, python-pyasn1, python3.9, qt6-qt5compat, resource-agents, rsyslog, sqlite, tomcat, xorg-x11-server, and x...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (emacs, fence-agents, frr, gimp, gimp:2.8, git, grafana, grafana-pcp, json-glib, kernel, kernel-rt, krb5, libfontenc, libgsf, libmodulemd, maven:3.9, nodejs:22, nodejs:24, nodejs:26, perl-Net-DNS, postgresql16, postgresql:18, python-markdown, python-pyasn1, python3.9, qt6-qt5compat, resource-agents, rsyslog, sqlite, tomcat, xorg-x11-server, and x...",
+    "link": "https://lwn.net/Articles/1111100/",
+    "date": "Wed, 02 Dec 2026 14:05:07 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "FreeBSD Receives 464k EUR To Work On UEFI Secure Boot, Improve Bhyve & More",
+    "title_pt": "FreeBSD Receives 464k EUR To Work On UEFI Secure Boot, Improve Bhyve & More",
+    "summary_en": "In recent years the FreeBSD Foundation has been receiving significant funding from Germany's Sovereign Tech Agency / Sovereign Tech Fund for improving FreeBSD infrastructure, reproducible builds, and other initiatives. They are now receiving more money to work on UEFI Secure Boot, Bhyve virtualization, and other important projects...",
+    "summary_pt": "In recent years the FreeBSD Foundation has been receiving significant funding from Germany's Sovereign Tech Agency / Sovereign Tech Fund for improving FreeBSD infrastructure, reproducible builds, and other initiatives. They are now receiving more money to work on UEFI Secure Boot, Bhyve virtualization, and other important projects...",
+    "link": "https://www.phoronix.com/news/FreeBSD-Funding-Secure-Boot",
+    "date": "Wed, 02 Dec 2026 16:50:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux Patches Finish Enabling MaxLinear Lightning Mountain - The Former Intel SoCs",
+    "title_pt": "Linux Patches Finish Enabling MaxLinear Lightning Mountain - The Former Intel SoCs",
+    "summary_en": "Back in 2019, Phoronix was first to report on a new Intel SoC codenamed \"Lightning Mountain\" appearing in Linux patches with Lightning Mountain having not been announced prior to that point. That work from 2019 confirmed Lightning Mountain being derived from their Atom Airmont cores and serving network CPU uses. MaxLinear ended up acquiring Intel's Home Gateway Platform Division in 2021 and the...",
+    "summary_pt": "Back in 2019, Phoronix was first to report on a new Intel SoC codenamed \"Lightning Mountain\" appearing in Linux patches with Lightning Mountain having not been announced prior to that point. That work from 2019 confirmed Lightning Mountain being derived from their Atom Airmont cores and serving network CPU uses. MaxLinear ended up acquiring Intel's Home Gateway Platform Division in 2021 and the...",
+    "link": "https://www.phoronix.com/news/Lightning-Mountain-Linux-Finish",
+    "date": "Wed, 02 Dec 2026 16:31:56 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Experimental HRX Loom Backend Lands In Lemonade 2026.49 For Faster AI",
+    "title_pt": "Experimental HRX Loom Backend Lands In Lemonade 2026.49 For Faster AI",
+    "summary_en": "Just released was Lemonade 2026.49 as the newest version of this AMD-backed, open-source local AI server. Making Lemonade 2026.49 very interesting is that it now offers an experimental back-end for HRX Loom to provide much better performance on the latest RDNA4 GPUs as well as the likes of Strix/Gorgon Halo...",
+    "summary_pt": "Just released was Lemonade 2026.49 as the newest version of this AMD-backed, open-source local AI server. Making Lemonade 2026.49 very interesting is that it now offers an experimental back-end for HRX Loom to provide much better performance on the latest RDNA4 GPUs as well as the likes of Strix/Gorgon Halo...",
+    "link": "https://www.phoronix.com/news/Lemonade-2026.49",
+    "date": "Wed, 02 Dec 2026 14:11:35 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "CachyOS vs. Pop!_OS vs. Ubuntu On The System76 Thelio Prime",
+    "title_pt": "CachyOS vs. Pop!_OS vs. Ubuntu On The System76 Thelio Prime",
+    "summary_en": "With the brand new System76 Thelio Prime launched alongside Pop!_OS 26.04 LTS, I recently ran some benchmarks looking at Pop!_OS 24.04 vs. Pop!_OS 26.04 on this AMD Ryzen powered desktop. To put those results into more perspective, here is a look at the Thelio Prime performance on Ubuntu 26.04 LTS for which Pop!_OS 26.04 is based, the latest Ubuntu 26.10 release, and also the performance-optimi...",
+    "summary_pt": "With the brand new System76 Thelio Prime launched alongside Pop!_OS 26.04 LTS, I recently ran some benchmarks looking at Pop!_OS 24.04 vs. Pop!_OS 26.04 on this AMD Ryzen powered desktop. To put those results into more perspective, here is a look at the Thelio Prime performance on Ubuntu 26.04 LTS for which Pop!_OS 26.04 is based, the latest Ubuntu 26.10 release, and also the performance-optimi...",
+    "link": "https://www.phoronix.com/review/pop-os-2604-cachyos",
+    "date": "Wed, 02 Dec 2026 14:00:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Sashiko 0.9.6 Now Provides First-Class AI Code Review For LLVM/Clang & Binutils-GDB",
+    "title_pt": "Sashiko 0.9.6 Now Provides First-Class AI Code Review For LLVM/Clang & Binutils-GDB",
+    "summary_en": "Google's Sashiko project for agentic AI code review is most commonly associated with the Linux kernel for reviewing patches and proving to be of great assistance to upstream kernel developers. Its scope has been expanding though and with this week's Sashiko v0.9.6 release the open-source project now has first-class integration for LLVM/Clang and Binutils-GDB patch review workflows...",
+    "summary_pt": "Google's Sashiko project for agentic AI code review is most commonly associated with the Linux kernel for reviewing patches and proving to be of great assistance to upstream kernel developers. Its scope has been expanding though and with this week's Sashiko v0.9.6 release the open-source project now has first-class integration for LLVM/Clang and Binutils-GDB patch review workflows...",
+    "link": "https://www.phoronix.com/news/Sashiko-0.9.6",
+    "date": "Wed, 02 Dec 2026 11:13:17 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Epic Games Brings Fortnite To Linux In Beta Form With EAC v2",
+    "title_pt": "Epic Games Brings Fortnite To Linux In Beta Form With EAC v2",
+    "summary_en": "Following the October announcement of Epic Games improving Easy Anti-Cheat \"EAC\" on Linux with a new solution built around an anti-cheat systemd service and EBPF and UEFI Secure Boot, today Epic Games announced that their Fortnite game is in beta on Linux...",
+    "summary_pt": "Following the October announcement of Epic Games improving Easy Anti-Cheat \"EAC\" on Linux with a new solution built around an anti-cheat systemd service and EBPF and UEFI Secure Boot, today Epic Games announced that their Fortnite game is in beta on Linux...",
+    "link": "https://www.phoronix.com/news/Epic-Fortnite-Linux-Beta",
+    "date": "Wed, 02 Dec 2026 10:22:20 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Wayland's Weston 17 Alpha Released With Vulkan Improvements, LLM Usage Guidelines",
+    "title_pt": "Wayland's Weston 17 Alpha Released With Vulkan Improvements, LLM Usage Guidelines",
+    "summary_en": "Weston 17.0 Alpha was released today as the first test release of this updated reference Wayland compositor...",
+    "summary_pt": "Weston 17.0 Alpha was released today as the first test release of this updated reference Wayland compositor...",
+    "link": "https://www.phoronix.com/news/Weston-17.0-Alpha",
+    "date": "Wed, 02 Dec 2026 09:25:54 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Rustls 0.23.47 Released With Another Security Fix",
+    "title_pt": "Rustls 0.23.47 Released With Another Security Fix",
+    "summary_en": "Rustls 0.23.47 as a modern TLS library written in the Rust programming language debuted today with another security fix, a bug fix, and some API updates...",
+    "summary_pt": "Rustls 0.23.47 as a modern TLS library written in the Rust programming language debuted today with another security fix, a bug fix, and some API updates...",
+    "link": "https://www.phoronix.com/news/Rustls-0.23.47",
+    "date": "Wed, 02 Dec 2026 08:12:38 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Radeon Software For Linux 26.17 Includes HDMI 2.1 Support",
+    "title_pt": "Radeon Software For Linux 26.17 Includes HDMI 2.1 Support",
+    "summary_en": "While the vast majority of Linux enthusiasts / gamers / desktop users are running just the out-of-the-box AMD Radeon graphics driver stack provided by the Linux kernel and Mesa components of their running distro, AMD does continue to produce the \"Radeon Software for Linux\" packaged driver stack that ships updated AMDGPU/AMDKFD kernel modules as DKMS modules and updated Mesa builds for those on ...",
+    "summary_pt": "While the vast majority of Linux enthusiasts / gamers / desktop users are running just the out-of-the-box AMD Radeon graphics driver stack provided by the Linux kernel and Mesa components of their running distro, AMD does continue to produce the \"Radeon Software for Linux\" packaged driver stack that ships updated AMDGPU/AMDKFD kernel modules as DKMS modules and updated Mesa builds for those on ...",
+    "link": "https://www.phoronix.com/news/Radeon-Software-Linux-26.17",
+    "date": "Wed, 02 Dec 2026 06:20:39 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AI-Developed NVDRIVER v0.2 Brings Improved Installer, Hardware Fixes",
+    "title_pt": "AI-Developed NVDRIVER v0.2 Brings Improved Installer, Hardware Fixes",
+    "summary_en": "Coming as a surprise last week was NVDRIVER as an AI generated, reverse-engineered open-source NVIDIA driver. Separate from the likes of the Nova and Nouveau drivers, NVDRIVER is a new Rust kernel driver that's out-of-tree and supporting newer NVIDIA GPUs with the GPU System Processor (GSP) as well as pre-GSP hardware. With the brisk pace of AI, there is already a new feature release of NVDRIVE...",
+    "summary_pt": "Coming as a surprise last week was NVDRIVER as an AI generated, reverse-engineered open-source NVIDIA driver. Separate from the likes of the Nova and Nouveau drivers, NVDRIVER is a new Rust kernel driver that's out-of-tree and supporting newer NVIDIA GPUs with the GPU System Processor (GSP) as well as pre-GSP hardware. With the brisk pace of AI, there is already a new feature release of NVDRIVE...",
+    "link": "https://www.phoronix.com/news/NVDRIVER-0.2",
+    "date": "Wed, 02 Dec 2026 06:07:54 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux Multikernel Effort Now Works On RISC-V, AMD IOMMU Integration",
+    "title_pt": "Linux Multikernel Effort Now Works On RISC-V, AMD IOMMU Integration",
+    "summary_en": "The out-of-tree Multikernel effort for Linux that allows multiple independent kernels to co-exist on the same running system for minimizing downtime on kernel updates and rebootless kernel crash recovery is out today with a new update...",
+    "summary_pt": "The out-of-tree Multikernel effort for Linux that allows multiple independent kernels to co-exist on the same running system for minimizing downtime on kernel updates and rebootless kernel crash recovery is out today with a new update...",
+    "link": "https://www.phoronix.com/news/Linux-Multikernel-RISC-V",
+    "date": "Wed, 02 Dec 2026 05:51:20 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "COSMIC 1.12 Desktop Environment Released with COSMIC Theme Constellations",
     "title_pt": "COSMIC 1.12 Desktop Environment Released with COSMIC Theme Constellations",
     "summary_en": "COSMIC 1.12 desktop environment is now available with built-in themes bundled with wallpaper, colors, icons, and fonts, for both dark and light modes. \n The post  COSMIC 1.12 Desktop Environment Released with COSMIC Theme Constellations  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
