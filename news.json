@@ -1,6 +1,105 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "TUXEDO Launches InfinityBook Pro 14 Gen11 AMD-Only Linux Laptop with 3K Display",
+    "title_pt": "TUXEDO Launches InfinityBook Pro 14 Gen11 AMD-Only Linux Laptop with 3K Display",
+    "summary_en": "TUXEDO InfinityBook Pro 14 Gen11 Linux laptop is now available for pre-order with an AMD Ryzen AI 9 processor, a large 80 Wh battery, and a 3K display. \n The post  TUXEDO Launches InfinityBook Pro 14 Gen11 AMD-Only Linux Laptop with 3K Display  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "TUXEDO InfinityBook Pro 14 Gen11 Linux laptop is now available for pre-order with an AMD Ryzen AI 9 processor, a large 80 Wh battery, and a 3K display. \n The post  TUXEDO Launches InfinityBook Pro 14 Gen11 AMD-Only Linux Laptop with 3K Display  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/tuxedo-launches-infinitybook-pro-14-gen11-amd-only-linux-laptop-with-3k-display",
+    "date": "Fri, 04 Dec 2026 14:47:27 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Calibre 9.20 Open-Source E-Book Manager Released with Many New Features",
+    "title_pt": "Calibre 9.20 Open-Source E-Book Manager Released with Many New Features",
+    "summary_en": "Calibre 9.20 open-source e-book manager is now available for download with page turn animations in paged mode, support for searchable PDFs created by OCR programs, and more.  \n The post  Calibre 9.20 Open-Source E-Book Manager Released with Many New Features  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Calibre 9.20 open-source e-book manager is now available for download with page turn animations in paged mode, support for searchable PDFs created by OCR programs, and more.  \n The post  Calibre 9.20 Open-Source E-Book Manager Released with Many New Features  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/calibre-9-20-open-source-e-book-manager-released-with-many-new-features",
+    "date": "Fri, 04 Dec 2026 04:58:23 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] A step toward scatterlist removal",
+    "title_pt": "[$] A step toward scatterlist removal",
+    "summary_en": "In order to obtain reasonable performance, devices on a system must be able\nto perform  I/O  directly to and from system\nmemory, without involving the CPU.  Controlling these DMA transfers\nrequires a fair amount of infrastructure within the kernel.  One of the\noldest pieces of this infrastructure is the \"scatterlist\", which describes\nan  I/O  transfer in the address spaces seen by\nboth the CPU ...",
+    "summary_pt": "In order to obtain reasonable performance, devices on a system must be able\nto perform  I/O  directly to and from system\nmemory, without involving the CPU.  Controlling these DMA transfers\nrequires a fair amount of infrastructure within the kernel.  One of the\noldest pieces of this infrastructure is the \"scatterlist\", which describes\nan  I/O  transfer in the address spaces seen by\nboth the CPU ...",
+    "link": "https://lwn.net/Articles/1111121/",
+    "date": "Fri, 04 Dec 2026 14:51:46 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Friday",
+    "title_pt": "Security updates for Friday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc),  Debian  (chromium, freeradius, libvisio, mercurial, openssl, and tiff),  Fedora  (chromium, compat-gpgme124, erlang, fontconfig, gpgme, libdxfrw, librecad, mercurial, mkvtoolnix, m...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc),  Debian  (chromium, freeradius, libvisio, mercurial, openssl, and tiff),  Fedora  (chromium, compat-gpgme124, erlang, fontconfig, gpgme, libdxfrw, librecad, mercurial, mkvtoolnix, m...",
+    "link": "https://lwn.net/Articles/1111598/",
+    "date": "Fri, 04 Dec 2026 14:15:12 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Ubuntu Working To Unify Its Desktop & Server OS Documentation",
+    "title_pt": "Ubuntu Working To Unify Its Desktop & Server OS Documentation",
+    "summary_en": "Technical authors at Canonical have been experimenting with unifying the Ubuntu Desktop and Ubuntu Server documentation as a single resource for users...",
+    "summary_pt": "Technical authors at Canonical have been experimenting with unifying the Ubuntu Desktop and Ubuntu Server documentation as a single resource for users...",
+    "link": "https://www.phoronix.com/news/Ubuntu-Unifying-Documentation",
+    "date": "Fri, 04 Dec 2026 09:20:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Intel Nova Lake P's Xe3P Graphics Enabled-By-Default For Linux 7.5",
+    "title_pt": "Intel Nova Lake P's Xe3P Graphics Enabled-By-Default For Linux 7.5",
+    "summary_en": "Following Linux 7.3 treating Nova Lake S graphics as stable along with the U, H, and HX variants in being enabled by default and no longer hidden behind the \"force_probe\" module parameter, the upcoming Linux 7.5 kernel will be providing similar treatment for Nova Lake P hardware...",
+    "summary_pt": "Following Linux 7.3 treating Nova Lake S graphics as stable along with the U, H, and HX variants in being enabled by default and no longer hidden behind the \"force_probe\" module parameter, the upcoming Linux 7.5 kernel will be providing similar treatment for Nova Lake P hardware...",
+    "link": "https://www.phoronix.com/news/Nova-Lake-P-Xe3P-Stable-7.5",
+    "date": "Fri, 04 Dec 2026 08:26:26 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Vulkan 1.4.370 Debuts With Some Useful New Extensions",
+    "title_pt": "Vulkan 1.4.370 Debuts With Some Useful New Extensions",
+    "summary_en": "Out today is the Vulkan 1.4.370 API update and with it comes four new extensions worth highlighting...",
+    "summary_pt": "Out today is the Vulkan 1.4.370 API update and with it comes four new extensions worth highlighting...",
+    "link": "https://www.phoronix.com/news/Vulkan-1.4.370",
+    "date": "Fri, 04 Dec 2026 08:07:11 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security",
+    "title_pt": "WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security",
+    "summary_en": "Due to ongoing concerns around advances in AI potentially breaking modern cryptography standards and affecting cryptographic security at large, WireGuard lead developer Jason Donenfeld confirmed this week that WireGuard v2 is in development...",
+    "summary_pt": "Due to ongoing concerns around advances in AI potentially breaking modern cryptography standards and affecting cryptographic security at large, WireGuard lead developer Jason Donenfeld confirmed this week that WireGuard v2 is in development...",
+    "link": "https://www.phoronix.com/news/WireGuard-v2-Development",
+    "date": "Fri, 04 Dec 2026 06:19:19 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Mir 2.32 Allows Customizing Server-Side Decorations",
+    "title_pt": "Mir 2.32 Allows Customizing Server-Side Decorations",
+    "summary_en": "Mir 2.32 released on Thursday for this library maintained by Canonical for developing Wayland shells. The notable feature with this new release is support for customizing server-side decorations...",
+    "summary_pt": "Mir 2.32 released on Thursday for this library maintained by Canonical for developing Wayland shells. The notable feature with this new release is support for customizing server-side decorations...",
+    "link": "https://www.phoronix.com/news/Mir-2.32-Released",
+    "date": "Fri, 04 Dec 2026 06:11:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "New Linux Patch Confirms AMD Zen 6 CPUs Not Affected By VMScape",
+    "title_pt": "New Linux Patch Confirms AMD Zen 6 CPUs Not Affected By VMScape",
+    "summary_en": "A new patch floated to the Linux kernel mailing list confirms AMD Zen 6 processors are not affected by the VMScape virtualization security vulnerability and thus no mitigation necessary...",
+    "summary_pt": "A new patch floated to the Linux kernel mailing list confirms AMD Zen 6 processors are not affected by the VMScape virtualization security vulnerability and thus no mitigation necessary...",
+    "link": "https://www.phoronix.com/news/AMD-Zen-6-No-VMScape",
+    "date": "Fri, 04 Dec 2026 06:03:31 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "The Ur Project Begins Taking Shape For Linux Distro Led By Former Intel Clear Linux Dev",
+    "title_pt": "The Ur Project Begins Taking Shape For Linux Distro Led By Former Intel Clear Linux Dev",
+    "summary_en": "Back in August was the announcement of The Ur Project as a new Linux distro being crafted by a former Intel Clear Linux architect. In the few months since the project began, it's beginning to take shape with more functionality being established...",
+    "summary_pt": "Back in August was the announcement of The Ur Project as a new Linux distro being crafted by a former Intel Clear Linux architect. In the few months since the project began, it's beginning to take shape with more functionality being established...",
+    "link": "https://www.phoronix.com/news/The-Ur-Project-Takes-Shape",
+    "date": "Fri, 04 Dec 2026 05:44:11 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "HP Linux Imaging and Printing (HPLIP) 3.26.10 Adds Support for Ubuntu 26.04 LTS",
     "title_pt": "HP Linux Imaging and Printing (HPLIP) 3.26.10 Adds Support for Ubuntu 26.04 LTS",
     "summary_en": "HP Linux Imaging and Printing (HPLIP) 3.26.10 drivers are now available for download with support for the Ubuntu 26.04 LTS distribution, as well as new HP printers. \n The post  HP Linux Imaging and Printing (HPLIP) 3.26.10 Adds Support for Ubuntu 26.04 LTS  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
