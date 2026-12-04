@@ -1,6 +1,168 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "HP Linux Imaging and Printing (HPLIP) 3.26.10 Adds Support for Ubuntu 26.04 LTS",
+    "title_pt": "HP Linux Imaging and Printing (HPLIP) 3.26.10 Adds Support for Ubuntu 26.04 LTS",
+    "summary_en": "HP Linux Imaging and Printing (HPLIP) 3.26.10 drivers are now available for download with support for the Ubuntu 26.04 LTS distribution, as well as new HP printers. \n The post  HP Linux Imaging and Printing (HPLIP) 3.26.10 Adds Support for Ubuntu 26.04 LTS  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "HP Linux Imaging and Printing (HPLIP) 3.26.10 drivers are now available for download with support for the Ubuntu 26.04 LTS distribution, as well as new HP printers. \n The post  HP Linux Imaging and Printing (HPLIP) 3.26.10 Adds Support for Ubuntu 26.04 LTS  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/hp-linux-imaging-and-printing-hplip-3-26-10-adds-support-for-ubuntu-26-04-lts",
+    "date": "Thu, 03 Dec 2026 23:39:44 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Alpine Linux 3.25 Is Out with Linux 7.3, GNOME 51, KDE Plasma 6.8, and COSMIC 1.12",
+    "title_pt": "Alpine Linux 3.25 Is Out with Linux 7.3, GNOME 51, KDE Plasma 6.8, and COSMIC 1.12",
+    "summary_en": "Alpine Linux 3.25 distribution is now available for download with GNOME 51, KDE Plasma 6.8, COSMIC 1.12, and Linux kernel 7.3. Here’s what’s new! \n The post  Alpine Linux 3.25 Is Out with Linux 7.3, GNOME 51, KDE Plasma 6.8, and COSMIC 1.12  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Alpine Linux 3.25 distribution is now available for download with GNOME 51, KDE Plasma 6.8, COSMIC 1.12, and Linux kernel 7.3. Here’s what’s new! \n The post  Alpine Linux 3.25 Is Out with Linux 7.3, GNOME 51, KDE Plasma 6.8, and COSMIC 1.12  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/alpine-linux-3-25-is-out-with-linux-7-3-gnome-51-kde-plasma-6-8-and-cosmic-1-12",
+    "date": "Thu, 03 Dec 2026 23:19:12 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Ardour 9.11 Open-Source DAW Adds Multi-Touch Support to the Virtual Keyboard",
+    "title_pt": "Ardour 9.11 Open-Source DAW Adds Multi-Touch Support to the Virtual Keyboard",
+    "summary_en": "Ardour 9.11 open-source digital audio workstation (DAW) software is now available for download with multi-touch support for the virtual keyboard, VST3 plugin improvements, and more. \n The post  Ardour 9.11 Open-Source DAW Adds Multi-Touch Support to the Virtual Keyboard  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not ...",
+    "summary_pt": "Ardour 9.11 open-source digital audio workstation (DAW) software is now available for download with multi-touch support for the virtual keyboard, VST3 plugin improvements, and more. \n The post  Ardour 9.11 Open-Source DAW Adds Multi-Touch Support to the Virtual Keyboard  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not ...",
+    "link": "https://9to5linux.com/ardour-9-11-open-source-daw-adds-multi-touch-support-to-the-virtual-keyboard",
+    "date": "Thu, 03 Dec 2026 22:48:27 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "FreeCAD 26.3 Open-Source 3D Parametric Modeler Released, Here’s What’s New",
+    "title_pt": "FreeCAD 26.3 Open-Source 3D Parametric Modeler Released, Here’s What’s New",
+    "summary_en": "FreeCAD 26.3 open-source 3D parametric modeler is now available for download with a new version scheme, new features, and numerous improvements. \n The post  FreeCAD 26.3 Open-Source 3D Parametric Modeler Released, Here’s What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "FreeCAD 26.3 open-source 3D parametric modeler is now available for download with a new version scheme, new features, and numerous improvements. \n The post  FreeCAD 26.3 Open-Source 3D Parametric Modeler Released, Here’s What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/freecad-26-3-open-source-3d-parametric-modeler-released-heres-whats-new",
+    "date": "Thu, 03 Dec 2026 15:26:43 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "NixOS 26.11 released",
+    "title_pt": "NixOS 26.11 released",
+    "summary_en": "Version\n26.11  of the NixOS distribution has been released.  This release\nincludes 8,486 new packages, on top of the 23,965 existing packages that\nhave been updated.  Significant updates include GNOME 51 and\nGCC 16.",
+    "summary_pt": "Version\n26.11  of the NixOS distribution has been released.  This release\nincludes 8,486 new packages, on top of the 23,965 existing packages that\nhave been updated.  Significant updates include GNOME 51 and\nGCC 16.",
+    "link": "https://lwn.net/Articles/1111447/",
+    "date": "Thu, 03 Dec 2026 23:50:04 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] Publii: a headless CMS for static web sites",
+    "title_pt": "[$] Publii: a headless CMS for static web sites",
+    "summary_en": "Static-site\ngenerators  have long been popular with some bloggers and web-site\nadministrators—but some non-technical users have tended to prefer  WordPress  and other content-management systems\nthat offer WYSIWYG editors and push-button publishing. However, the constant\nstream of LLM-discovered security flaws makes static sites more attractive than\never.  Publii , a cross-platform desktop\nappli...",
+    "summary_pt": "Static-site\ngenerators  have long been popular with some bloggers and web-site\nadministrators—but some non-technical users have tended to prefer  WordPress  and other content-management systems\nthat offer WYSIWYG editors and push-button publishing. However, the constant\nstream of LLM-discovered security flaws makes static sites more attractive than\never.  Publii , a cross-platform desktop\nappli...",
+    "link": "https://lwn.net/Articles/1109473/",
+    "date": "Thu, 03 Dec 2026 14:06:59 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Thursday",
+    "title_pt": "Security updates for Thursday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (awscli2, edk2, emacs, freerdp, frr, frr10, gimp, git-lfs, kernel, kernel-rt, libfontenc, mstflint, nodejs:26, oci-seccomp-bpf-hook, postgresql, postgresql-odbc, postgresql:12, postgresql:15, postgresql:16, python-markdown, python-pyasn1, rsyslog, thunderbird, and xorg-x11-server-Xwayland),  Debian  (cups, linux-6.12, nginx, prosody, and wireless...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (awscli2, edk2, emacs, freerdp, frr, frr10, gimp, git-lfs, kernel, kernel-rt, libfontenc, mstflint, nodejs:26, oci-seccomp-bpf-hook, postgresql, postgresql-odbc, postgresql:12, postgresql:15, postgresql:16, python-markdown, python-pyasn1, rsyslog, thunderbird, and xorg-x11-server-Xwayland),  Debian  (cups, linux-6.12, nginx, prosody, and wireless...",
+    "link": "https://lwn.net/Articles/1111407/",
+    "date": "Thu, 03 Dec 2026 13:52:30 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Amazon Looks To Expand Linux's Core Scheduling To Fend Off More Side Channel Attacks",
+    "title_pt": "Amazon Looks To Expand Linux's Core Scheduling To Fend Off More Side Channel Attacks",
+    "summary_en": "The Linux kernel for several years now has supported the notion of core scheduling to address security issues around SMT/HT. With core scheduling up to now it's been focused on ensuring only trusted tasks can share a core with the SMT sibling and that any distrusted tasks are not simultaneously sharing a core via an SMT sibling. Amazon/AWS is now working on expanding the core scheduling to addi...",
+    "summary_pt": "The Linux kernel for several years now has supported the notion of core scheduling to address security issues around SMT/HT. With core scheduling up to now it's been focused on ensuring only trusted tasks can share a core with the SMT sibling and that any distrusted tasks are not simultaneously sharing a core via an SMT sibling. Amazon/AWS is now working on expanding the core scheduling to addi...",
+    "link": "https://www.phoronix.com/news/AWS-Core-Scheduling-Beyond-SMT",
+    "date": "Thu, 03 Dec 2026 20:29:14 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "OpenZFS 2.4.5 Released With Support For Linux 7.3",
+    "title_pt": "OpenZFS 2.4.5 Released With Support For Linux 7.3",
+    "summary_en": "OpenZFS 2.4.5 is out today to incorporate all of the fixes for OpenZFS 2.4 that have accumulated since the prior point release all the way back in August...",
+    "summary_pt": "OpenZFS 2.4.5 is out today to incorporate all of the fixes for OpenZFS 2.4 that have accumulated since the prior point release all the way back in August...",
+    "link": "https://www.phoronix.com/news/OpenZFS-2.4.5-Released",
+    "date": "Thu, 03 Dec 2026 17:04:03 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Alpine Linux 3.25 Released With Linux 7.3 Kernel, PostgreSQL 19 Default",
+    "title_pt": "Alpine Linux 3.25 Released With Linux 7.3 Kernel, PostgreSQL 19 Default",
+    "summary_en": "Alpine Linux 3.25 is out today as the newest feature release for this Linux distribution that remains popular for embedded and container use-cases...",
+    "summary_pt": "Alpine Linux 3.25 is out today as the newest feature release for this Linux distribution that remains popular for embedded and container use-cases...",
+    "link": "https://www.phoronix.com/news/Alpine-Linux-3.25",
+    "date": "Thu, 03 Dec 2026 16:49:29 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Memtest86+ 9.10 Released With NUMA Support For Multi-Socket Servers",
+    "title_pt": "Memtest86+ 9.10 Released With NUMA Support For Multi-Socket Servers",
+    "summary_en": "The wonderful Memtest86+ memory testing program is out with a new version that adds multi-socket / multi-node support for better stressing today's high-end servers...",
+    "summary_pt": "The wonderful Memtest86+ memory testing program is out with a new version that adds multi-socket / multi-node support for better stressing today's high-end servers...",
+    "link": "https://www.phoronix.com/news/memtest86-9.10",
+    "date": "Thu, 03 Dec 2026 14:35:31 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Revisiting AMD Ryzen AI Max+ Strix Halo For End Of 2026 With The HP ZBook Ultra G1a",
+    "title_pt": "Revisiting AMD Ryzen AI Max+ Strix Halo For End Of 2026 With The HP ZBook Ultra G1a",
+    "summary_en": "With over 22 years reviewing Linux hardware on Phoronix, very rarely is a product still very exciting 1+ years after launch given the constant pace of innovation in the industry. One of the exceptions though that has aged remarkably well in today's times is the Ryzen AI Max+ \"Strix Halo\" platform. Back in May 2025 I reviewed the HP ZBook Ultra G1a with Ryzen AI Max+ PRO 395 and found it to offe...",
+    "summary_pt": "With over 22 years reviewing Linux hardware on Phoronix, very rarely is a product still very exciting 1+ years after launch given the constant pace of innovation in the industry. One of the exceptions though that has aged remarkably well in today's times is the Ryzen AI Max+ \"Strix Halo\" platform. Back in May 2025 I reviewed the HP ZBook Ultra G1a with Ryzen AI Max+ PRO 395 and found it to offe...",
+    "link": "https://www.phoronix.com/review/hp-zbook-ultra-g1a-2026",
+    "date": "Thu, 03 Dec 2026 13:02:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Inkscape 1.5 Alpha Brings GTK4 UI, Tab Support For Multiple Documents",
+    "title_pt": "Inkscape 1.5 Alpha Brings GTK4 UI, Tab Support For Multiple Documents",
+    "summary_en": "The Inkscape vector graphics editor is preparing for a big leap forward with the upcoming Inkscape 1.5 release...",
+    "summary_pt": "The Inkscape vector graphics editor is preparing for a big leap forward with the upcoming Inkscape 1.5 release...",
+    "link": "https://www.phoronix.com/news/Inkscape-1.5-Alpha",
+    "date": "Thu, 03 Dec 2026 10:30:29 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Intel Engineers Working On Creating New Intel-Display Kernel Module",
+    "title_pt": "Intel Engineers Working On Creating New Intel-Display Kernel Module",
+    "summary_en": "A new patch series sent out today would establish the new \"intel-display\" kernel module for Linux in cleaning up shared code between their legacy i915 driver and modern Xe kernel graphics drivers...",
+    "summary_pt": "A new patch series sent out today would establish the new \"intel-display\" kernel module for Linux in cleaning up shared code between their legacy i915 driver and modern Xe kernel graphics drivers...",
+    "link": "https://www.phoronix.com/news/Intel-Display-Linux-Driver",
+    "date": "Thu, 03 Dec 2026 09:05:42 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Snapdragon X2 Plus Powered HP OmniBook X Laptop 14-kr1xxx Sees Linux Patches",
+    "title_pt": "Snapdragon X2 Plus Powered HP OmniBook X Laptop 14-kr1xxx Sees Linux Patches",
+    "summary_en": "The latest Qualcomm Snapdragon X2 series laptop seeing Device Tree patches for enabling Linux support is the HP OmniBook X Laptop 14-kr1xxx that makes use of an X2 Plus SoC...",
+    "summary_pt": "The latest Qualcomm Snapdragon X2 series laptop seeing Device Tree patches for enabling Linux support is the HP OmniBook X Laptop 14-kr1xxx that makes use of an X2 Plus SoC...",
+    "link": "https://www.phoronix.com/news/HP-OmniBook-Linux-14-kr1xxx",
+    "date": "Thu, 03 Dec 2026 06:30:31 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Google Engineers Exploring \"Extmem\" For Linux NUMA-Aware Boot Memory Carving",
+    "title_pt": "Google Engineers Exploring \"Extmem\" For Linux NUMA-Aware Boot Memory Carving",
+    "summary_en": "Posted to the Linux kernel mailing list on Wednesday was a new patch series called \"Extmem\" as a new NUMA-aware boot memory carving solution...",
+    "summary_pt": "Posted to the Linux kernel mailing list on Wednesday was a new patch series called \"Extmem\" as a new NUMA-aware boot memory carving solution...",
+    "link": "https://www.phoronix.com/news/Linux-Extmem",
+    "date": "Thu, 03 Dec 2026 06:22:20 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Microsoft Now Using Mesa's ACO Compiler As Experimental Shader Compiler On Xbox",
+    "title_pt": "Microsoft Now Using Mesa's ACO Compiler As Experimental Shader Compiler On Xbox",
+    "summary_en": "As quite a surprising twist, Microsoft is now leveraging Mesa's ACO shader compiler as an experimental shader compiler on XBOX Series X|S. ACO is the compiler started by Valve engineers as part of improving the Linux graphics stack for Radeon GPUs as an alternative to the AMDGPU LLVM shader compiler...",
+    "summary_pt": "As quite a surprising twist, Microsoft is now leveraging Mesa's ACO shader compiler as an experimental shader compiler on XBOX Series X|S. ACO is the compiler started by Valve engineers as part of improving the Linux graphics stack for Radeon GPUs as an alternative to the AMDGPU LLVM shader compiler...",
+    "link": "https://www.phoronix.com/news/Mesa-ACO-Xbox",
+    "date": "Thu, 03 Dec 2026 06:10:16 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "x86-simd-sort 8.0 Ensures AVX2 Fallback, Compiler Fixes",
+    "title_pt": "x86-simd-sort 8.0 Ensures AVX2 Fallback, Compiler Fixes",
+    "summary_en": "The x86-simd-sort library began as a super fast AVX-512 sorting library from Intel and was picked up by OpenJDK, NumPy, and other software projects for faster sorting on modern x86_64 CPUs. As part of Intel's cutbacks, x86-simd-sort was impacted but fortunately adopted by the NumPy project and continuing forward. Out today is x86-simd-sort 8.0...",
+    "summary_pt": "The x86-simd-sort library began as a super fast AVX-512 sorting library from Intel and was picked up by OpenJDK, NumPy, and other software projects for faster sorting on modern x86_64 CPUs. As part of Intel's cutbacks, x86-simd-sort was impacted but fortunately adopted by the NumPy project and continuing forward. Out today is x86-simd-sort 8.0...",
+    "link": "https://www.phoronix.com/news/x86-simd-sort-8.0",
+    "date": "Thu, 03 Dec 2026 05:55:49 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Wireshark 5.0 Open-Source Network Protocol Analyzer Is Here as a Major Update",
     "title_pt": "Wireshark 5.0 Open-Source Network Protocol Analyzer Is Here as a Major Update",
     "summary_en": "Wireshark 5.0 open-source network protocol analyzer is now available for download as a major update with new features and enhancements. \n The post  Wireshark 5.0 Open-Source Network Protocol Analyzer Is Here as a Major Update  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
