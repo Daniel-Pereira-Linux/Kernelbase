@@ -1,5 +1,77 @@
 [
   {
+    "source": "Planet Kernel",
+    "title_en": "Matthew Garrett: What do we do with keys?",
+    "title_pt": "Matthew Garrett: What do we do with keys?",
+    "summary_en": "This week the NSA released  a\nstatement \nthat has been variously interpreted as “All cryptography is broken”,\n“Everything is fine”, or “It depends”. I am not a cryptographer, and nothing\nthat I’m going to say here should be relied upon in any way, and if you want\nto ask questions about cryptography then you should be talking to someone\nqualified and not me. Anyway. \n Let’s concentrate on what t...",
+    "summary_pt": "This week the NSA released  a\nstatement \nthat has been variously interpreted as “All cryptography is broken”,\n“Everything is fine”, or “It depends”. I am not a cryptographer, and nothing\nthat I’m going to say here should be relied upon in any way, and if you want\nto ask questions about cryptography then you should be talking to someone\nqualified and not me. Anyway. \n Let’s concentrate on what t...",
+    "link": "https://codon.org.uk/~mjg59/blog/p/what-do-we-do-with-keys/",
+    "date": "Fri, 04 Dec 2026 19:42:04 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Wine 12.0-rc1 Released Following Last Minute Changes",
+    "title_pt": "Wine 12.0-rc1 Released Following Last Minute Changes",
+    "summary_en": "Like usual for early December, the Wine project is kicking off the feature freeze and release candidate process in working toward their next annual stable release. The release dance is now on toward the Wine 12.0 release that should occur in January...",
+    "summary_pt": "Like usual for early December, the Wine project is kicking off the feature freeze and release candidate process in working toward their next annual stable release. The release dance is now on toward the Wine 12.0 release that should occur in January...",
+    "link": "https://www.phoronix.com/news/Wine-12.0-rc1-Released",
+    "date": "Fri, 04 Dec 2026 16:43:55 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals",
+    "title_pt": "systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals",
+    "summary_en": "Following the release of systemd 263-rc1 in late November that brought initial support for Rust programs, the new experimental pseudo TTY broker, the systemd-manifest tool, and more, out today is systemd 263-rc2...",
+    "summary_pt": "Following the release of systemd 263-rc1 in late November that brought initial support for Rust programs, the new experimental pseudo TTY broker, the systemd-manifest tool, and more, out today is systemd 263-rc2...",
+    "link": "https://www.phoronix.com/news/systemd-263-rc2",
+    "date": "Fri, 04 Dec 2026 14:55:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters",
+    "title_pt": "TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters",
+    "summary_en": "Lenovo is rolling out a new, open-source and upstream-intended Linux kernel driver ahead of next year's ThinkPad, ThinkStation, and ThinkCenter systems...",
+    "summary_pt": "Lenovo is rolling out a new, open-source and upstream-intended Linux kernel driver ahead of next year's ThinkPad, ThinkStation, and ThinkCenter systems...",
+    "link": "https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver",
+    "date": "Fri, 04 Dec 2026 14:03:06 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Intel Linux Display Driver Maintainer Stepping Down After 12+ Years, Leaving The Company",
+    "title_pt": "Intel Linux Display Driver Maintainer Stepping Down After 12+ Years, Leaving The Company",
+    "summary_en": "Intel graphics driver engineer Jani Nikula sent out patches yesterday noting he was stepping down as the i915 DRM kernel driver maintainer and of the Intel display driver code used by both the i915 and Xe drivers. Today he elaborated that he's also leaving Intel...",
+    "summary_pt": "Intel graphics driver engineer Jani Nikula sent out patches yesterday noting he was stepping down as the i915 DRM kernel driver maintainer and of the Intel display driver code used by both the i915 and Xe drivers. Today he elaborated that he's also leaving Intel...",
+    "link": "https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel",
+    "date": "Fri, 04 Dec 2026 11:55:40 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Bald: A New Linker With A New Claim To \"The World's Fastest Linker\"",
+    "title_pt": "Bald: A New Linker With A New Claim To \"The World's Fastest Linker\"",
+    "summary_en": "In recent years the Mold linker has captured the interest of many open-source developers for its very quick linking speeds compared to the likes of the GNU LD or LLVM LLD linkers. The Wild linker has also shown much potential too with very fast linking times. Now there is yet another new open-source linker out there with claims of being \"the world's fastest linker\" and that is Bald...",
+    "summary_pt": "In recent years the Mold linker has captured the interest of many open-source developers for its very quick linking speeds compared to the likes of the GNU LD or LLVM LLD linkers. The Wild linker has also shown much potential too with very fast linking times. Now there is yet another new open-source linker out there with claims of being \"the world's fastest linker\" and that is Bald...",
+    "link": "https://www.phoronix.com/news/Bald-Linker",
+    "date": "Fri, 04 Dec 2026 11:09:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "VKD3D-Proton 3.2 Released With DXIL-SPIRV Overhaul So More Of The New Games \"Just Work\"",
+    "title_pt": "VKD3D-Proton 3.2 Released With DXIL-SPIRV Overhaul So More Of The New Games \"Just Work\"",
+    "summary_en": "VKD3D-Proton 3.2 is available today as the newest feature release to this Direct3D 12 implementation atop the Vulkan API that is used by Valve's Steam Play (Proton)...",
+    "summary_pt": "VKD3D-Proton 3.2 is available today as the newest feature release to this Direct3D 12 implementation atop the Vulkan API that is used by Valve's Steam Play (Proton)...",
+    "link": "https://www.phoronix.com/news/VKD3D-Proton-3.2",
+    "date": "Fri, 04 Dec 2026 10:18:07 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver",
+    "title_pt": "AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver",
+    "summary_en": "AMD today posted a request for comments (RFC) patch series of 34 patches introducing PF SR-IOV host driver support for the AMDGPU Linux kernel graphics driver. PF SR-IOV host driver functionality is for use in the host to control and configure a physical function (PF) on the SR-IOV capable graphics card and for creating and managing the virtual functions (VFs) for VMs/containers...",
+    "summary_pt": "AMD today posted a request for comments (RFC) patch series of 34 patches introducing PF SR-IOV host driver support for the AMDGPU Linux kernel graphics driver. PF SR-IOV host driver functionality is for use in the host to control and configure a physical function (PF) on the SR-IOV capable graphics card and for creating and managing the virtual functions (VFs) for VMs/containers...",
+    "link": "https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver",
+    "date": "Fri, 04 Dec 2026 09:49:01 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "TUXEDO Launches InfinityBook Pro 14 Gen11 AMD-Only Linux Laptop with 3K Display",
     "title_pt": "TUXEDO Launches InfinityBook Pro 14 Gen11 AMD-Only Linux Laptop with 3K Display",
