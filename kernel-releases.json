@@ -146,11 +146,11 @@
     },
     {
       "moniker": "linux-next",
-      "version": "next-20261202",
+      "version": "next-20261203",
       "iseol": false,
       "released": {
-        "timestamp": 1796223802,
-        "isodate": "2026-12-02"
+        "timestamp": 1796326163,
+        "isodate": "2026-12-03"
       },
       "source": null,
       "pgp": null,
@@ -159,7 +159,7 @@
         "incremental": null
       },
       "changelog": null,
-      "gitweb": "https://git.kernel.org/next/linux-next/h/next-20261202",
+      "gitweb": "https://git.kernel.org/next/linux-next/h/next-20261203",
       "diffview": null
     }
   ],
