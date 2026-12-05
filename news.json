@@ -1,5 +1,14 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities",
+    "title_pt": "NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities",
+    "summary_en": "While the current, latest NVIDIA driver series on Linux is the NVIDIA 620 release branch, a NVIDIA 621.73.03 driver surfaced today in their Vulkan beta channel for helping to test their latest Vulkan API capabilities...",
+    "summary_pt": "While the current, latest NVIDIA driver series on Linux is the NVIDIA 620 release branch, a NVIDIA 621.73.03 driver surfaced today in their Vulkan beta channel for helping to test their latest Vulkan API capabilities...",
+    "link": "https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver",
+    "date": "Fri, 04 Dec 2026 20:38:50 -0500"
+  },
+  {
     "source": "Planet Kernel",
     "title_en": "Matthew Garrett: What do we do with keys?",
     "title_pt": "Matthew Garrett: What do we do with keys?",
