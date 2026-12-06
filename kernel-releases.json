@@ -20,93 +20,93 @@
     },
     {
       "moniker": "stable",
-      "version": "7.3.7",
+      "version": "7.3.8",
       "iseol": false,
       "released": {
-        "timestamp": 1796039838,
-        "isodate": "2026-11-30"
+        "timestamp": 1796516664,
+        "isodate": "2026-12-06"
       },
-      "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.xz",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.sign",
+      "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz",
+      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.sign",
       "patch": {
-        "full": "https://cdn.kernel.org/pub/linux/kernel/v7.x/patch-7.3.7.xz",
-        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v7.x/incr/patch-7.3.6-7.xz"
+        "full": "https://cdn.kernel.org/pub/linux/kernel/v7.x/patch-7.3.8.xz",
+        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v7.x/incr/patch-7.3.7-8.xz"
       },
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.7",
-      "gitweb": "https://git.kernel.org/stable/h/v7.3.7",
-      "diffview": "https://git.kernel.org/stable/ds/v7.3.7/v7.3.6"
+      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.8",
+      "gitweb": "https://git.kernel.org/stable/h/v7.3.8",
+      "diffview": "https://git.kernel.org/stable/ds/v7.3.8/v7.3.7"
     },
     {
       "moniker": "longterm",
-      "version": "6.18.66",
+      "version": "6.18.67",
       "iseol": false,
       "released": {
-        "timestamp": 1796039688,
-        "isodate": "2026-11-30"
+        "timestamp": 1796516252,
+        "isodate": "2026-12-06"
       },
-      "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.sign",
+      "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.67.tar.xz",
+      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.67.tar.sign",
       "patch": {
-        "full": "https://cdn.kernel.org/pub/linux/kernel/v6.x/patch-6.18.66.xz",
-        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v6.x/incr/patch-6.18.65-66.xz"
+        "full": "https://cdn.kernel.org/pub/linux/kernel/v6.x/patch-6.18.67.xz",
+        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v6.x/incr/patch-6.18.66-67.xz"
       },
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.66",
-      "gitweb": "https://git.kernel.org/stable/h/v6.18.66",
-      "diffview": "https://git.kernel.org/stable/ds/v6.18.66/v6.18.65"
+      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.67",
+      "gitweb": "https://git.kernel.org/stable/h/v6.18.67",
+      "diffview": "https://git.kernel.org/stable/ds/v6.18.67/v6.18.66"
     },
     {
       "moniker": "longterm",
-      "version": "6.12.120",
+      "version": "6.12.121",
       "iseol": false,
       "released": {
-        "timestamp": 1796039461,
-        "isodate": "2026-11-30"
+        "timestamp": 1796515677,
+        "isodate": "2026-12-06"
       },
-      "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.120.tar.sign",
+      "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.121.tar.sign",
       "patch": {
-        "full": "https://cdn.kernel.org/pub/linux/kernel/v6.x/patch-6.12.120.xz",
-        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v6.x/incr/patch-6.12.119-120.xz"
+        "full": "https://cdn.kernel.org/pub/linux/kernel/v6.x/patch-6.12.121.xz",
+        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v6.x/incr/patch-6.12.120-121.xz"
       },
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.120",
-      "gitweb": "https://git.kernel.org/stable/h/v6.12.120",
-      "diffview": "https://git.kernel.org/stable/ds/v6.12.120/v6.12.119"
+      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.121",
+      "gitweb": "https://git.kernel.org/stable/h/v6.12.121",
+      "diffview": "https://git.kernel.org/stable/ds/v6.12.121/v6.12.120"
     },
     {
       "moniker": "longterm",
-      "version": "6.6.163",
+      "version": "6.6.164",
       "iseol": false,
       "released": {
-        "timestamp": 1795418858,
-        "isodate": "2026-11-23"
+        "timestamp": 1796515547,
+        "isodate": "2026-12-06"
       },
-      "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.163.tar.xz",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.163.tar.sign",
+      "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.164.tar.xz",
+      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.164.tar.sign",
       "patch": {
-        "full": "https://cdn.kernel.org/pub/linux/kernel/v6.x/patch-6.6.163.xz",
-        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v6.x/incr/patch-6.6.162-163.xz"
+        "full": "https://cdn.kernel.org/pub/linux/kernel/v6.x/patch-6.6.164.xz",
+        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v6.x/incr/patch-6.6.163-164.xz"
       },
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.163",
-      "gitweb": "https://git.kernel.org/stable/h/v6.6.163",
-      "diffview": "https://git.kernel.org/stable/ds/v6.6.163/v6.6.162"
+      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.164",
+      "gitweb": "https://git.kernel.org/stable/h/v6.6.164",
+      "diffview": "https://git.kernel.org/stable/ds/v6.6.164/v6.6.163"
     },
     {
       "moniker": "longterm",
-      "version": "6.1.193",
+      "version": "6.1.194",
       "iseol": false,
       "released": {
-        "timestamp": 1795418538,
-        "isodate": "2026-11-23"
+        "timestamp": 1796515306,
+        "isodate": "2026-12-06"
       },
-      "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.193.tar.xz",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.193.tar.sign",
+      "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.194.tar.xz",
+      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.194.tar.sign",
       "patch": {
-        "full": "https://cdn.kernel.org/pub/linux/kernel/v6.x/patch-6.1.193.xz",
-        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v6.x/incr/patch-6.1.192-193.xz"
+        "full": "https://cdn.kernel.org/pub/linux/kernel/v6.x/patch-6.1.194.xz",
+        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v6.x/incr/patch-6.1.193-194.xz"
       },
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.1.193",
-      "gitweb": "https://git.kernel.org/stable/h/v6.1.193",
-      "diffview": "https://git.kernel.org/stable/ds/v6.1.193/v6.1.192"
+      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.1.194",
+      "gitweb": "https://git.kernel.org/stable/h/v6.1.194",
+      "diffview": "https://git.kernel.org/stable/ds/v6.1.194/v6.1.193"
     },
     {
       "moniker": "longterm",
@@ -164,6 +164,6 @@
     }
   ],
   "latest_stable": {
-    "version": "7.3.7"
+    "version": "7.3.8"
   }
 }
