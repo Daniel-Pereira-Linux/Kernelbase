@@ -1,5 +1,23 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver",
+    "title_pt": "Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver",
+    "summary_en": "Debuting earlier this year was an open-source, reverse-engineered and AI-assisted Rust driver for modern DisplayLink hardware. This \"Vino\" driver was intended to be an open-source kernel driver for modern DisplayLink USB docks with hopes of eventually going to the mainline kernel. But Synaptics ultimately issued legal threats to take the driver down. In a surprising twist, the open-source Vino ...",
+    "summary_pt": "Debuting earlier this year was an open-source, reverse-engineered and AI-assisted Rust driver for modern DisplayLink hardware. This \"Vino\" driver was intended to be an open-source kernel driver for modern DisplayLink USB docks with hopes of eventually going to the mainline kernel. But Synaptics ultimately issued legal threats to take the driver down. In a surprising twist, the open-source Vino ...",
+    "link": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
+    "date": "Sat, 05 Dec 2026 15:36:28 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Opinion: Why So Many Open-Source Projects Burn Out",
+    "title_pt": "Opinion: Why So Many Open-Source Projects Burn Out",
+    "summary_en": "The following is a Phoronix reader provided guest opinion piece on the topic of open-source burn-out increasingly facing community/personal open-source software projects...",
+    "summary_pt": "The following is a Phoronix reader provided guest opinion piece on the topic of open-source burn-out increasingly facing community/personal open-source software projects...",
+    "link": "https://www.phoronix.com/news/Open-Source-Burn-Out",
+    "date": "Sat, 05 Dec 2026 14:10:00 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "Parrot OS 7.5 Security-Focused Distro Released with Hyprland Edition",
     "title_pt": "Parrot OS 7.5 Security-Focused Distro Released with Hyprland Edition",
