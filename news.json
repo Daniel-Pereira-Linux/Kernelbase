@@ -1,5 +1,59 @@
 [
   {
+    "source": "LWN",
+    "title_en": "Five more stable kernel updates",
+    "title_pt": "Five more stable kernel updates",
+    "summary_en": "The\n 7.3.8 ,\n 6.18.67 ,\n 6.12.121 ,\n 6.6.164 , and\n 6.1.194 \nstable kernel updates have been released; each contains another large set\nof important fixes.",
+    "summary_pt": "The\n 7.3.8 ,\n 6.18.67 ,\n 6.12.121 ,\n 6.6.164 , and\n 6.1.194 \nstable kernel updates have been released; each contains another large set\nof important fixes.",
+    "link": "https://lwn.net/Articles/1111654/",
+    "date": "Sun, 06 Dec 2026 15:09:49 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "First Linux Patch Appears For Intel Wildcat Lake R",
+    "title_pt": "First Linux Patch Appears For Intel Wildcat Lake R",
+    "summary_en": "The first patch surfaced on the Linux kernel mailing list this week for \"Wildcat Lake R\". There have been rumors of a Wildcat Lake Refresh launching in 2027 to provide more performance and on the Intel 18A-P process while \"Panther Lake R\" has also appeared in the Linux kernel in recent months as the rugged version of Panther Lake...",
+    "summary_pt": "The first patch surfaced on the Linux kernel mailing list this week for \"Wildcat Lake R\". There have been rumors of a Wildcat Lake Refresh launching in 2027 to provide more performance and on the Intel 18A-P process while \"Panther Lake R\" has also appeared in the Linux kernel in recent months as the rugged version of Panther Lake...",
+    "link": "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux",
+    "date": "Sun, 06 Dec 2026 11:15:16 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s",
+    "title_pt": "Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s",
+    "summary_en": "The Linux kernel's in-tree ZlibDEFLATE code is used by various file-systems like Btrfs and F2FS for offering compression, the Crypto API, crash/panic diagnostics compression, and other areas. Yet that lib/zlib_deflate code within the kernel to now has been based on Zlib version 1.1.3. Zlib 1.1.3 debuted back in July of 1998. Finally for Linux 7.5 that in-kernel Zlib code is being updated agains...",
+    "summary_pt": "The Linux kernel's in-tree ZlibDEFLATE code is used by various file-systems like Btrfs and F2FS for offering compression, the Crypto API, crash/panic diagnostics compression, and other areas. Yet that lib/zlib_deflate code within the kernel to now has been based on Zlib version 1.1.3. Zlib 1.1.3 debuted back in July of 1998. Finally for Linux 7.5 that in-kernel Zlib code is being updated agains...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Zlib-Update",
+    "date": "Sun, 06 Dec 2026 07:37:16 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Android NDK Finally Supporting ARM64 Linux Hosts",
+    "title_pt": "Android NDK Finally Supporting ARM64 Linux Hosts",
+    "summary_en": "A surprisingly long overdue change to Android's Native Development Kit (NDK) for the upcoming r31 version is finally supporting ARM64 Linux hosts alongside x86_64...",
+    "summary_pt": "A surprisingly long overdue change to Android's Native Development Kit (NDK) for the upcoming r31 version is finally supporting ARM64 Linux hosts alongside x86_64...",
+    "link": "https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host",
+    "date": "Sun, 06 Dec 2026 06:44:41 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.4-rc6 Bringing Workaround For Micron 2100 and UMIS AM6B0 SSDs",
+    "title_pt": "Linux 7.4-rc6 Bringing Workaround For Micron 2100 and UMIS AM6B0 SSDs",
+    "summary_en": "The Linux 7.4-rc6 kernel release due out later today is heavy on NVMe fixes...In the AI era and with quirky hardware still coming to market...",
+    "summary_pt": "The Linux 7.4-rc6 kernel release due out later today is heavy on NVMe fixes...In the AI era and with quirky hardware still coming to market...",
+    "link": "https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes",
+    "date": "Sun, 06 Dec 2026 06:28:10 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "GNOME-Focused Moose Local AI App Reaches v1.0",
+    "title_pt": "GNOME-Focused Moose Local AI App Reaches v1.0",
+    "summary_en": "Moose is one of the applications working on local AI integration for the GNOME desktop. The third-party project built around GTK/libadwaita and leveraging Ollama for the heavy lifting is now at version 1.0...",
+    "summary_pt": "Moose is one of the applications working on local AI integration for the GNOME desktop. The third-party project built around GTK/libadwaita and leveraging Ollama for the heavy lifting is now at version 1.0...",
+    "link": "https://www.phoronix.com/news/GNOME-Moose-1.0",
+    "date": "Sun, 06 Dec 2026 06:05:53 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "FreeBSD 15.2 Release Delayed Due To AI-Driven Security Advisories & Other Fixes",
     "title_pt": "FreeBSD 15.2 Release Delayed Due To AI-Driven Security Advisories & Other Fixes",
