@@ -1,6 +1,168 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "IceWM 4.2 Lightweight Window Manager Released with Various Improvements",
+    "title_pt": "IceWM 4.2 Lightweight Window Manager Released with Various Improvements",
+    "summary_en": "IceWM 4.2 lightweight window manager is now available with drag-and-drop support for the scrollbars in the window list and other changes. \n The post  IceWM 4.2 Lightweight Window Manager Released with Various Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "IceWM 4.2 lightweight window manager is now available with drag-and-drop support for the scrollbars in the window list and other changes. \n The post  IceWM 4.2 Lightweight Window Manager Released with Various Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/icewm-4-2-lightweight-window-manager-released-with-various-improvements",
+    "date": "Mon, 07 Dec 2026 22:41:31 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Mozilla Firefox 163 Is Now Available for Public Beta Testing, Here’s What to Expect",
+    "title_pt": "Mozilla Firefox 163 Is Now Available for Public Beta Testing, Here’s What to Expect",
+    "summary_en": "Mozilla Firefox 163 open-source web browser is now available for public beta testing with various new features and improvements for all supported platforms. \n The post  Mozilla Firefox 163 Is Now Available for Public Beta Testing, Here’s What to Expect  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Mozilla Firefox 163 open-source web browser is now available for public beta testing with various new features and improvements for all supported platforms. \n The post  Mozilla Firefox 163 Is Now Available for Public Beta Testing, Here’s What to Expect  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/mozilla-firefox-163-is-now-available-for-public-beta-testing-heres-what-to-expect",
+    "date": "Mon, 07 Dec 2026 19:34:16 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Raspberry Pi 5, CM5, and 500 Series Now Support Suspend to RAM",
+    "title_pt": "Raspberry Pi 5, CM5, and 500 Series Now Support Suspend to RAM",
+    "summary_en": "Raspberry Pi 5, Raspberry Pi Compute Module 5, Raspberry Pi 500, and Raspberry Pi 500+ now support suspend to RAM. Here's how to try it out right now! \n The post  Raspberry Pi 5, CM5, and 500 Series Now Support Suspend to RAM  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Raspberry Pi 5, Raspberry Pi Compute Module 5, Raspberry Pi 500, and Raspberry Pi 500+ now support suspend to RAM. Here's how to try it out right now! \n The post  Raspberry Pi 5, CM5, and 500 Series Now Support Suspend to RAM  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/raspberry-pi-5-cm5-and-500-series-now-support-suspend-to-ram",
+    "date": "Mon, 07 Dec 2026 12:06:02 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Shelly 3.4.3 Improves Flatpak and AppImage Support, Makes AUR Builds Friendlier",
+    "title_pt": "Shelly 3.4.3 Improves Flatpak and AppImage Support, Makes AUR Builds Friendlier",
+    "summary_en": "Shelly 3.4.3 graphical package manager for Arch Linux distributions is now available for download with a Utilities page in the TUI, Flatpak and AppImage improvements, and more. \n The post  Shelly 3.4.3 Improves Flatpak and AppImage Support, Makes AUR Builds Friendlier  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not sc...",
+    "summary_pt": "Shelly 3.4.3 graphical package manager for Arch Linux distributions is now available for download with a Utilities page in the TUI, Flatpak and AppImage improvements, and more. \n The post  Shelly 3.4.3 Improves Flatpak and AppImage Support, Makes AUR Builds Friendlier  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not sc...",
+    "link": "https://9to5linux.com/shelly-3-4-3-improves-flatpak-and-appimage-support-makes-aur-builds-friendlier",
+    "date": "Mon, 07 Dec 2026 09:19:29 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] A native API for Linux configuration: varlink + systemd",
+    "title_pt": "[$] A native API for Linux configuration: varlink + systemd",
+    "summary_en": "At  Open\nSource Summit Europe  2026, held in Prague, Czechia in October, Lennart\nPoettering gave a presentation on the  varlink  interprocess-communication\nmechanism and how systemd is using it to provide remote-access APIs for\ncontrolling Linux systems.  Varlink is fairly minimal, unlike  D-Bus , which\nis effectively being replaced in systemd; existing D-Bus functionality is\nbeing maintained, ...",
+    "summary_pt": "At  Open\nSource Summit Europe  2026, held in Prague, Czechia in October, Lennart\nPoettering gave a presentation on the  varlink  interprocess-communication\nmechanism and how systemd is using it to provide remote-access APIs for\ncontrolling Linux systems.  Varlink is fairly minimal, unlike  D-Bus , which\nis effectively being replaced in systemd; existing D-Bus functionality is\nbeing maintained, ...",
+    "link": "https://lwn.net/Articles/1107815/",
+    "date": "Mon, 07 Dec 2026 17:36:05 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Monday",
+    "title_pt": "Security updates for Monday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (389-ds-base, dnsmasq, fence-agents, firefox, freeradius, glib2, ipa, kernel, mariadb:10.11, mstflint, perl-HTTP-Date, postgresql-odbc, postgresql18, postgresql:16, python3, and thunderbird),  Debian  (chromium, corosync-qdevice, ffmpeg, freerdp2, kernel, libde265, libheif, opensc, openvpn, prosody, rtpengine, and shibboleth-sp),  Fedora  (c-icap...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (389-ds-base, dnsmasq, fence-agents, firefox, freeradius, glib2, ipa, kernel, mariadb:10.11, mstflint, perl-HTTP-Date, postgresql-odbc, postgresql18, postgresql:16, python3, and thunderbird),  Debian  (chromium, corosync-qdevice, ffmpeg, freerdp2, kernel, libde265, libheif, opensc, openvpn, prosody, rtpengine, and shibboleth-sp),  Fedora  (c-icap...",
+    "link": "https://lwn.net/Articles/1112004/",
+    "date": "Mon, 07 Dec 2026 14:27:24 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux Patches Posted Today For Dozens Of Critical & High Rated Kernel Bugs",
+    "title_pt": "Linux Patches Posted Today For Dozens Of Critical & High Rated Kernel Bugs",
+    "summary_en": "It looks like it's going to be another busy week in the Linux kernel development space with the seemingly never-ending flow of security bugs discovered via AI/LLMs...",
+    "summary_pt": "It looks like it's going to be another busy week in the Linux kernel development space with the seemingly never-ending flow of security bugs discovered via AI/LLMs...",
+    "link": "https://www.phoronix.com/news/Dozens-Critical-Linux-Patches",
+    "date": "Mon, 07 Dec 2026 17:00:10 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "LLVM Begins Merging Intel's GPU Portable ISA - PISA Is Their Answer To NVIDIA's PTX",
+    "title_pt": "LLVM Begins Merging Intel's GPU Portable ISA - PISA Is Their Answer To NVIDIA's PTX",
+    "summary_en": "This year Intel's GPU software developers have been working a lot on PISA as their new GPU portable ISA. PISA is a programming model and ISA for general purpose parallel programming that i designed to offe \"close to the metal\" performance while being portable across different GPU models/families. Intel's PISA is akin to NVIDIA's PTX intermediate representation / ISA...",
+    "summary_pt": "This year Intel's GPU software developers have been working a lot on PISA as their new GPU portable ISA. PISA is a programming model and ISA for general purpose parallel programming that i designed to offe \"close to the metal\" performance while being portable across different GPU models/families. Intel's PISA is akin to NVIDIA's PTX intermediate representation / ISA...",
+    "link": "https://www.phoronix.com/news/LLVM-Begins-Landing-Intel-PISA",
+    "date": "Mon, 07 Dec 2026 16:35:04 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Kwi 0.2 Released As KDE's New & Very Promising Terminal Emulator",
+    "title_pt": "Kwi 0.2 Released As KDE's New & Very Promising Terminal Emulator",
+    "summary_en": "Kwi 0.2 is out today as the newest feature release to this new and very promising terminal emulator for the KDE Plasma desktop...",
+    "summary_pt": "Kwi 0.2 is out today as the newest feature release to this new and very promising terminal emulator for the KDE Plasma desktop...",
+    "link": "https://www.phoronix.com/news/Kwi-0.2-Released",
+    "date": "Mon, 07 Dec 2026 16:09:21 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "BIG TCP Packets Coming To IP Tunnels In Linux 7.5 For Higher Throughput",
+    "title_pt": "BIG TCP Packets Coming To IP Tunnels In Linux 7.5 For Higher Throughput",
+    "summary_en": "Building upon Linux's BIG TCP support that allows for larger TSO.GRO packet sizes and can yield some significant performance improvements, BIG TCP packets are next coming to IP tunnel functionality in Linux...",
+    "summary_pt": "Building upon Linux's BIG TCP support that allows for larger TSO.GRO packet sizes and can yield some significant performance improvements, BIG TCP packets are next coming to IP tunnel functionality in Linux...",
+    "link": "https://www.phoronix.com/news/IP-Tunnels-BIG-TCP-Packets",
+    "date": "Mon, 07 Dec 2026 13:52:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linus Torvalds Uncovers One-Line Ath10k Linux Driver Fix After Years Of Unreliable WiFi",
+    "title_pt": "Linus Torvalds Uncovers One-Line Ath10k Linux Driver Fix After Years Of Unreliable WiFi",
+    "summary_en": "For the first time in years, one of Linus Torvalds' laptops has long-term reliability for its WiFi after he uncovered a one-line change to the Ath10k wireless driver. That fix is now merged for the Linux 7.4 kernel and potentially benefiting other wireless adapters too on this Qualcomm Atheros QCA988x / 802.11ac driver...",
+    "summary_pt": "For the first time in years, one of Linus Torvalds' laptops has long-term reliability for its WiFi after he uncovered a one-line change to the Ath10k wireless driver. That fix is now merged for the Linux 7.4 kernel and potentially benefiting other wireless adapters too on this Qualcomm Atheros QCA988x / 802.11ac driver...",
+    "link": "https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix",
+    "date": "Mon, 07 Dec 2026 11:27:25 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD AOCC 6.0 Compiler Performance On Ryzen AI Max vs. GCC & Clang",
+    "title_pt": "AMD AOCC 6.0 Compiler Performance On Ryzen AI Max vs. GCC & Clang",
+    "summary_en": "Last month when AMD announced the EPYC 9006 SP7 availability, they also quietly released AOCC 6.0 as the newest version of their in-house LLVM/Clang-derived compiler optimized for Zen CPUs. I haven't yet had the time to try out AOCC 6.0 on the new EPYC 9006 (Zen 6) processors, but for those curious how AOCC 6.0 is performing with Zen 5 CPUs, here is a look on Ryzen AI Max+ \"Strix Halo\" compared...",
+    "summary_pt": "Last month when AMD announced the EPYC 9006 SP7 availability, they also quietly released AOCC 6.0 as the newest version of their in-house LLVM/Clang-derived compiler optimized for Zen CPUs. I haven't yet had the time to try out AOCC 6.0 on the new EPYC 9006 (Zen 6) processors, but for those curious how AOCC 6.0 is performing with Zen 5 CPUs, here is a look on Ryzen AI Max+ \"Strix Halo\" compared...",
+    "link": "https://www.phoronix.com/review/amd-aocc-6-halo",
+    "date": "Mon, 07 Dec 2026 09:40:53 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "LLVM Changes Arrow Lake & Panther Lake To Using Lunar Lake Scheduling Model",
+    "title_pt": "LLVM Changes Arrow Lake & Panther Lake To Using Lunar Lake Scheduling Model",
+    "summary_en": "The LLVM compiler stack has changed its Intel Arrow Lake, Panther Lake, and Wildcat Lake targeted code to use  the Lunar Lake scheduling model rather than the old Alder Lake model...",
+    "summary_pt": "The LLVM compiler stack has changed its Intel Arrow Lake, Panther Lake, and Wildcat Lake targeted code to use  the Lunar Lake scheduling model rather than the old Alder Lake model...",
+    "link": "https://www.phoronix.com/news/LLVM-Model-Arrow-Panther-Lake",
+    "date": "Mon, 07 Dec 2026 09:00:44 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Faster MD RAID6 Is On The Way For Linux x86_64 Systems",
+    "title_pt": "Faster MD RAID6 Is On The Way For Linux x86_64 Systems",
+    "summary_en": "A small set of patches to the Linux MD RAID6 code is set o provide some modest performance boosts for Linux x86_64 RAID6 setups thanks to reworking some of the hand-written Assembly code...",
+    "summary_pt": "A small set of patches to the Linux MD RAID6 code is set o provide some modest performance boosts for Linux x86_64 RAID6 setups thanks to reworking some of the hand-written Assembly code...",
+    "link": "https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64",
+    "date": "Mon, 07 Dec 2026 08:20:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "QEMU Now Allowing AI Contributions, Restricting Scope Of Security Disclosures",
+    "title_pt": "QEMU Now Allowing AI Contributions, Restricting Scope Of Security Disclosures",
+    "summary_en": "QEMU as an important part of the open-source Linux virtualization stack formerly banned AI-based contributions. But as AI/LLMs have improved and facing the realities of today, QEMU will now permit reasonable AI usage. QEMU is also now restricting the scope of security disclosures in QEMU's codebase due to the overwhelming number of bug reports in recent months...",
+    "summary_pt": "QEMU as an important part of the open-source Linux virtualization stack formerly banned AI-based contributions. But as AI/LLMs have improved and facing the realities of today, QEMU will now permit reasonable AI usage. QEMU is also now restricting the scope of security disclosures in QEMU's codebase due to the overwhelming number of bug reports in recent months...",
+    "link": "https://www.phoronix.com/news/QEMU-AI-Changes",
+    "date": "Mon, 07 Dec 2026 07:56:49 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "CachyOS Finding Great Success With Profile Guided Optimizations (PGO)",
+    "title_pt": "CachyOS Finding Great Success With Profile Guided Optimizations (PGO)",
+    "summary_en": "Developers behind the Arch Linux based CachyOS have been recently going through and re-evaluating their packages with the compiler-based Profile Guided Optimizations (PGO). Various packages have been fixed while some packages are newly PGO optimized...",
+    "summary_pt": "Developers behind the Arch Linux based CachyOS have been recently going through and re-evaluating their packages with the compiler-based Profile Guided Optimizations (PGO). Various packages have been fixed while some packages are newly PGO optimized...",
+    "link": "https://www.phoronix.com/news/CachyOS-More-PGO-EOY2026",
+    "date": "Mon, 07 Dec 2026 06:31:14 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Ready With The Guest Support For AMD's Enhanced SMT Protection",
+    "title_pt": "Linux 7.5 Ready With The Guest Support For AMD's Enhanced SMT Protection",
+    "summary_en": "Enhanced SMT Protection \"ESMTP\" is a new feature of newer (Zen 5+) AMD EPYC server processors with SEV-SNP to ensure sibling threads of a CPU core are either in an idle state in host more or executing a vCPU from the same VM. ESMTP also supports defining the relationship between vCPUs for noting which vCPUs may run on the same CPU core. With the upcoming Linux 7.5 kernel, the guest support for ...",
+    "summary_pt": "Enhanced SMT Protection \"ESMTP\" is a new feature of newer (Zen 5+) AMD EPYC server processors with SEV-SNP to ensure sibling threads of a CPU core are either in an idle state in host more or executing a vCPU from the same VM. ESMTP also supports defining the relationship between vCPUs for noting which vCPUs may run on the same CPU core. With the upcoming Linux 7.5 kernel, the guest support for ...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-AMD-Guest-ESMT",
+    "date": "Mon, 07 Dec 2026 06:23:23 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Raspberry Pi 5 Finally Sees Suspend To RAM Support",
+    "title_pt": "Raspberry Pi 5 Finally Sees Suspend To RAM Support",
+    "summary_en": "The Raspberry Pi 5, Raspberry Pi CM5, and Raspberry Pi 500/500+ devices now have preview-level support for Suspend To RAM...",
+    "summary_pt": "The Raspberry Pi 5, Raspberry Pi CM5, and Raspberry Pi 500/500+ devices now have preview-level support for Suspend To RAM...",
+    "link": "https://www.phoronix.com/news/Raspberry-Pi-5-Suspend-To-RAM",
+    "date": "Mon, 07 Dec 2026 05:57:35 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Cairo-Dock 3.7 Improves COSMIC and Wayfire Support, Drops GNOME 50 Support",
     "title_pt": "Cairo-Dock 3.7 Improves COSMIC and Wayfire Support, Drops GNOME 50 Support",
     "summary_en": "Cairo-Dock 3.7 is now available for download as a major update to this dock-like application for your GNU/Linux desktop with improved COSMIC and Wayfire support. \n The post  Cairo-Dock 3.7 Improves COSMIC and Wayfire Support, Drops GNOME 50 Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
