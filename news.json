@@ -1,5 +1,32 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "9to5Linux Weekly Roundup: December 6th, 2026",
+    "title_pt": "9to5Linux Weekly Roundup: December 6th, 2026",
+    "summary_en": "9to5Linux Weekly Roundup for December 6th 2026, brings news about Linux 5.10 and Linux 5.15 EOL, COSMIC 1.12, 4MLinux 53.0, Armbian 26.11, KDE Plasma 6.8.4, Slax Linux 2026.12, Wireshark 5.0, Mabox Linux 26.11, Fortnite on Linux, MocaccinoOS 26.12, FreeCAD 26.3, Ardour 9.11, Alpine Linux 3.25, Ultramarine 45, Calibre 9.20, Parrot OS 7.5, and more. \n The post  9to5Linux Weekly Roundup: December ...",
+    "summary_pt": "9to5Linux Weekly Roundup for December 6th 2026, brings news about Linux 5.10 and Linux 5.15 EOL, COSMIC 1.12, 4MLinux 53.0, Armbian 26.11, KDE Plasma 6.8.4, Slax Linux 2026.12, Wireshark 5.0, Mabox Linux 26.11, Fortnite on Linux, MocaccinoOS 26.12, FreeCAD 26.3, Ardour 9.11, Alpine Linux 3.25, Ultramarine 45, Calibre 9.20, Parrot OS 7.5, and more. \n The post  9to5Linux Weekly Roundup: December ...",
+    "link": "https://9to5linux.com/9to5linux-weekly-roundup-december-6th-2026",
+    "date": "Sun, 06 Dec 2026 18:51:40 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.4-rc6 Released With Plenty More AI Bug Fixes",
+    "title_pt": "Linux 7.4-rc6 Released With Plenty More AI Bug Fixes",
+    "summary_en": "While the Linux 7.4 kernel cycle should be slowing down with the \"-rc6\" now released, changes continue to flow heavy in this AI/LLM driven world. Linux 7.4 is still working toward the stable release before the end of December but patch activity remains high and hopefully will not interfere with Linus Torvalds' food-coma plans for the holidays...",
+    "summary_pt": "While the Linux 7.4 kernel cycle should be slowing down with the \"-rc6\" now released, changes continue to flow heavy in this AI/LLM driven world. Linux 7.4 is still working toward the stable release before the end of December but patch activity remains high and hopefully will not interfere with Linus Torvalds' food-coma plans for the holidays...",
+    "link": "https://www.phoronix.com/news/Linux-7.4-rc6",
+    "date": "Sun, 06 Dec 2026 18:19:44 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature",
+    "title_pt": "Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature",
+    "summary_en": "Earlier this year Intel introduced USB4STREAM to Linux for transferring raw packets from one host to another via USB4/Thunderbolt. This can allow for some nifty uses of high speed transfers over USB4 between systems. For Linux 7.5, they are preparing to introduce a new coupling feature to USB4STREAM to help with setups where more than two systems are connected via USB4...",
+    "summary_pt": "Earlier this year Intel introduced USB4STREAM to Linux for transferring raw packets from one host to another via USB4/Thunderbolt. This can allow for some nifty uses of high speed transfers over USB4 between systems. For Linux 7.5, they are preparing to introduce a new coupling feature to USB4STREAM to help with setups where more than two systems are connected via USB4...",
+    "link": "https://www.phoronix.com/news/USB4STREAM-Coupling",
+    "date": "Sun, 06 Dec 2026 15:32:27 -0500"
+  },
+  {
     "source": "LWN",
     "title_en": "Five more stable kernel updates",
     "title_pt": "Five more stable kernel updates",
