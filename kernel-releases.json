@@ -2,21 +2,21 @@
   "releases": [
     {
       "moniker": "mainline",
-      "version": "7.4-rc5",
+      "version": "7.4-rc6",
       "iseol": false,
       "released": {
-        "timestamp": 1795990815,
-        "isodate": "2026-11-29"
+        "timestamp": 1796596436,
+        "isodate": "2026-12-06"
       },
-      "source": "https://git.kernel.org/torvalds/t/linux-7.4-rc5.tar.gz",
+      "source": "https://git.kernel.org/torvalds/t/linux-7.4-rc6.tar.gz",
       "pgp": null,
       "patch": {
-        "full": "https://git.kernel.org/torvalds/p/v7.4-rc5/v7.3",
-        "incremental": "https://git.kernel.org/torvalds/p/v7.4-rc5/v7.4-rc4"
+        "full": "https://git.kernel.org/torvalds/p/v7.4-rc6/v7.3",
+        "incremental": "https://git.kernel.org/torvalds/p/v7.4-rc6/v7.4-rc5"
       },
       "changelog": null,
-      "gitweb": "https://git.kernel.org/torvalds/h/v7.4-rc5",
-      "diffview": "https://git.kernel.org/torvalds/ds/v7.4-rc5/v7.4-rc4"
+      "gitweb": "https://git.kernel.org/torvalds/h/v7.4-rc6",
+      "diffview": "https://git.kernel.org/torvalds/ds/v7.4-rc6/v7.4-rc5"
     },
     {
       "moniker": "stable",
