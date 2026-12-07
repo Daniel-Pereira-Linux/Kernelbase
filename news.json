@@ -1,6 +1,24 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "Cairo-Dock 3.7 Improves COSMIC and Wayfire Support, Drops GNOME 50 Support",
+    "title_pt": "Cairo-Dock 3.7 Improves COSMIC and Wayfire Support, Drops GNOME 50 Support",
+    "summary_en": "Cairo-Dock 3.7 is now available for download as a major update to this dock-like application for your GNU/Linux desktop with improved COSMIC and Wayfire support. \n The post  Cairo-Dock 3.7 Improves COSMIC and Wayfire Support, Drops GNOME 50 Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Cairo-Dock 3.7 is now available for download as a major update to this dock-like application for your GNU/Linux desktop with improved COSMIC and Wayfire support. \n The post  Cairo-Dock 3.7 Improves COSMIC and Wayfire Support, Drops GNOME 50 Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/cairo-dock-3-7-improves-cosmic-and-wayfire-support-drops-gnome-50-support",
+    "date": "Mon, 07 Dec 2026 03:14:49 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Kernel prepatch 7.4-rc6",
+    "title_pt": "Kernel prepatch 7.4-rc6",
+    "summary_en": "The  7.4-rc6  kernel prepatch is out for\ntesting.  Linus said that things are beginning to settle, and is\nencouraging maintainers to get their 7.5 pull requests ready early:\n \n \n\tPut another way: the next merge window will be a very leisurely one\n\tand I expect to drag my feet because I have family around and other\n\tthings to do. But that does *not* mean that pull requests could\n\tthen be late.\n ...",
+    "summary_pt": "The  7.4-rc6  kernel prepatch is out for\ntesting.  Linus said that things are beginning to settle, and is\nencouraging maintainers to get their 7.5 pull requests ready early:\n \n \n\tPut another way: the next merge window will be a very leisurely one\n\tand I expect to drag my feet because I have family around and other\n\tthings to do. But that does *not* mean that pull requests could\n\tthen be late.\n ...",
+    "link": "https://lwn.net/Articles/1111669/",
+    "date": "Mon, 07 Dec 2026 00:22:57 +0000"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "9to5Linux Weekly Roundup: December 6th, 2026",
     "title_pt": "9to5Linux Weekly Roundup: December 6th, 2026",
     "summary_en": "9to5Linux Weekly Roundup for December 6th 2026, brings news about Linux 5.10 and Linux 5.15 EOL, COSMIC 1.12, 4MLinux 53.0, Armbian 26.11, KDE Plasma 6.8.4, Slax Linux 2026.12, Wireshark 5.0, Mabox Linux 26.11, Fortnite on Linux, MocaccinoOS 26.12, FreeCAD 26.3, Ardour 9.11, Alpine Linux 3.25, Ultramarine 45, Calibre 9.20, Parrot OS 7.5, and more. \n The post  9to5Linux Weekly Roundup: December ...",
