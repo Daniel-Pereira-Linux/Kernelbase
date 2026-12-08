@@ -1,6 +1,69 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "Mozilla Firefox 162 Is Now Available for Download, Here’s What’s New",
+    "title_pt": "Mozilla Firefox 162 Is Now Available for Download, Here’s What’s New",
+    "summary_en": "Mozilla Firefox 162 open-source web browser is now available for download with support for restoring windows to their saved positions on GNOME 51 and later. \n The post  Mozilla Firefox 162 Is Now Available for Download, Here’s What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Mozilla Firefox 162 open-source web browser is now available for download with support for restoring windows to their saved positions on GNOME 51 and later. \n The post  Mozilla Firefox 162 Is Now Available for Download, Here’s What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/mozilla-firefox-162-is-now-available-for-download-heres-whats-new",
+    "date": "Tue, 08 Dec 2026 04:00:40 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "OpenShot 4.3 Open-Source Video Editor Released with Vulkan GPU Acceleration",
+    "title_pt": "OpenShot 4.3 Open-Source Video Editor Released with Vulkan GPU Acceleration",
+    "summary_en": "OpenShot 4.3 open-source video editor is now available for download with Vulkan GPU acceleration for preview, compositing, and many effects, two new effects, and other changes. \n The post  OpenShot 4.3 Open-Source Video Editor Released with Vulkan GPU Acceleration  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "OpenShot 4.3 open-source video editor is now available for download with Vulkan GPU acceleration for preview, compositing, and many effects, two new effects, and other changes. \n The post  OpenShot 4.3 Open-Source Video Editor Released with Vulkan GPU Acceleration  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/openshot-4-3-open-source-video-editor-released-with-vulkan-gpu-acceleration",
+    "date": "Tue, 08 Dec 2026 01:15:25 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Slax Linux 2026.13 Is Out with a New Sign-In and Multilingual Support",
+    "title_pt": "Slax Linux 2026.13 Is Out with a New Sign-In and Multilingual Support",
+    "summary_en": "Slax Linux 2026.13 portable Linux distribution based on Debian is now available for download with multilingual support, a new sign-in, and more. \n The post  Slax Linux 2026.13 Is Out with a New Sign-In and Multilingual Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Slax Linux 2026.13 portable Linux distribution based on Debian is now available for download with multilingual support, a new sign-in, and more. \n The post  Slax Linux 2026.13 Is Out with a New Sign-In and Multilingual Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/slax-linux-2026-13-is-out-with-a-new-sign-in-and-multilingual-support",
+    "date": "Tue, 08 Dec 2026 00:37:21 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Firefox 162 Released As A Useful Update For GNOME Users",
+    "title_pt": "Firefox 162 Released As A Useful Update For GNOME Users",
+    "summary_en": "Firefox 162.0 is out today as the newest bi-weekly update to this open-source web browser...",
+    "summary_pt": "Firefox 162.0 is out today as the newest bi-weekly update to this open-source web browser...",
+    "link": "https://www.phoronix.com/news/Firefox-162-Released",
+    "date": "Tue, 08 Dec 2026 05:52:55 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "OpenShot 4.3 Video Editor Brings Full Vulkan Video Pipeline",
+    "title_pt": "OpenShot 4.3 Video Editor Brings Full Vulkan Video Pipeline",
+    "summary_en": "The OpenShot 4.3 video editor was released on Monday for those on Linux, macOS, and Windows looking for a modern free software video editing solution. Most exciting with OpenShot 4.3 is introducing a full Vulkan-accelerated video pipeline...",
+    "summary_pt": "The OpenShot 4.3 video editor was released on Monday for those on Linux, macOS, and Windows looking for a modern free software video editing solution. Most exciting with OpenShot 4.3 is introducing a full Vulkan-accelerated video pipeline...",
+    "link": "https://www.phoronix.com/news/OpenShot-4.3",
+    "date": "Tue, 08 Dec 2026 05:41:07 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "FreeBSD 16.0 Prepares For A Packaged Base System With pkgbase",
+    "title_pt": "FreeBSD 16.0 Prepares For A Packaged Base System With pkgbase",
+    "summary_en": "Available as a technology preview since FreeBSD 15.0 has been the ability to install FreeBSD's base system in a packaged format \"pkgbase\" for improving the security and release processes. With FreeBSD 16.0, pkgbase will be the sole supported method for deploying the base system compared to the existing distribution sets approach...",
+    "summary_pt": "Available as a technology preview since FreeBSD 15.0 has been the ability to install FreeBSD's base system in a packaged format \"pkgbase\" for improving the security and release processes. With FreeBSD 16.0, pkgbase will be the sole supported method for deploying the base system compared to the existing distribution sets approach...",
+    "link": "https://www.phoronix.com/news/FreeBSD-16-pkgbase",
+    "date": "Tue, 08 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD's FastFlowLM NPU Backend For Ryzen AI Now \"Fully Open-Source\"",
+    "title_pt": "AMD's FastFlowLM NPU Backend For Ryzen AI Now \"Fully Open-Source\"",
+    "summary_en": "FastFlowLM \"FLM\" is the local AI inference runtime built for NPUs built out of university research and released as open-source while focusing on Ryzen AI NPU support and ultimately the developers joining AMD this past summer. FastFlowLM is what finally made AMD Ryzen AI NPUs useful under Linux since earlier this year. While an open-source project, it turns out there were some non-open-source bl...",
+    "summary_pt": "FastFlowLM \"FLM\" is the local AI inference runtime built for NPUs built out of university research and released as open-source while focusing on Ryzen AI NPU support and ultimately the developers joining AMD this past summer. FastFlowLM is what finally made AMD Ryzen AI NPUs useful under Linux since earlier this year. While an open-source project, it turns out there were some non-open-source bl...",
+    "link": "https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source",
+    "date": "Mon, 07 Dec 2026 20:30:05 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "IceWM 4.2 Lightweight Window Manager Released with Various Improvements",
     "title_pt": "IceWM 4.2 Lightweight Window Manager Released with Various Improvements",
     "summary_en": "IceWM 4.2 lightweight window manager is now available with drag-and-drop support for the scrollbars in the window list and other changes. \n The post  IceWM 4.2 Lightweight Window Manager Released with Various Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
