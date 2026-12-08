@@ -1,6 +1,168 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "GNOME 51.2 Desktop Environment Improves Mutter Screen Capture Frame Rate",
+    "title_pt": "GNOME 51.2 Desktop Environment Improves Mutter Screen Capture Frame Rate",
+    "summary_en": "GNOME 51.2 is now available as the second point release to the GNOME 51 desktop environment series with more bug fixes and improvements for core components and GNOME apps. \n The post  GNOME 51.2 Desktop Environment Improves Mutter Screen Capture Frame Rate  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "GNOME 51.2 is now available as the second point release to the GNOME 51 desktop environment series with more bug fixes and improvements for core components and GNOME apps. \n The post  GNOME 51.2 Desktop Environment Improves Mutter Screen Capture Frame Rate  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/gnome-51-2-desktop-environment-improves-mutter-screen-capture-frame-rate",
+    "date": "Tue, 08 Dec 2026 23:11:23 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Thunderbird 162 Open-Source Email Client Is Out with Various Improvements",
+    "title_pt": "Thunderbird 162 Open-Source Email Client Is Out with Various Improvements",
+    "summary_en": "Mozilla Thunderbird 162 open-source email client is now available for download with support for updating system add-ons without a full Thunderbird update and other changes. \n The post  Thunderbird 162 Open-Source Email Client Is Out with Various Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Mozilla Thunderbird 162 open-source email client is now available for download with support for updating system add-ons without a full Thunderbird update and other changes. \n The post  Thunderbird 162 Open-Source Email Client Is Out with Various Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/thunderbird-162-open-source-email-client-is-out-with-various-improvements",
+    "date": "Tue, 08 Dec 2026 18:36:28 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Tails 7.19 Anonymous Linux Distro Released with Persistent Storage Improvements",
+    "title_pt": "Tails 7.19 Anonymous Linux Distro Released with Persistent Storage Improvements",
+    "summary_en": "Tails 7.19 anonymous Linux distribution is now available for download with various Persistent Storage improvements and updated components. \n The post  Tails 7.19 Anonymous Linux Distro Released with Persistent Storage Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Tails 7.19 anonymous Linux distribution is now available for download with various Persistent Storage improvements and updated components. \n The post  Tails 7.19 Anonymous Linux Distro Released with Persistent Storage Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/tails-7-19-anonymous-linux-distro-released-with-persistent-storage-improvements",
+    "date": "Tue, 08 Dec 2026 17:19:22 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "DXVK 3.2.1 Fixes NVIDIA Blackwell GPU Hangs, Improves Turnip Driver Support",
+    "title_pt": "DXVK 3.2.1 Fixes NVIDIA Blackwell GPU Hangs, Improves Turnip Driver Support",
+    "summary_en": "DXVK 3.2.1 Vulkan-based implementation of D3D9, D3D10, and D3D11 for Linux / Wine is now available for download with small improvements and bug fixes. \n The post  DXVK 3.2.1 Fixes NVIDIA Blackwell GPU Hangs, Improves Turnip Driver Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "DXVK 3.2.1 Vulkan-based implementation of D3D9, D3D10, and D3D11 for Linux / Wine is now available for download with small improvements and bug fixes. \n The post  DXVK 3.2.1 Fixes NVIDIA Blackwell GPU Hangs, Improves Turnip Driver Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/dxvk-3-2-1-fixes-nvidia-blackwell-gpu-hangs-improves-turnip-driver-support",
+    "date": "Tue, 08 Dec 2026 14:07:44 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Transmission 4.1.5 Open-Source BitTorrent Client Released with Many Fixes",
+    "title_pt": "Transmission 4.1.5 Open-Source BitTorrent Client Released with Many Fixes",
+    "summary_en": "Transmission 4.1.5 open-source BitTorrent client is now available for download with various security and bug fixes, as well as improvements for the GTK, Qt, Web, and macOS clients. \n The post  Transmission 4.1.5 Open-Source BitTorrent Client Released with Many Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scra...",
+    "summary_pt": "Transmission 4.1.5 open-source BitTorrent client is now available for download with various security and bug fixes, as well as improvements for the GTK, Qt, Web, and macOS clients. \n The post  Transmission 4.1.5 Open-Source BitTorrent Client Released with Many Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scra...",
+    "link": "https://9to5linux.com/transmission-4-1-5-open-source-bittorrent-client-released-with-many-fixes",
+    "date": "Tue, 08 Dec 2026 13:49:28 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Firefox 162.0 released",
+    "title_pt": "Firefox 162.0 released",
+    "summary_en": "Version 162.0  of the Firefox web browser has been released, along with\n corresponding  ESR\n versions . Interesting changes include the ability to support streaming uploads, declarative push notifications, and the  --start-maximized  command-line flag, which does what it sounds like it does. Copying the current tab's URL via keyboard shortcut will now automatically strip tracking parameters, as...",
+    "summary_pt": "Version 162.0  of the Firefox web browser has been released, along with\n corresponding  ESR\n versions . Interesting changes include the ability to support streaming uploads, declarative push notifications, and the  --start-maximized  command-line flag, which does what it sounds like it does. Copying the current tab's URL via keyboard shortcut will now automatically strip tracking parameters, as...",
+    "link": "https://lwn.net/Articles/1112323/",
+    "date": "Tue, 08 Dec 2026 19:13:12 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] Debian APT may obsolete some repository configurations in 2027",
+    "title_pt": "[$] Debian APT may obsolete some repository configurations in 2027",
+    "summary_en": "A  critical\nsecurity flaw  (CVE-2026-109518) was recently discovered in Debian's  Advanced Package Tool \n(APT) that could have allowed the installation of an attacker-controlled\npackage, resulting in remote-code execution. While that was  quickly patched , the\nvulnerability has prompted APT maintainer, Julian Andres Klode, to\nstart removing some of APT's support for \" legacy repository\nformats ...",
+    "summary_pt": "A  critical\nsecurity flaw  (CVE-2026-109518) was recently discovered in Debian's  Advanced Package Tool \n(APT) that could have allowed the installation of an attacker-controlled\npackage, resulting in remote-code execution. While that was  quickly patched , the\nvulnerability has prompted APT maintainer, Julian Andres Klode, to\nstart removing some of APT's support for \" legacy repository\nformats ...",
+    "link": "https://lwn.net/Articles/1108845/",
+    "date": "Tue, 08 Dec 2026 15:00:11 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Bluefin \"Dakotaraptor\" beta release",
+    "title_pt": "Bluefin \"Dakotaraptor\" beta release",
+    "summary_en": "LWN  looked at the Bluefin distribution \nthree years ago; since then, the project has decided to drop the Fedora\nbase and build its distribution from scratch.  The result has now been  released\nin beta form :\n \n \n\tWe believe we can deliver a high-quality desktop using standard\n\tApache and CNCF projects without the need for intermediary legacy\n\tdistribution tooling. Bluefin should be able to sta...",
+    "summary_pt": "LWN  looked at the Bluefin distribution \nthree years ago; since then, the project has decided to drop the Fedora\nbase and build its distribution from scratch.  The result has now been  released\nin beta form :\n \n \n\tWe believe we can deliver a high-quality desktop using standard\n\tApache and CNCF projects without the need for intermediary legacy\n\tdistribution tooling. Bluefin should be able to sta...",
+    "link": "https://lwn.net/Articles/1112290/",
+    "date": "Tue, 08 Dec 2026 14:59:35 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Tuesday",
+    "title_pt": "Security updates for Tuesday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (firefox, glib2, haproxy, ipa, iscsi-initiator-utils, mariadb:10.11, mariadb:11.8, nodejs:22, qt5-qtbase, spice, thunderbird, tigervnc, and zstd),  Debian  (aegisub, corosync-qdevice, libcgi-pm-perl, strongswan, and wpa),  Fedora  (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-fil...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (firefox, glib2, haproxy, ipa, iscsi-initiator-utils, mariadb:10.11, mariadb:11.8, nodejs:22, qt5-qtbase, spice, thunderbird, tigervnc, and zstd),  Debian  (aegisub, corosync-qdevice, libcgi-pm-perl, strongswan, and wpa),  Fedora  (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-fil...",
+    "link": "https://lwn.net/Articles/1112286/",
+    "date": "Tue, 08 Dec 2026 14:28:19 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linus Torvalds Introduces New Linux Helpers To Avoid Control Speculation Issues",
+    "title_pt": "Linus Torvalds Introduces New Linux Helpers To Avoid Control Speculation Issues",
+    "summary_en": "After fixing a longstanding ath10k WiFi driver issue, Linus Torvalds this week turned to working on some new Linux core helpers for avoiding control speculation issues with Spectre V1 like scenarios...",
+    "summary_pt": "After fixing a longstanding ath10k WiFi driver issue, Linus Torvalds this week turned to working on some new Linux core helpers for avoiding control speculation issues with Spectre V1 like scenarios...",
+    "link": "https://www.phoronix.com/news/Linux-ternary-nospec",
+    "date": "Tue, 08 Dec 2026 18:25:20 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Solaris 11.4 SRU 97 Released - Working On Post-Quantum Cryptography, Adds Ripgrep",
+    "title_pt": "Solaris 11.4 SRU 97 Released - Working On Post-Quantum Cryptography, Adds Ripgrep",
+    "summary_en": "Oracle today released Solaris 11.4 SRU 97 as their latest update to the still-maintained Solaris operating system. This release is in fact a bit more notable than some of the recent Solaris SRUs...",
+    "summary_pt": "Oracle today released Solaris 11.4 SRU 97 as their latest update to the still-maintained Solaris operating system. This release is in fact a bit more notable than some of the recent Solaris SRUs...",
+    "link": "https://www.phoronix.com/news/Oracle-Solaris-11.4-SRU-97",
+    "date": "Tue, 08 Dec 2026 16:13:42 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD Releases MLIR-AIE 1.5 To Prepare For Next-Gen NPUs",
+    "title_pt": "AMD Releases MLIR-AIE 1.5 To Prepare For Next-Gen NPUs",
+    "summary_en": "In addition to this week's updated FastFlowLM with now a fully open-source NPU back-end, some additional AMD Ryzen AI NPU news  this week is the release today of MLIR-AIE 1.5...",
+    "summary_pt": "In addition to this week's updated FastFlowLM with now a fully open-source NPU back-end, some additional AMD Ryzen AI NPU news  this week is the release today of MLIR-AIE 1.5...",
+    "link": "https://www.phoronix.com/news/AMD-MLIR-AIE-1.5",
+    "date": "Tue, 08 Dec 2026 14:00:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "TrueNAS 27 Released For Linux 6.18 LTS + OpenZFS 2.4 Powered Network Storage Solution",
+    "title_pt": "TrueNAS 27 Released For Linux 6.18 LTS + OpenZFS 2.4 Powered Network Storage Solution",
+    "summary_en": "For those making use of TrueNAS as the Linux-based Network Attached Storage (NAS) operating system solution, TrueNAS 27 stable is out today for shipping the latest improvements...",
+    "summary_pt": "For those making use of TrueNAS as the Linux-based Network Attached Storage (NAS) operating system solution, TrueNAS 27 stable is out today for shipping the latest improvements...",
+    "link": "https://www.phoronix.com/news/TrueNAS-27-Released",
+    "date": "Tue, 08 Dec 2026 13:43:55 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Ubuntu 26.10 vs. Windows 11 On HP ZBook Ultra G1a Shows Dominant Strix Halo Performance For Linux",
+    "title_pt": "Ubuntu 26.10 vs. Windows 11 On HP ZBook Ultra G1a Shows Dominant Strix Halo Performance For Linux",
+    "summary_en": "With recently having hands-on again with the HP ZBook Ultra G1a powered by the AMD Ryzen AI Max+ PRO 395, as it shipped with Microsoft Windows 11 Pro by default I took the opportunity for a fresh look at the Windows 11 versus Linux performance on this high-end laptop. On Ubuntu 26.10 and even more so when moving to Linux 7.4 and Mesa 26.3-devel, the Strix Halo laptop performance is even stronge...",
+    "summary_pt": "With recently having hands-on again with the HP ZBook Ultra G1a powered by the AMD Ryzen AI Max+ PRO 395, as it shipped with Microsoft Windows 11 Pro by default I took the opportunity for a fresh look at the Windows 11 versus Linux performance on this high-end laptop. On Ubuntu 26.10 and even more so when moving to Linux 7.4 and Mesa 26.3-devel, the Strix Halo laptop performance is even stronge...",
+    "link": "https://www.phoronix.com/review/windows-linux-zbook-g1a-2026",
+    "date": "Tue, 08 Dec 2026 11:27:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "LLVM Seeing New AMD Zen 4 Scheduling Model Fixes/Enhancements",
+    "title_pt": "LLVM Seeing New AMD Zen 4 Scheduling Model Fixes/Enhancements",
+    "summary_en": "While AMD has been doing a better job beginning to enable their new Zen CPU targets earlier in the likes of GCC and LLVM/Clang, one area they -- along with Intel -- have room still for improvement is around better optimizing the compilers' scheduling models for their processors...",
+    "summary_pt": "While AMD has been doing a better job beginning to enable their new Zen CPU targets earlier in the likes of GCC and LLVM/Clang, one area they -- along with Intel -- have room still for improvement is around better optimizing the compilers' scheduling models for their processors...",
+    "link": "https://www.phoronix.com/news/LLVM-2026-Znver4-Sched-Fixes",
+    "date": "Tue, 08 Dec 2026 09:24:48 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "DXVK 3.2.1 Released To Workaround NVIDIA Driver Issue On Blackwell",
+    "title_pt": "DXVK 3.2.1 Released To Workaround NVIDIA Driver Issue On Blackwell",
+    "summary_en": "Following the recent DXVK 3.2 release, DXVK 3.2.1 is out today with several notable fixes...",
+    "summary_pt": "Following the recent DXVK 3.2 release, DXVK 3.2.1 is out today with several notable fixes...",
+    "link": "https://www.phoronix.com/news/DXVK-3.2.1",
+    "date": "Tue, 08 Dec 2026 08:48:17 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux Kernel Security Fixes Are Up 500% For The Year",
+    "title_pt": "Linux Kernel Security Fixes Are Up 500% For The Year",
+    "summary_en": "For those wanting to quantify how much AI/LLM activity is affecting Linux kernel development, security fixes to the Linux kernel are up 500% for 2026...",
+    "summary_pt": "For those wanting to quantify how much AI/LLM activity is affecting Linux kernel development, security fixes to the Linux kernel are up 500% for 2026...",
+    "link": "https://www.phoronix.com/news/Linux-500p-Security-Fixes",
+    "date": "Tue, 08 Dec 2026 06:24:45 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "HFS/HFS+ On Linux Being Fixed To Handle Timestamps After Year 2040",
+    "title_pt": "HFS/HFS+ On Linux Being Fixed To Handle Timestamps After Year 2040",
+    "summary_en": "It was just last year that Linux developers were looking at dropping the HFS and HFS+ file-system support but then maintainers ended up stepping in to maintain the Apple HFS/HFS+ drivers and improve them. Since then there has been a continued flow of fixes and minor enhancements to these aging file-system drivers...",
+    "summary_pt": "It was just last year that Linux developers were looking at dropping the HFS and HFS+ file-system support but then maintainers ended up stepping in to maintain the Apple HFS/HFS+ drivers and improve them. Since then there has been a continued flow of fixes and minor enhancements to these aging file-system drivers...",
+    "link": "https://www.phoronix.com/news/HFS-File-Systems-Year-2040",
+    "date": "Tue, 08 Dec 2026 06:09:26 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Mozilla Firefox 162 Is Now Available for Download, Here’s What’s New",
     "title_pt": "Mozilla Firefox 162 Is Now Available for Download, Here’s What’s New",
     "summary_en": "Mozilla Firefox 162 open-source web browser is now available for download with support for restoring windows to their saved positions on GNOME 51 and later. \n The post  Mozilla Firefox 162 Is Now Available for Download, Here’s What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
