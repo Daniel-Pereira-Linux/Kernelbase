@@ -1,5 +1,41 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "LVFS Serving More Than Three Million Linux Firmware Updates Per Month",
+    "title_pt": "LVFS Serving More Than Three Million Linux Firmware Updates Per Month",
+    "summary_en": "With the end of the calendar year fast approaching, Red Hat's Richard Hughes who leads the development of the Linux Vendor Firmware Service (LVFS) and Fwupd has provided some tidbits to recap the year...",
+    "summary_pt": "With the end of the calendar year fast approaching, Red Hat's Richard Hughes who leads the development of the Linux Vendor Firmware Service (LVFS) and Fwupd has provided some tidbits to recap the year...",
+    "link": "https://www.phoronix.com/news/LVFS-EOY2026",
+    "date": "Wed, 09 Dec 2026 06:12:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Adreno 829 & Adreno 753 Graphics To Be Supported By Linux 7.5",
+    "title_pt": "Adreno 829 & Adreno 753 Graphics To Be Supported By Linux 7.5",
+    "summary_en": "Rob Clark today sent out all of the Qualcomm MSM DRM driver updates intended for the upcoming Linux 7.5 merge window...",
+    "summary_pt": "Rob Clark today sent out all of the Qualcomm MSM DRM driver updates intended for the upcoming Linux 7.5 merge window...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-MSM",
+    "date": "Wed, 09 Dec 2026 05:59:38 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD Linux Graphics Driver Prepares An Easy Answer For \"Is This An APU?\"",
+    "title_pt": "AMD Linux Graphics Driver Prepares An Easy Answer For \"Is This An APU?\"",
+    "summary_en": "A low-hanging fruit of the AMDGPU Linux kernel graphics driver only now being addressed as we hit the end of 2026 and likely to be found in a 2027 Linux kernel release makes it easy for user-space scripts to determine whether the running graphics processor is an iGPU/APU...",
+    "summary_pt": "A low-hanging fruit of the AMDGPU Linux kernel graphics driver only now being addressed as we hit the end of 2026 and likely to be found in a 2027 Linux kernel release makes it easy for user-space scripts to determine whether the running graphics processor is an iGPU/APU...",
+    "link": "https://www.phoronix.com/news/AMDGPU-Linux-sysfs-APU",
+    "date": "Tue, 08 Dec 2026 20:52:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Space Grade Linux Foundation Launched By The Linux Foundation",
+    "title_pt": "Space Grade Linux Foundation Launched By The Linux Foundation",
+    "summary_en": "The Linux Foundation used their Open Source Summit Japan in Tokyo to announced the creation of the Space Grade Linux Foundation. The focus with this new foundation is on governing and maintaining this Yocto-based Linux flavor intended for space systems...",
+    "summary_pt": "The Linux Foundation used their Open Source Summit Japan in Tokyo to announced the creation of the Space Grade Linux Foundation. The focus with this new foundation is on governing and maintaining this Yocto-based Linux flavor intended for space systems...",
+    "link": "https://www.phoronix.com/news/Space-Grade-Linux-Foundation",
+    "date": "Tue, 08 Dec 2026 20:20:32 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "GNOME 51.2 Desktop Environment Improves Mutter Screen Capture Frame Rate",
     "title_pt": "GNOME 51.2 Desktop Environment Improves Mutter Screen Capture Frame Rate",
