@@ -1,6 +1,105 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "Mesa 26.3.2 Open-Source Graphics Stack Released with More Driver Fixes",
+    "title_pt": "Mesa 26.3.2 Open-Source Graphics Stack Released with More Driver Fixes",
+    "summary_en": "Mesa 26.3.2 is now available as the first bugfix update to the latest Mesa 26.3 stable series, bringing various improvements to the ANV, RADV, Dozen, NVK, Freedreno, and PanVK drivers. \n The post  Mesa 26.3.2 Open-Source Graphics Stack Released with More Driver Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scr...",
+    "summary_pt": "Mesa 26.3.2 is now available as the first bugfix update to the latest Mesa 26.3 stable series, bringing various improvements to the ANV, RADV, Dozen, NVK, Freedreno, and PanVK drivers. \n The post  Mesa 26.3.2 Open-Source Graphics Stack Released with More Driver Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scr...",
+    "link": "https://9to5linux.com/mesa-26-3-2-open-source-graphics-stack-released-with-more-driver-fixes",
+    "date": "Thu, 10 Dec 2026 17:45:16 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "KDE Gear 26.12 Software Suite Is Out with Many Improvements for KDE Apps",
+    "title_pt": "KDE Gear 26.12 Software Suite Is Out with Many Improvements for KDE Apps",
+    "summary_en": "KDE Gear 26.12 open-source software suite is now available with improvements to many of your favorite KDE applications. Here’s what’s new! \n The post  KDE Gear 26.12 Software Suite Is Out with Many Improvements for KDE Apps  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "KDE Gear 26.12 open-source software suite is now available with improvements to many of your favorite KDE applications. Here’s what’s new! \n The post  KDE Gear 26.12 Software Suite Is Out with Many Improvements for KDE Apps  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/kde-gear-26-12-software-suite-is-out-with-many-improvements-for-kde-apps",
+    "date": "Thu, 10 Dec 2026 10:04:17 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] Progress in the slow removal of high memory",
+    "title_pt": "[$] Progress in the slow removal of high memory",
+    "summary_en": "The Linux kernel has evolved considerably over the years, a process that\noften requires moving beyond core architectural decisions that no longer\nmake sense.  Doing so can take a long time; the  removal of the big kernel lock  required a\nfocused effort over many years.  The high-memory abstraction is another\naspect of the kernel's design that reflects an earlier era; on current\nsystems, it adds...",
+    "summary_pt": "The Linux kernel has evolved considerably over the years, a process that\noften requires moving beyond core architectural decisions that no longer\nmake sense.  Doing so can take a long time; the  removal of the big kernel lock  required a\nfocused effort over many years.  The high-memory abstraction is another\naspect of the kernel's design that reflects an earlier era; on current\nsystems, it adds...",
+    "link": "https://lwn.net/Articles/1111617/",
+    "date": "Thu, 10 Dec 2026 15:17:05 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Thursday",
+    "title_pt": "Security updates for Thursday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (flatpak, gcc-toolset-16-gcc, glib2, iscsi-initiator-utils, kernel, luksmeta, maven:3.8, netpbm, osbuild-composer, python-zstandard, python3.9, qt5-qtbase, resource-agents, rpm, valkey, wpa_supplicant, and zstd),  Debian  (apache2, containerd, exim4, firefox-esr, imagemagick, and thunderbird),  Fedora  (bpfman, curl, erlang-cowlib, exim, janus, p...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (flatpak, gcc-toolset-16-gcc, glib2, iscsi-initiator-utils, kernel, luksmeta, maven:3.8, netpbm, osbuild-composer, python-zstandard, python3.9, qt5-qtbase, resource-agents, rpm, valkey, wpa_supplicant, and zstd),  Debian  (apache2, containerd, exim4, firefox-esr, imagemagick, and thunderbird),  Fedora  (bpfman, curl, erlang-cowlib, exim, janus, p...",
+    "link": "https://lwn.net/Articles/1112853/",
+    "date": "Thu, 10 Dec 2026 14:17:13 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD EPYC 9996 & EPYC 9686F 1P Performance Benchmarks",
+    "title_pt": "AMD EPYC 9996 & EPYC 9686F 1P Performance Benchmarks",
+    "summary_en": "Today already marks one month since AMD announced availability of the EPYC 9006 SP7 series powered by Zen 6. What an incredibly fun month of benchmarking and as a Linux performance fanatic it was the highlight of my year. These new AMD EPYC Venice processors have shown incredible performance that is simply unmatched at this point, SMT still paying dividends, 16 channels of MRDIMM-12800 satisfyi...",
+    "summary_pt": "Today already marks one month since AMD announced availability of the EPYC 9006 SP7 series powered by Zen 6. What an incredibly fun month of benchmarking and as a Linux performance fanatic it was the highlight of my year. These new AMD EPYC Venice processors have shown incredible performance that is simply unmatched at this point, SMT still paying dividends, 16 channels of MRDIMM-12800 satisfyi...",
+    "link": "https://www.phoronix.com/review/amd-epyc-venice-1p",
+    "date": "Thu, 10 Dec 2026 11:44:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Red Hat & IBM Report Finding More Than 1,000 Novel Vulnerabilities With AI",
+    "title_pt": "Red Hat & IBM Report Finding More Than 1,000 Novel Vulnerabilities With AI",
+    "summary_en": "Back in October Red Hat and IBM reported finding more than 400 new vulnerabilities with a focus on real-world Java code. Now with their AI-driven Lightwell open-source software supply chain initiative they are reporting more than 1,000 novel vulnerabilities that have been uncovered...",
+    "summary_pt": "Back in October Red Hat and IBM reported finding more than 400 new vulnerabilities with a focus on real-world Java code. Now with their AI-driven Lightwell open-source software supply chain initiative they are reporting more than 1,000 novel vulnerabilities that have been uncovered...",
+    "link": "https://www.phoronix.com/news/Red-Hat-1K-Plus-Vulnerabilities",
+    "date": "Thu, 10 Dec 2026 09:14:15 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 To Land More Patches For Speeding Up The Kernel Build Process",
+    "title_pt": "Linux 7.5 To Land More Patches For Speeding Up The Kernel Build Process",
+    "summary_en": "One of the useful benefits out of AI this year for Linux kernel development were uncovering bottlenecks in the Linux kernel build process. Patches worked on by Lorenzo Stoakes of Arm lead to much faster build times. Some of that work began landing in Linux 7.4 while the upcoming Linux 7.5 kernel will continue landing more of those Kbuild improvements...",
+    "summary_pt": "One of the useful benefits out of AI this year for Linux kernel development were uncovering bottlenecks in the Linux kernel build process. Patches worked on by Lorenzo Stoakes of Arm lead to much faster build times. Some of that work began landing in Linux 7.4 while the upcoming Linux 7.5 kernel will continue landing more of those Kbuild improvements...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Faster-Builds",
+    "date": "Thu, 10 Dec 2026 07:59:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "RADV Driver Now In Good Shape For Compute Queues On GCN 1.0 GPUs",
+    "title_pt": "RADV Driver Now In Good Shape For Compute Queues On GCN 1.0 GPUs",
+    "summary_en": "Last year for Christmas Timur Kristóf of Valve's Linux graphics team had an excellent gift for those using old AMD Radeon GPUs on Linux... GCN 1.0/1.1 GPUs transitioned to the AMDGPU driver rather than the legacy Radeon driver. This brought Vulkan support, better performance, and more. One year later he's still enhancing old GCN 1.0/1.1 era graphics cards on the open-source Linux driver stack. ...",
+    "summary_pt": "Last year for Christmas Timur Kristóf of Valve's Linux graphics team had an excellent gift for those using old AMD Radeon GPUs on Linux... GCN 1.0/1.1 GPUs transitioned to the AMDGPU driver rather than the legacy Radeon driver. This brought Vulkan support, better performance, and more. One year later he's still enhancing old GCN 1.0/1.1 era graphics cards on the open-source Linux driver stack. ...",
+    "link": "https://www.phoronix.com/news/RADV-GFX6-Compute-Queues",
+    "date": "Thu, 10 Dec 2026 06:22:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 TPM Code Preps For Post-Quantum Cryptography",
+    "title_pt": "Linux 7.5 TPM Code Preps For Post-Quantum Cryptography",
+    "summary_en": "The Trusted Platform Module (TPM) device driver changes were sent out today in advance of the Linux 7.5 merge window opening later this month. One of the notable additions for this next kernel are TPM 2.0 preparations for supporting Post-Quantum Cryptography (PQC)...",
+    "summary_pt": "The Trusted Platform Module (TPM) device driver changes were sent out today in advance of the Linux 7.5 merge window opening later this month. One of the notable additions for this next kernel are TPM 2.0 preparations for supporting Post-Quantum Cryptography (PQC)...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-TPM-Preps-PQC",
+    "date": "Thu, 10 Dec 2026 06:12:02 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Azure Linux 4.0 Reaches GA, Azure Linux 3.0.20261207 Brings Fixes For 247 CVEs",
+    "title_pt": "Azure Linux 4.0 Reaches GA, Azure Linux 3.0.20261207 Brings Fixes For 247 CVEs",
+    "summary_en": "Azure Linux 3.0.20261207 released yesterday with fixes for 247 CVEs in different packages from the Linux kernel to X.Org components. While digging through that Azure Linux 3.0 update, I noticed Azure Linux 7.0 reached general availability (GA) status in November without much attention...",
+    "summary_pt": "Azure Linux 3.0.20261207 released yesterday with fixes for 247 CVEs in different packages from the Linux kernel to X.Org components. While digging through that Azure Linux 3.0 update, I noticed Azure Linux 7.0 reached general availability (GA) status in November without much attention...",
+    "link": "https://www.phoronix.com/news/Azure-Linux-3.0.20261207",
+    "date": "Thu, 10 Dec 2026 05:59:29 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "KDE Gear 26.12 Released For Shipping The Latest KDE Apps",
+    "title_pt": "KDE Gear 26.12 Released For Shipping The Latest KDE Apps",
+    "summary_en": "KDE Gear 26.12 is out today for shipping the latest bundle of KDE apps for going along nicely with the recently released KDE Plasma 6.8 desktop...",
+    "summary_pt": "KDE Gear 26.12 is out today for shipping the latest bundle of KDE apps for going along nicely with the recently released KDE Plasma 6.8 desktop...",
+    "link": "https://www.phoronix.com/news/KDE-Gear-26.12",
+    "date": "Thu, 10 Dec 2026 05:39:34 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Zorin OS 18.2 Released with Linux Kernel 7.0, Based on Ubuntu 24.04 LTS",
     "title_pt": "Zorin OS 18.2 Released with Linux Kernel 7.0, Based on Ubuntu 24.04 LTS",
     "summary_en": "Zorin OS 18.2 is now available for download based on Ubuntu 24.04.5 LTS and powered by the Linux 7.0 kernel. Here’s what’s new! \n The post  Zorin OS 18.2 Released with Linux Kernel 7.0, Based on Ubuntu 24.04 LTS  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
