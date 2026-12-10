@@ -1,5 +1,140 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "Zorin OS 18.2 Released with Linux Kernel 7.0, Based on Ubuntu 24.04 LTS",
+    "title_pt": "Zorin OS 18.2 Released with Linux Kernel 7.0, Based on Ubuntu 24.04 LTS",
+    "summary_en": "Zorin OS 18.2 is now available for download based on Ubuntu 24.04.5 LTS and powered by the Linux 7.0 kernel. Here’s what’s new! \n The post  Zorin OS 18.2 Released with Linux Kernel 7.0, Based on Ubuntu 24.04 LTS  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Zorin OS 18.2 is now available for download based on Ubuntu 24.04.5 LTS and powered by the Linux 7.0 kernel. Here’s what’s new! \n The post  Zorin OS 18.2 Released with Linux Kernel 7.0, Based on Ubuntu 24.04 LTS  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/zorin-os-18-2-released-with-linux-kernel-7-0-based-on-ubuntu-24-04-lts",
+    "date": "Wed, 09 Dec 2026 17:22:08 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "PPSSPP 2.0 Open-Source PlayStation Portable Emulator Is Out as a Major Update",
+    "title_pt": "PPSSPP 2.0 Open-Source PlayStation Portable Emulator Is Out as a Major Update",
+    "summary_en": "PPSSPP 2.0 open-source PlayStation Portable (PSP) emulator is now available for download as a major update with many exciting new features and improvements. \n The post  PPSSPP 2.0 Open-Source PlayStation Portable Emulator Is Out as a Major Update  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "PPSSPP 2.0 open-source PlayStation Portable (PSP) emulator is now available for download as a major update with many exciting new features and improvements. \n The post  PPSSPP 2.0 Open-Source PlayStation Portable Emulator Is Out as a Major Update  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/ppsspp-2-0-open-source-playstation-portable-emulator-is-out-as-a-major-update",
+    "date": "Wed, 09 Dec 2026 16:46:30 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "You Can Now Upgrade Ubuntu 26.04 LTS to Ubuntu 26.10, Here’s How",
+    "title_pt": "You Can Now Upgrade Ubuntu 26.04 LTS to Ubuntu 26.10, Here’s How",
+    "summary_en": "Canonical has finally enabled upgrades for Ubuntu 26.04 LTS (Resolute Raccoon) to Ubuntu 26.10 (Stonking Stingray) after addressing some boot configuration issues. \n The post  You Can Now Upgrade Ubuntu 26.04 LTS to Ubuntu 26.10, Here’s How  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Canonical has finally enabled upgrades for Ubuntu 26.04 LTS (Resolute Raccoon) to Ubuntu 26.10 (Stonking Stingray) after addressing some boot configuration issues. \n The post  You Can Now Upgrade Ubuntu 26.04 LTS to Ubuntu 26.10, Here’s How  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/you-can-now-upgrade-ubuntu-26-04-lts-to-ubuntu-26-10-heres-how",
+    "date": "Wed, 09 Dec 2026 12:22:58 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] LWN.net Weekly Edition for December 10, 2026",
+    "title_pt": "[$] LWN.net Weekly Edition for December 10, 2026",
+    "summary_en": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : Varlink + systemd; APT repositories; Scatterlist removal; Debating the hierarchical bandwidth server; Publii.\n               Briefs : Bluefin beta; NixOS 26.11; Firefox 162.0; Quotes; ...\n               Announcements : Newsletters, conferences, security updates, patches, and more.",
+    "summary_pt": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : Varlink + systemd; APT repositories; Scatterlist removal; Debating the hierarchical bandwidth server; Publii.\n               Briefs : Bluefin beta; NixOS 26.11; Firefox 162.0; Quotes; ...\n               Announcements : Newsletters, conferences, security updates, patches, and more.",
+    "link": "https://lwn.net/Articles/1111140/",
+    "date": "Thu, 10 Dec 2026 00:10:15 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] More debate around the hierarchical bandwidth server",
+    "title_pt": "[$] More debate around the hierarchical bandwidth server",
+    "summary_en": "The Linux kernel has supported realtime process scheduling since 1995,\nbut it has not been easy to configure realtime processes correctly. The existing\nsettings, while functional, make it possible to destabilize a system and add\nundue complexity to the scheduler code. The\n \nhierarchical constant bandwidth server  is designed to address that problem.\nThe patch series was posted by Yuri Andriacci...",
+    "summary_pt": "The Linux kernel has supported realtime process scheduling since 1995,\nbut it has not been easy to configure realtime processes correctly. The existing\nsettings, while functional, make it possible to destabilize a system and add\nundue complexity to the scheduler code. The\n \nhierarchical constant bandwidth server  is designed to address that problem.\nThe patch series was posted by Yuri Andriacci...",
+    "link": "https://lwn.net/Articles/1110599/",
+    "date": "Wed, 09 Dec 2026 14:53:50 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Wednesday",
+    "title_pt": "Security updates for Wednesday",
+    "summary_en": "Security updates have been issued by  Debian  (dbus, glibc, kernel, pgbouncer, strongswan, and util-linux),  Fedora  (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-filters, cups-pdf, cups-pk-helper, darktable, dymo-cups-drivers, dymo-cups-drivers-lw5xx, foo2zjs, freeipa, freerdp, freerdp2, ghostscript, gnome-control-center, gnom...",
+    "summary_pt": "Security updates have been issued by  Debian  (dbus, glibc, kernel, pgbouncer, strongswan, and util-linux),  Fedora  (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-filters, cups-pdf, cups-pk-helper, darktable, dymo-cups-drivers, dymo-cups-drivers-lw5xx, foo2zjs, freeipa, freerdp, freerdp2, ghostscript, gnome-control-center, gnom...",
+    "link": "https://lwn.net/Articles/1112672/",
+    "date": "Wed, 09 Dec 2026 14:31:53 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Plans To Disable Driver Overriding By Default To Help Reduce Bug Report Noise",
+    "title_pt": "Linux 7.5 Plans To Disable Driver Overriding By Default To Help Reduce Bug Report Noise",
+    "summary_en": "Similar to other attempts at reducing AI and fuzzing bot bug reports over impractical driver usage, Linux 7.5 aims to disable driver overriding by default except for select uses. The driver_override functionality allows for user-space to force a device to match only to a driver rather than the typical PCI/DT/device ID matching behavior...",
+    "summary_pt": "Similar to other attempts at reducing AI and fuzzing bot bug reports over impractical driver usage, Linux 7.5 aims to disable driver overriding by default except for select uses. The driver_override functionality allows for user-space to force a device to match only to a driver rather than the typical PCI/DT/device ID matching behavior...",
+    "link": "https://www.phoronix.com/news/Linux-Disable-Driver-Override",
+    "date": "Wed, 09 Dec 2026 20:36:41 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Zed Editor Splits Out Its GPUI Rust UI Framework",
+    "title_pt": "Zed Editor Splits Out Its GPUI Rust UI Framework",
+    "summary_en": "Developed as part of the Zed text editor has been GPUI as their GPU-accelerated Rust UI framework. There are some other open-source projects already leveraging GPUI while to make it easier for adoption, it's now been split out from the Zed codebase...",
+    "summary_pt": "Developed as part of the Zed text editor has been GPUI as their GPU-accelerated Rust UI framework. There are some other open-source projects already leveraging GPUI while to make it easier for adoption, it's now been split out from the Zed codebase...",
+    "link": "https://www.phoronix.com/news/Zed-Splits-Out-GPUI",
+    "date": "Wed, 09 Dec 2026 14:04:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD Enables More GFX13 Support In Mesa Linux Drivers, Revealing Few More RDNA5 Details",
+    "title_pt": "AMD Enables More GFX13 Support In Mesa Linux Drivers, Revealing Few More RDNA5 Details",
+    "summary_en": "Merged today to Mesa 27.0-devel was more enabling of the AMD GFX13 graphics processor IP that is expected to be what's found with the next-gen RDNA5 graphics cards...",
+    "summary_pt": "Merged today to Mesa 27.0-devel was more enabling of the AMD GFX13 graphics processor IP that is expected to be what's found with the next-gen RDNA5 graphics cards...",
+    "link": "https://www.phoronix.com/news/AMD-More-GFX13-Mesa-27.0",
+    "date": "Wed, 09 Dec 2026 13:43:12 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Redox OS Lands Wayland Support For Orbital Desktop, OOM Handling & System Recovery",
+    "title_pt": "Redox OS Lands Wayland Support For Orbital Desktop, OOM Handling & System Recovery",
+    "summary_en": "Redox OS developers had a busy month of November landing many high profile features into this open-source, Rust-written operating system...",
+    "summary_pt": "Redox OS developers had a busy month of November landing many high profile features into this open-source, Rust-written operating system...",
+    "link": "https://www.phoronix.com/news/Redox-OS-November-2026",
+    "date": "Wed, 09 Dec 2026 11:51:55 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Mesa 26.3.2 Released With Dozens Of Graphics Driver Fixes",
+    "title_pt": "Mesa 26.3.2 Released With Dozens Of Graphics Driver Fixes",
+    "summary_en": "Coming just under one week late is the Mesa 26.3.2 point release for the collection of stable back-ported fixes to these open-source OpenGL and Vulkan drivers...",
+    "summary_pt": "Coming just under one week late is the Mesa 26.3.2 point release for the collection of stable back-ported fixes to these open-source OpenGL and Vulkan drivers...",
+    "link": "https://www.phoronix.com/news/Mesa-26.3.2-Released",
+    "date": "Wed, 09 Dec 2026 11:03:55 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "CachyOS vs. Fedora 45 vs. Ubuntu 26.10 On The GMKtec EVO-X2 Ryzen AI Max Mini PC",
+    "title_pt": "CachyOS vs. Fedora 45 vs. Ubuntu 26.10 On The GMKtec EVO-X2 Ryzen AI Max Mini PC",
+    "summary_en": "While the GMKtec EVO-X2 Strix Halo mini PC was in the lab for review, in addition to looking at the Windows 11 vs. Ubuntu 26.10 performance on it, I also checked out how a few popular Linux distributions were competing on this Ryzen AI Max+ mini PC. To little surprise, running the Arch Linux based CachyOS helped squeeze additional performance out of this neat little PC.",
+    "summary_pt": "While the GMKtec EVO-X2 Strix Halo mini PC was in the lab for review, in addition to looking at the Windows 11 vs. Ubuntu 26.10 performance on it, I also checked out how a few popular Linux distributions were competing on this Ryzen AI Max+ mini PC. To little surprise, running the Arch Linux based CachyOS helped squeeze additional performance out of this neat little PC.",
+    "link": "https://www.phoronix.com/review/gmktec-linux-distros",
+    "date": "Wed, 09 Dec 2026 10:12:04 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Open-IOV Enabling NVIDIA vGPU Support With Unmodified NVIDIA Linux Driver Stack",
+    "title_pt": "Open-IOV Enabling NVIDIA vGPU Support With Unmodified NVIDIA Linux Driver Stack",
+    "summary_en": "Open-IOV is a new open-source project providing an open-source, clean-room virtualization layer for NVIDIA GPUs. Open-IOV allows the unmodified NVIDIA Linux drivers to run within VMs while enjoying CUDA, OpenGL, Vulkan, and other typical NVIDIA GPU acceleration support without needing any NVIDIA vGPU licenses, GeForce GPU restrictions, etc. Open-IOV works by implementing the NVIDIA GSP and GSP-...",
+    "summary_pt": "Open-IOV is a new open-source project providing an open-source, clean-room virtualization layer for NVIDIA GPUs. Open-IOV allows the unmodified NVIDIA Linux drivers to run within VMs while enjoying CUDA, OpenGL, Vulkan, and other typical NVIDIA GPU acceleration support without needing any NVIDIA vGPU licenses, GeForce GPU restrictions, etc. Open-IOV works by implementing the NVIDIA GSP and GSP-...",
+    "link": "https://www.phoronix.com/news/Open-IOV-1.0-Pre-Release",
+    "date": "Wed, 09 Dec 2026 09:37:44 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 To Add Option For Easily Selecting Between Nouveau & Nova For NVIDIA GPUs",
+    "title_pt": "Linux 7.5 To Add Option For Easily Selecting Between Nouveau & Nova For NVIDIA GPUs",
+    "summary_en": "The Nova DRM kernel driver continues being built out by NVIDIA and Red Hat for this future open-source, in-kernel NVIDIA GPU kernel driver. Along with Nova the Rust DRM infrastructure around it continues being built and integrated with more functionality coming for Linux 7.5...",
+    "summary_pt": "The Nova DRM kernel driver continues being built out by NVIDIA and Red Hat for this future open-source, in-kernel NVIDIA GPU kernel driver. Along with Nova the Rust DRM infrastructure around it continues being built and integrated with more functionality coming for Linux 7.5...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Nova-Rust-DRM",
+    "date": "Wed, 09 Dec 2026 08:20:21 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "RAID5/RAID6 Software RAID Can See Better Performance With Linux 7.5",
+    "title_pt": "RAID5/RAID6 Software RAID Can See Better Performance With Linux 7.5",
+    "summary_en": "In addition to MD RAID6 improvements for Linux x86_64 systems coming in Linux 7.5, this next kernel version is separately bringing a nice improvement too for software RAID5/RAID6 usage...",
+    "summary_pt": "In addition to MD RAID6 improvements for Linux x86_64 systems coming in Linux 7.5, this next kernel version is separately bringing a nice improvement too for software RAID5/RAID6 usage...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-RAID5-Improvement",
+    "date": "Wed, 09 Dec 2026 06:28:17 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "LVFS Serving More Than Three Million Linux Firmware Updates Per Month",
     "title_pt": "LVFS Serving More Than Three Million Linux Firmware Updates Per Month",
