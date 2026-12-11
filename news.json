@@ -1,6 +1,60 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "GStreamer 1.28.10 Adds H.263+ RTP Payloader and Depayloader in Rust",
+    "title_pt": "GStreamer 1.28.10 Adds H.263+ RTP Payloader and Depayloader in Rust",
+    "summary_en": "GStreamer 1.28.10 open-source multimedia framework is now available for download with H.263+ RTP payloader and depayloader in Rust, as well as various improvements. \n The post  GStreamer 1.28.10 Adds H.263+ RTP Payloader and Depayloader in Rust  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "GStreamer 1.28.10 open-source multimedia framework is now available for download with H.263+ RTP payloader and depayloader in Rust, as well as various improvements. \n The post  GStreamer 1.28.10 Adds H.263+ RTP Payloader and Depayloader in Rust  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/gstreamer-1-28-10-adds-h-263-rtp-payloader-and-depayloader-in-rust",
+    "date": "Fri, 11 Dec 2026 06:51:28 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Godot 4.8 Continues Advancing This Leading Open-Source Game Engine",
+    "title_pt": "Godot 4.8 Continues Advancing This Leading Open-Source Game Engine",
+    "summary_en": "Godot 4.8 is out today and continues evolving this leading open-source, cross-platform game engine...",
+    "summary_pt": "Godot 4.8 is out today and continues evolving this leading open-source, cross-platform game engine...",
+    "link": "https://www.phoronix.com/news/Godot-4.8-Released",
+    "date": "Thu, 10 Dec 2026 19:11:35 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD Begins Bringing Up New \"NVE\" Neural Video Engine Under Linux For RDNA5 GPUs",
+    "title_pt": "AMD Begins Bringing Up New \"NVE\" Neural Video Engine Under Linux For RDNA5 GPUs",
+    "summary_en": "Following all the recent GFX13 patches for the open-source Linux graphics driver stack for what's presumed to be the Radeon RDNA5 graphics processors, there are now patches for a new hardware block: NVE. This new NVE hardware block looks like it will be found with the upcoming RDNA5 GPUs...",
+    "summary_pt": "Following all the recent GFX13 patches for the open-source Linux graphics driver stack for what's presumed to be the Radeon RDNA5 graphics processors, there are now patches for a new hardware block: NVE. This new NVE hardware block looks like it will be found with the upcoming RDNA5 GPUs...",
+    "link": "https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE",
+    "date": "Thu, 10 Dec 2026 16:17:54 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 To Introduce Initial Support For Apple M4 Pro/Max, M5 MacBook Air/Pro",
+    "title_pt": "Linux 7.5 To Introduce Initial Support For Apple M4 Pro/Max, M5 MacBook Air/Pro",
+    "summary_en": "The Apple Device Tree (DT) updates were sent out today to the SoC tree for queuing ahead of the Linux 7.5 merge window opening up around the holidays. Notable this cycle is more Apple Silicon M4 and M5 enablement...",
+    "summary_pt": "The Apple Device Tree (DT) updates were sent out today to the SoC tree for queuing ahead of the Linux 7.5 merge window opening up around the holidays. Notable this cycle is more Apple Silicon M4 and M5 enablement...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Apple-DT-M4-M5",
+    "date": "Thu, 10 Dec 2026 15:43:19 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux DRM Kernel Boot Logger Client Being Improved In Linux 7.5",
+    "title_pt": "Linux DRM Kernel Boot Logger Client Being Improved In Linux 7.5",
+    "summary_en": "The \"drm/log\" kernel log renderer is for displaying kernel messages onto the screen via the Direct Rendering Manager (DRM) interfaces without relying on the frame-buffer console or virtual terminal (VT). With Linux 7.5 there are some nice enhancements inbound for drm/log...",
+    "summary_pt": "The \"drm/log\" kernel log renderer is for displaying kernel messages onto the screen via the Direct Rendering Manager (DRM) interfaces without relying on the frame-buffer console or virtual terminal (VT). With Linux 7.5 there are some nice enhancements inbound for drm/log...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Better-DRM-Log",
+    "date": "Thu, 10 Dec 2026 15:10:29 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 To Treat Intel GPU D Series \"Crescent Island\" Driver Support As Stable",
+    "title_pt": "Linux 7.5 To Treat Intel GPU D Series \"Crescent Island\" Driver Support As Stable",
+    "summary_en": "Ahead of the Intel GPU D Series known as Crescent Island reaching availability in 2027 for those enterprise AI accelerators, the upcoming Linux 7.5 kernel cycle with its Xe driver will treat the hardware as stable in no longer being hidden behind a module parameter to enable the  support...",
+    "summary_pt": "Ahead of the Intel GPU D Series known as Crescent Island reaching availability in 2027 for those enterprise AI accelerators, the upcoming Linux 7.5 kernel cycle with its Xe driver will treat the hardware as stable in no longer being hidden behind a module parameter to enable the  support...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Intel-CRI-Stable",
+    "date": "Thu, 10 Dec 2026 13:42:04 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Mesa 26.3.2 Open-Source Graphics Stack Released with More Driver Fixes",
     "title_pt": "Mesa 26.3.2 Open-Source Graphics Stack Released with More Driver Fixes",
     "summary_en": "Mesa 26.3.2 is now available as the first bugfix update to the latest Mesa 26.3 stable series, bringing various improvements to the ANV, RADV, Dozen, NVK, Freedreno, and PanVK drivers. \n The post  Mesa 26.3.2 Open-Source Graphics Stack Released with More Driver Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scr...",
