@@ -1,5 +1,59 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
+    "title_pt": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
+    "summary_en": "Tomorrow's Linux 7.4-rc7 kernel is set to fix a performance regression that was reported on smaller systems (32 cores or less per LLC) around the Last Level Cache (LLC) scheduling behavior...",
+    "summary_pt": "Tomorrow's Linux 7.4-rc7 kernel is set to fix a performance regression that was reported on smaller systems (32 cores or less per LLC) around the Last Level Cache (LLC) scheduling behavior...",
+    "link": "https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix",
+    "date": "Sat, 12 Dec 2026 15:25:33 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Bcachefs Now \"100% Rust\" With Conversion Complete From C",
+    "title_pt": "Bcachefs Now \"100% Rust\" With Conversion Complete From C",
+    "summary_en": "The Bcachefs file-system implementation by Kent Overstreet is now \"100% Rust\" after finishing the conversion from C to the Rust programming language...",
+    "summary_pt": "The Bcachefs file-system implementation by Kent Overstreet is now \"100% Rust\" after finishing the conversion from C to the Rust programming language...",
+    "link": "https://www.phoronix.com/news/Bcachefs-100p-Rust",
+    "date": "Sat, 12 Dec 2026 10:34:56 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "MidnightBSD 4.1 Released With Built-In Age Verification, Package Age Restrictions",
+    "title_pt": "MidnightBSD 4.1 Released With Built-In Age Verification, Package Age Restrictions",
+    "summary_en": "MidnightBSD 4.1 released today as the latest feature update to this desktop-focused BSD  distribution...",
+    "summary_pt": "MidnightBSD 4.1 released today as the latest feature update to this desktop-focused BSD  distribution...",
+    "link": "https://www.phoronix.com/news/MidnightBSD-4.1",
+    "date": "Sat, 12 Dec 2026 06:38:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "KDE Plasma 6.9 Enabling Automatic Screen Brightness By Default, New Optimizations",
+    "title_pt": "KDE Plasma 6.9 Enabling Automatic Screen Brightness By Default, New Optimizations",
+    "summary_en": "KDE developers remain very busy working on the Plasma 6.9 desktop ahead of the holidays. This Week in Plasma is out with its latest issue on the newest Plasma 6.9 developments in working toward the stable v6.9 debut in February...",
+    "summary_pt": "KDE developers remain very busy working on the Plasma 6.9 desktop ahead of the holidays. This Week in Plasma is out with its latest issue on the newest Plasma 6.9 developments in working toward the stable v6.9 debut in February...",
+    "link": "https://www.phoronix.com/news/Plasma-6.9-Auto-Screen-Bright",
+    "date": "Sat, 12 Dec 2026 06:07:26 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements",
+    "title_pt": "Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements",
+    "summary_en": "Microsoft released WSL 3.1 on Friday as their newest feature update to Windows Subsystem for Linux...",
+    "summary_pt": "Microsoft released WSL 3.1 on Friday as their newest feature update to Windows Subsystem for Linux...",
+    "link": "https://www.phoronix.com/news/Windows-WSL-3.1-Released",
+    "date": "Sat, 12 Dec 2026 05:52:46 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
+    "title_pt": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
+    "summary_en": "Canonical shared they are working to bring Post-Quantum Cryptography (PQC) support to the two year old Ubuntu 24.04 LTS. A personal package archive (PPA) is now available for testing the initial assets...",
+    "summary_pt": "Canonical shared they are working to bring Post-Quantum Cryptography (PQC) support to the two year old Ubuntu 24.04 LTS. A personal package archive (PPA) is now available for testing the initial assets...",
+    "link": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
+    "date": "Sat, 12 Dec 2026 05:40:17 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "KDE Frameworks 6.33 Is Out Now to Speed Up Icon Loading in All KDE Apps",
     "title_pt": "KDE Frameworks 6.33 Is Out Now to Speed Up Icon Loading in All KDE Apps",
