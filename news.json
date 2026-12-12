@@ -1,6 +1,177 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "KDE Frameworks 6.33 Is Out Now to Speed Up Icon Loading in All KDE Apps",
+    "title_pt": "KDE Frameworks 6.33 Is Out Now to Speed Up Icon Loading in All KDE Apps",
+    "summary_en": "KDE Frameworks 6.33 open-source software suite is out now with various improvements for the KDE Plasma desktop and Kirigami-based KDE apps. \n The post  KDE Frameworks 6.33 Is Out Now to Speed Up Icon Loading in All KDE Apps  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "KDE Frameworks 6.33 open-source software suite is out now with various improvements for the KDE Plasma desktop and Kirigami-based KDE apps. \n The post  KDE Frameworks 6.33 Is Out Now to Speed Up Icon Loading in All KDE Apps  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/kde-frameworks-6-33-is-out-now-to-speed-up-icon-loading-in-all-kde-apps",
+    "date": "Fri, 11 Dec 2026 15:20:45 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Debian-Based Grml 2026.12 Linux Distro for SysAdmins Is Out with Linux Kernel 7.3",
+    "title_pt": "Debian-Based Grml 2026.12 Linux Distro for SysAdmins Is Out with Linux Kernel 7.3",
+    "summary_en": "Grml 2026.12 GNU/Linux distribution is now available for download with up to date hardware support and fixes known bugs from previous Grml releases. \n The post  Debian-Based Grml 2026.12 Linux Distro for SysAdmins Is Out with Linux Kernel 7.3  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Grml 2026.12 GNU/Linux distribution is now available for download with up to date hardware support and fixes known bugs from previous Grml releases. \n The post  Debian-Based Grml 2026.12 Linux Distro for SysAdmins Is Out with Linux Kernel 7.3  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/debian-based-grml-2026-12-linux-distro-for-sysadmins-is-out-with-linux-kernel-7-3",
+    "date": "Fri, 11 Dec 2026 10:41:51 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Fedora Elections open until January 7",
+    "title_pt": "Fedora Elections open until January 7",
+    "summary_en": "The Fedora engineering steering committee (FESCo) elections for Fedora 45 are\n officially open . That announcement links to interviews with all nine candidates; they are competing for four open seats. People who have contributed to the Fedora project have until January 7 to \n \ncast their votes .",
+    "summary_pt": "The Fedora engineering steering committee (FESCo) elections for Fedora 45 are\n officially open . That announcement links to interviews with all nine candidates; they are competing for four open seats. People who have contributed to the Fedora project have until January 7 to \n \ncast their votes .",
+    "link": "https://lwn.net/Articles/1113190/",
+    "date": "Fri, 11 Dec 2026 17:21:45 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] Better response time on heterogeneous systems",
+    "title_pt": "[$] Better response time on heterogeneous systems",
+    "summary_en": "The Linux CPU scheduler is the result of the work of developers over\ndecades, always trying to ensure that the right processes receive the CPU\ntime they need without delay.  The  rotating\nstaircase deadline scheduler  attempt by Con Kolivas, the  completely fair scheduler , the  EEVDF scheduler , and the  extensible scheduler class  all have focus on\npicking the correct task to run.  But  how  ...",
+    "summary_pt": "The Linux CPU scheduler is the result of the work of developers over\ndecades, always trying to ensure that the right processes receive the CPU\ntime they need without delay.  The  rotating\nstaircase deadline scheduler  attempt by Con Kolivas, the  completely fair scheduler , the  EEVDF scheduler , and the  extensible scheduler class  all have focus on\npicking the correct task to run.  But  how  ...",
+    "link": "https://lwn.net/Articles/1112689/",
+    "date": "Fri, 11 Dec 2026 15:04:35 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "A critical Home Assistant bug",
+    "title_pt": "A critical Home Assistant bug",
+    "summary_en": "Home\nAssistant 2026.12.2  has been released with a fix for  a\nbug in the orjson module  that could allow a remote attacker to bypass\nauthentication and access a system.  Remote access through Nabu Casa has\nbeen disabled for all unpatched systems, but can be re-enabled temporarily\nif needed.\n \nNote that an update does  not  appear to be available for sites that\nwere installed with the  deprecate...",
+    "summary_pt": "Home\nAssistant 2026.12.2  has been released with a fix for  a\nbug in the orjson module  that could allow a remote attacker to bypass\nauthentication and access a system.  Remote access through Nabu Casa has\nbeen disabled for all unpatched systems, but can be re-enabled temporarily\nif needed.\n \nNote that an update does  not  appear to be available for sites that\nwere installed with the  deprecate...",
+    "link": "https://lwn.net/Articles/1113166/",
+    "date": "Fri, 11 Dec 2026 14:45:49 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "OpenWrt changes its security policy",
+    "title_pt": "OpenWrt changes its security policy",
+    "summary_en": "The \n \nOpenWrt project  has \n \nannounced  that it will no longer provide support for previous major releases; each release will only be supported until the next major release is made. The announcement suggests that if any companies are depending on support for older versions of OpenWrt, they may wish to set up something like\n Debian's long-term support service  with actual funding.\n \n \n \nMainta...",
+    "summary_pt": "The \n \nOpenWrt project  has \n \nannounced  that it will no longer provide support for previous major releases; each release will only be supported until the next major release is made. The announcement suggests that if any companies are depending on support for older versions of OpenWrt, they may wish to set up something like\n Debian's long-term support service  with actual funding.\n \n \n \nMainta...",
+    "link": "https://lwn.net/Articles/1112900/",
+    "date": "Fri, 11 Dec 2026 14:06:23 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Friday",
+    "title_pt": "Security updates for Friday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (.NET 11.0, cups, glibc, httpd and mod_http2, openssl, and redis),  Debian  (chromium, emacs, exim4, nsd, opensaml, samba, and tryton-server),  Fedora  (ansible, ansible-core, copyparty, curl, ffmpeg, gdm, golang, hostapd, nuclei, python-ezdxf, rust-sequoia-cert-store, rust-sequoia-chameleon-gnupg, rust-sequoia-git, rust-sequoia-net, rust-sequoia...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (.NET 11.0, cups, glibc, httpd and mod_http2, openssl, and redis),  Debian  (chromium, emacs, exim4, nsd, opensaml, samba, and tryton-server),  Fedora  (ansible, ansible-core, copyparty, curl, ffmpeg, gdm, golang, hostapd, nuclei, python-ezdxf, rust-sequoia-cert-store, rust-sequoia-chameleon-gnupg, rust-sequoia-git, rust-sequoia-net, rust-sequoia...",
+    "link": "https://lwn.net/Articles/1113163/",
+    "date": "Fri, 11 Dec 2026 14:06:15 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Vulkan 1.4.371 Released With Three New NVIDIA Extensions & New Mesa Doraji Driver ID",
+    "title_pt": "Vulkan 1.4.371 Released With Three New NVIDIA Extensions & New Mesa Doraji Driver ID",
+    "summary_en": "Vulkan 1.4.371 released earlier today as this week's Vulkan API spec update for the week, bringing with it three new NVIDIA vendor extensions plus a new Mesa driver ID...",
+    "summary_pt": "Vulkan 1.4.371 released earlier today as this week's Vulkan API spec update for the week, bringing with it three new NVIDIA vendor extensions plus a new Mesa driver ID...",
+    "link": "https://www.phoronix.com/news/Vulkan-1.4.371",
+    "date": "Fri, 11 Dec 2026 18:57:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Wine 12.0-rc2 Released With 29 Fixes For The Week",
+    "title_pt": "Wine 12.0-rc2 Released With 29 Fixes For The Week",
+    "summary_en": "Following last week's Wine 12.0-rc1 that kicked off the feature freeze and began the release dance toward Wine 12.0 stable in January, out today is Wine 12.0-rc2 as the newest weekly release candidate...",
+    "summary_pt": "Following last week's Wine 12.0-rc1 that kicked off the feature freeze and began the release dance toward Wine 12.0 stable in January, out today is Wine 12.0-rc2 as the newest weekly release candidate...",
+    "link": "https://www.phoronix.com/news/Wine-12.0-rc2",
+    "date": "Fri, 11 Dec 2026 18:25:24 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Intel Announces Open-Source Texture Set Neural Compression \"TSNC\"",
+    "title_pt": "Intel Announces Open-Source Texture Set Neural Compression \"TSNC\"",
+    "summary_en": "As an early Christmas gift to developers, Intel this week announced the Texture Set Neural Compression (TSNC) as an open-source neural compression technology for real-time rendering. TSNC aims to reduce storage, streaming, VRAM, and GPU memory bandwidth cost of physically-based rendering materials. Intel is claiming up to 18x smaller memory footprint than the original uncompressed textures...",
+    "summary_pt": "As an early Christmas gift to developers, Intel this week announced the Texture Set Neural Compression (TSNC) as an open-source neural compression technology for real-time rendering. TSNC aims to reduce storage, streaming, VRAM, and GPU memory bandwidth cost of physically-based rendering materials. Intel is claiming up to 18x smaller memory footprint than the original uncompressed textures...",
+    "link": "https://www.phoronix.com/news/Intel-Texture-Set-Neural-TSNC",
+    "date": "Fri, 11 Dec 2026 15:45:20 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linus Torvalds Calls For Size Limit On Insane, Silly & Garbage File/Directory Names",
+    "title_pt": "Linus Torvalds Calls For Size Limit On Insane, Silly & Garbage File/Directory Names",
+    "summary_en": "Stemming from FUSE fixes that were merged today for Linux 7.4 to fix directory listings with very long file names that likely aren't to be seen in practice, Linus Torvalds has called for enacting reasonable limits  on folder/file name lengths...",
+    "summary_pt": "Stemming from FUSE fixes that were merged today for Linux 7.4 to fix directory listings with very long file names that likely aren't to be seen in practice, Linus Torvalds has called for enacting reasonable limits  on folder/file name lengths...",
+    "link": "https://www.phoronix.com/news/Torvalds-File-Length-Limit",
+    "date": "Fri, 11 Dec 2026 12:52:08 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "KDE Frameworks 6.33 Released With Numerous Additions",
+    "title_pt": "KDE Frameworks 6.33 Released With Numerous Additions",
+    "summary_en": "KDE Frameworks 6.33 is out today as the newest monthly update to this KDE/Qt add-ons for applications...",
+    "summary_pt": "KDE Frameworks 6.33 is out today as the newest monthly update to this KDE/Qt add-ons for applications...",
+    "link": "https://www.phoronix.com/news/KDE-Frameworks-6.33",
+    "date": "Fri, 11 Dec 2026 12:01:50 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD's MOAT Is Using AI Agents To Port NVIDIA CUDA Programs To ROCm/HIP",
+    "title_pt": "AMD's MOAT Is Using AI Agents To Port NVIDIA CUDA Programs To ROCm/HIP",
+    "summary_en": "AMD published an interesting blog post today on one of their newer software projects this year MOAT, which is short for Migration Orchestration via Automated Translation...",
+    "summary_pt": "AMD published an interesting blog post today on one of their newer software projects this year MOAT, which is short for Migration Orchestration via Automated Translation...",
+    "link": "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
+    "date": "Fri, 11 Dec 2026 11:20:15 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux Kernel I/O Performance Improvements Stand Out For 2026",
+    "title_pt": "Linux Kernel I/O Performance Improvements Stand Out For 2026",
+    "summary_en": "With the end of the calendar year fast approaching, I have been working on some interesting year-end performance benchmarks. When it comes to the Linux kernel performance in 2026, one area that really stands out for performance are the I/O optimizations that made it to the mainline kernel.",
+    "summary_pt": "With the end of the calendar year fast approaching, I have been working on some interesting year-end performance benchmarks. When it comes to the Linux kernel performance in 2026, one area that really stands out for performance are the I/O optimizations that made it to the mainline kernel.",
+    "link": "https://www.phoronix.com/review/linux-io-2026",
+    "date": "Fri, 11 Dec 2026 10:32:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Intel LPMD 0.1.1 Released With New Per-Process CPU Affinity Feature, Nova Lake",
+    "title_pt": "Intel LPMD 0.1.1 Released With New Per-Process CPU Affinity Feature, Nova Lake",
+    "summary_en": "Intel LPMD 0.1.1 released on Thursday and while it may not appear exciting given just a minor version bump, it's actually packing a lot of new features for further enhancing modern Intel Linux laptops...",
+    "summary_pt": "Intel LPMD 0.1.1 released on Thursday and while it may not appear exciting given just a minor version bump, it's actually packing a lot of new features for further enhancing modern Intel Linux laptops...",
+    "link": "https://www.phoronix.com/news/Intel-LPMD-0.1.1",
+    "date": "Fri, 11 Dec 2026 08:55:09 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Systemd Tightens Rules So Machines Cannot Hijack Or Shadow Names In Global DNS Namespace",
+    "title_pt": "Systemd Tightens Rules So Machines Cannot Hijack Or Shadow Names In Global DNS Namespace",
+    "summary_en": "Systemd 263-rc3 is out today. Besides some last minute bug fixes there is one last minute behavioral change worth highlighting...",
+    "summary_pt": "Systemd 263-rc3 is out today. Besides some last minute bug fixes there is one last minute behavioral change worth highlighting...",
+    "link": "https://www.phoronix.com/news/systemd-263-rc3",
+    "date": "Fri, 11 Dec 2026 08:00:36 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AI Agent Skills Submitted For Linux 7.5",
+    "title_pt": "AI Agent Skills Submitted For Linux 7.5",
+    "summary_en": "The latest embrace of AI/LLMs for kernel development are ready to be introduced in Linux 7.5: AI agent skills...",
+    "summary_pt": "The latest embrace of AI/LLMs for kernel development are ready to be introduced in Linux 7.5: AI agent skills...",
+    "link": "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5",
+    "date": "Fri, 11 Dec 2026 06:23:15 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Bringing Support For The UltraRISC DP1000 Milk-V Titan Board",
+    "title_pt": "Linux 7.5 Bringing Support For The UltraRISC DP1000 Milk-V Titan Board",
+    "summary_en": "The RISC-V Device Tree changes have been mailed out in advance of the Linux 7.5 merge window. There are some new additions as well as deprecating an older RISC-V platform...",
+    "summary_pt": "The RISC-V Device Tree changes have been mailed out in advance of the Linux 7.5 merge window. There are some new additions as well as deprecating an older RISC-V platform...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-RISC-V-Device-Trees",
+    "date": "Fri, 11 Dec 2026 06:10:26 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Servo 0.9 Brings Nearly 600 Commits, Now Able To Load Google Docs",
+    "title_pt": "Servo 0.9 Brings Nearly 600 Commits, Now Able To Load Google Docs",
+    "summary_en": "Servo 0.9 is out today with 585 commits over last release from the month prior. There is a lot of good stuff in Servo 0.9 for advancing this modern, open-source web browser engine...",
+    "summary_pt": "Servo 0.9 is out today with 585 commits over last release from the month prior. There is a lot of good stuff in Servo 0.9 for advancing this modern, open-source web browser engine...",
+    "link": "https://www.phoronix.com/news/Servo-0.9-Released",
+    "date": "Fri, 11 Dec 2026 05:55:32 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "GStreamer 1.28.10 Adds H.263+ RTP Payloader and Depayloader in Rust",
     "title_pt": "GStreamer 1.28.10 Adds H.263+ RTP Payloader and Depayloader in Rust",
     "summary_en": "GStreamer 1.28.10 open-source multimedia framework is now available for download with H.263+ RTP payloader and depayloader in Rust, as well as various improvements. \n The post  GStreamer 1.28.10 Adds H.263+ RTP Payloader and Depayloader in Rust  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
