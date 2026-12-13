@@ -1,5 +1,13 @@
 [
   {
+    "title": "Re: [PATCH v2] docs: pt_BR: process: debugging: Translate the kgdb.rst",
+    "author": "Daniel Pereira",
+    "email": "danielmaraboo@gmail.com",
+    "updated": "2026-12-12T22:20:43Z",
+    "link": "https://lore.kernel.org/linux-doc/CAMAsx6ePF-KKCodEic+FybBfTovixfKn1X5h2tj4DPeuLzQ8yw@mail.gmail.com/",
+    "content": "On Sun, Dec 06, 2026 at 03:04:20AM -0300, Álysson Gleyson da Silva wrote:\n> Translate Documentation/translations/pt_BR/process/debugging/kgdb.rst\n> into Brazilian Portuguese and add it to the debugging index.\n\nThis is still the path of the translation itself. The original is\nDocumentation/process/debugging/kgdb.rst.\n\n> +Uso::\n> +\n> + kgdboc=[kms][[,]kbd][[,]serial_device][,baud]\n\nThe literal blocks are still not copied unchanged. This one and about\n20 others still have tab + 6 spaces or 8 spaces instead of the single\ntab in the original (the sysfs echo lines, \"$3#33\", \"kgdb\", etc.).\nPlease copy them from the English file as they are.\n\n> + a menos que você tenha um proxy que divida a saída do console entre um\n> + programa de terminal. Um proxy de console possui uma porta TCP separada\n\nWith \"e o depurador\" gone, \"entre\" has only one side. Maybe \"um proxy\nque envie a saída do console para um programa de terminal\".\n\nThanks,\nDaniel"
+  },
+  {
     "title": "[PATCH v3] docs: translations: pt_BR: translate stable-kernel-rules.rst",
     "author": "Gabriel Ribeiro",
     "email": "ic.gabrielribeiro@gmail.com",
@@ -1590,13 +1598,5 @@
     "updated": "2026-09-26T15:34:04Z",
     "link": "https://lore.kernel.org/linux-doc/87a4p43u39.fsf@trenco.lwn.net/",
     "content": "Lucas Adryell Ramalho <lucasadramalho@gmail.com> writes:\n\n> Translate maintainer-devicetree.rst to brazilian portuguese.\n>\n> Assisted-by: LLM\n> Signed-off-by: Lucas Adryell Ramalho <lucasadramalho@gmail.com>\n> ---\n>  .../translations/pt_BR/process/index.rst      |  1 +\n>  .../pt_BR/process/maintainer-devicetree.rst   | 76 +++++++++++++++++++\n>  2 files changed, 77 insertions(+)\n>  create mode 100644 Documentation/translations/pt_BR/process/maintainer-devicetree.rst\n>\nApplied, thanks.\n\njon"
-  },
-  {
-    "title": "Re: [PATCH v4] docs: translations: pt_BR: translate stable-api-nonsense.rst",
-    "author": "Jonathan Corbet",
-    "email": "corbet@lwn.net",
-    "updated": "2026-09-26T15:31:46Z",
-    "link": "https://lore.kernel.org/linux-doc/87cxu03u73.fsf@trenco.lwn.net/",
-    "content": "Lucas Adryell Ramalho <lucasadramalho@gmail.com> writes:\n\n> Translate Documentation/process/stable-api-nonsense.rst into Brazilian\n> Portuguese.\n>\n> Assisted-by: ChatGPT:GPT-5.5\n> Acked-by: Daniel Pereira <danielmaraboo@gmail.com>\n> Signed-off-by: Lucas Adryell Ramalho <lucasadramalho@gmail.com>\n> ---\n> Changes in v4:\n> - Fix nested list formatting that caused an error during make htmldocs.\n> - Remove trailing whitespace reported by checkpatch.\n> - Link to v3: https://lore.kernel.org/r/20260823-ptbr-stable-api-nonsense-v3-1-58c9beebf9bd@gmail.com\n>\n> Changes in v3:\n> - Remove blank lines between bullet points, as Daniel suggested, to match\n>   the style used in the other kernel documentation files.\n> - Link to v2: https://lore.kernel.org/r/20260821-ptbr-stable-api-nonsense-v2-1-f07df4a0fc3b@gmail.com\n>\n> Changes in v2:\n> - Remove the unnecessary top-of-file label that caused a duplicate-label warning during the documentation build.\n> - Add disclosure for generative tools used while preparing and reviewing the translation.\n> - Build the documentation with make htmldocs and verify that the translated document introduces no new warnings or errors.\n> - Link to v1: https://lore.kernel.org/r/20260820-ptbr-stable-api-nonsense-v1-1-0341f55fec2d@gmail.com\n>\n> I used ChatGPT and DeepL to help me clarify some Portuguese sentences that did not sound entirely natural or clear to me.\n> ---\n>  Documentation/translations/pt_BR/process/index.rst |   1 +\n>  .../pt_BR/process/stable-api-nonsense.rst          | 208 +++++++++++++++++++++\n>  2 files changed, 209 insertions(+)\n\nApplied, thanks.\n\njon"
   }
 ]
