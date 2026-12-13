@@ -1,5 +1,50 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "9to5Linux Weekly Roundup: December 13th, 2026",
+    "title_pt": "9to5Linux Weekly Roundup: December 13th, 2026",
+    "summary_en": "9to5Linux Weekly Roundup for December 13th 2026, brings news about Firefox 162, KDE Gear 26.12, Slax 2026.13, IceWM 4.2, Tails 7.19, OpenShot 4.3, Zorin OS 18.2, GNOME 51.2, Grml 2026.12, PPSSPP 2.0, KDE Frameworks 6.33, Thunderbird 162, Transmission 4.1.5, DXVK 3.2.1, Cairo-Dock 3.7, Shelly 3.4.3, Mesa 26.3.2, GStreamer 1.28.10, and more. \n The post  9to5Linux Weekly Roundup: December 13th, 20...",
+    "summary_pt": "9to5Linux Weekly Roundup for December 13th 2026, brings news about Firefox 162, KDE Gear 26.12, Slax 2026.13, IceWM 4.2, Tails 7.19, OpenShot 4.3, Zorin OS 18.2, GNOME 51.2, Grml 2026.12, PPSSPP 2.0, KDE Frameworks 6.33, Thunderbird 162, Transmission 4.1.5, DXVK 3.2.1, Cairo-Dock 3.7, Shelly 3.4.3, Mesa 26.3.2, GStreamer 1.28.10, and more. \n The post  9to5Linux Weekly Roundup: December 13th, 20...",
+    "link": "https://9to5linux.com/9to5linux-weekly-roundup-december-13th-2026",
+    "date": "Sun, 13 Dec 2026 10:21:21 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "RADV Driver Lands Another Minor Ray-Tracing Optimization For Mesa 27.0",
+    "title_pt": "RADV Driver Lands Another Minor Ray-Tracing Optimization For Mesa 27.0",
+    "summary_en": "Merged this week to Mesa 27.0 Git by Konstantin Seurer of Valve's Linux graphics driver team was yet another optimization to benefit RADV Vulkan ray-tracing performance on this open-source driver...",
+    "summary_pt": "Merged this week to Mesa 27.0 Git by Konstantin Seurer of Valve's Linux graphics driver team was yet another optimization to benefit RADV Vulkan ray-tracing performance on this open-source driver...",
+    "link": "https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0",
+    "date": "Sun, 13 Dec 2026 06:39:30 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD's FastFlowLM 1.0.16 Brings OGA-HIPEP To Linux For GPU Acceleration",
+    "title_pt": "AMD's FastFlowLM 1.0.16 Brings OGA-HIPEP To Linux For GPU Acceleration",
+    "summary_en": "AMD's FastFlowLM 1.0.16 released on Friday for this open-source software now part of ROCm and intended for running LLMs on Ryzen AI NPUs. FastFlowLM made for a very exciting year for Linux users in finally making the Ryzen AI NPUs useful on Linux and recently fully open-sourcing the driver stack. This year also brought their v1.0 release as they became integrated with ROCm. Before rounding out ...",
+    "summary_pt": "AMD's FastFlowLM 1.0.16 released on Friday for this open-source software now part of ROCm and intended for running LLMs on Ryzen AI NPUs. FastFlowLM made for a very exciting year for Linux users in finally making the Ryzen AI NPUs useful on Linux and recently fully open-sourcing the driver stack. This year also brought their v1.0 release as they became integrated with ROCm. Before rounding out ...",
+    "link": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16",
+    "date": "Sun, 13 Dec 2026 06:29:21 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "xf86-input X.Org Drivers See First New Releases In Years",
+    "title_pt": "xf86-input X.Org Drivers See First New Releases In Years",
+    "summary_en": "For dedicated X.Org Server fans, Oracle Solaris engineer and longtime X.Org developer Alan Coopersmith has some early holiday presents. Several of the main xf86-input drivers saw new releases this weekend as their first updates in years and bringing changes like Meson build system support...",
+    "summary_pt": "For dedicated X.Org Server fans, Oracle Solaris engineer and longtime X.Org developer Alan Coopersmith has some early holiday presents. Several of the main xf86-input drivers saw new releases this weekend as their first updates in years and bringing changes like Meson build system support...",
+    "link": "https://www.phoronix.com/news/xf86-input-2026-updates",
+    "date": "Sun, 13 Dec 2026 06:11:02 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5",
+    "title_pt": "Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5",
+    "summary_en": "Sent out today was the last round of drm-misc-next feature updates aiming for the upcoming Linux 7.5 merge window. Most notable is the Nouveau driver for the current upstream (pre-Nova) NVIDIA graphics finally seeing support for the Volta-based GV11B graphics...",
+    "summary_pt": "Sent out today was the last round of drm-misc-next feature updates aiming for the upcoming Linux 7.5 merge window. Most notable is the Nouveau driver for the current upstream (pre-Nova) NVIDIA graphics finally seeing support for the Volta-based GV11B graphics...",
+    "link": "https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B",
+    "date": "Sat, 12 Dec 2026 21:02:22 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
     "title_pt": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
