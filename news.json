@@ -1,5 +1,59 @@
 [
   {
+    "source": "LWN",
+    "title_en": "Kernel prepatch 7.4-rc7",
+    "title_pt": "Kernel prepatch 7.4-rc7",
+    "summary_en": "The  7.4-rc7  kernel prepatch has been\nreleased for testing.  Linus Torvalds is once again encouraging maintainers\nto get their pull requests together before the holidays.\n \n \n\tIf it didn't happen before the holidays, it sure as hell shouldn't\n\thappen *during* the holidays.\n \n\tIn fact, just ignore that LLM noise for the season - just delete\n\tit.  No need to feel guilty about ignoring it.  The m...",
+    "summary_pt": "The  7.4-rc7  kernel prepatch has been\nreleased for testing.  Linus Torvalds is once again encouraging maintainers\nto get their pull requests together before the holidays.\n \n \n\tIf it didn't happen before the holidays, it sure as hell shouldn't\n\thappen *during* the holidays.\n \n\tIn fact, just ignore that LLM noise for the season - just delete\n\tit.  No need to feel guilty about ignoring it.  The m...",
+    "link": "https://lwn.net/Articles/1113256/",
+    "date": "Sun, 13 Dec 2026 23:42:38 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Apple Open-Source Code",
+    "title_pt": "PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Apple Open-Source Code",
+    "summary_en": "Coming as a surprise today is a new version of PureDarwin, the community project building off Apple's open-source Darwin releases with the XNU kernel and Unix components ultimately powering macOS.  After an eight year hiatus, this two decade old open-source project is out with a new version...",
+    "summary_pt": "Coming as a surprise today is a new version of PureDarwin, the community project building off Apple's open-source Darwin releases with the XNU kernel and Unix components ultimately powering macOS.  After an eight year hiatus, this two decade old open-source project is out with a new version...",
+    "link": "https://www.phoronix.com/news/PureDarwin-2026.12",
+    "date": "Sun, 13 Dec 2026 20:41:55 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.4-rc7 Released - Torvalds: \"Just Ignore That LLM Noise For The Season\"",
+    "title_pt": "Linux 7.4-rc7 Released - Torvalds: \"Just Ignore That LLM Noise For The Season\"",
+    "summary_en": "Linux 7.4-rc7 is out today as the latest kernel test release ahead of the stable Linux 7.4 kernel hopefully releasing next Sunday, 20 December...",
+    "summary_pt": "Linux 7.4-rc7 is out today as the latest kernel test release ahead of the stable Linux 7.4 kernel hopefully releasing next Sunday, 20 December...",
+    "link": "https://www.phoronix.com/news/Linux-7.4-rc7-Released",
+    "date": "Sun, 13 Dec 2026 17:45:12 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Gravity Linux Ready With Its Apple M4 Mac Support & MacBook Neo",
+    "title_pt": "Gravity Linux Ready With Its Apple M4 Mac Support & MacBook Neo",
+    "summary_en": "Gravity Linux was announced a few months back as a new Linux distribution aiming for a nicer Apple Silicon experience especially among the M4 hardware and later where Asahi Linux is still enabling and then especially compared to the mainline Linux kernel state. Like Aurora Silicon, Gravity Linux is also leveraging AI for trying to get ahead in the Apple Silicon Linux race...",
+    "summary_pt": "Gravity Linux was announced a few months back as a new Linux distribution aiming for a nicer Apple Silicon experience especially among the M4 hardware and later where Asahi Linux is still enabling and then especially compared to the mainline Linux kernel state. Like Aurora Silicon, Gravity Linux is also leveraging AI for trying to get ahead in the Apple Silicon Linux race...",
+    "link": "https://www.phoronix.com/news/Gravity-Linux-Apple-M4",
+    "date": "Sun, 13 Dec 2026 15:12:02 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Debian 14 \"Forky\" Artwork Voting Underway",
+    "title_pt": "Debian 14 \"Forky\" Artwork Voting Underway",
+    "summary_en": "With the Debian 14 \"Forky\" release expected in 2027 and in advance of the upcoming but yet to be finalized freeze dates, Debian 14 artwork voting is now underway...",
+    "summary_pt": "With the Debian 14 \"Forky\" release expected in 2027 and in advance of the upcoming but yet to be finalized freeze dates, Debian 14 artwork voting is now underway...",
+    "link": "https://www.phoronix.com/news/Debian-14-Artwork-Voting",
+    "date": "Sun, 13 Dec 2026 14:56:31 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Experimental ReFS Linux Driver Adds Initial Write Support",
+    "title_pt": "Experimental ReFS Linux Driver Adds Initial Write Support",
+    "summary_en": "As reported on last month, AI and reverse engineering led to a new Linux driver for Microsoft's ReFS. That driver was initially read-only, but following additional work by its lead developer and leveraging AI agents, there is preliminary write support...",
+    "summary_pt": "As reported on last month, AI and reverse engineering led to a new Linux driver for Microsoft's ReFS. That driver was initially read-only, but following additional work by its lead developer and leveraging AI agents, there is preliminary write support...",
+    "link": "https://www.phoronix.com/news/Experimental-ReFS-Write-Linux",
+    "date": "Sun, 13 Dec 2026 09:00:41 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "9to5Linux Weekly Roundup: December 13th, 2026",
     "title_pt": "9to5Linux Weekly Roundup: December 13th, 2026",
