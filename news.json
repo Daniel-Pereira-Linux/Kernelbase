@@ -1,5 +1,149 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "Raspberry Pi Imager 2.1 Released, No Longer Runs as Root or Administrator",
+    "title_pt": "Raspberry Pi Imager 2.1 Released, No Longer Runs as Root or Administrator",
+    "summary_en": "Raspberry Pi Imager 2.1 flashing tool for Raspberry Pi devices is now available for download with many improvements and bug fixes. Here's what's new! \n The post  Raspberry Pi Imager 2.1 Released, No Longer Runs as Root or Administrator  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Raspberry Pi Imager 2.1 flashing tool for Raspberry Pi devices is now available for download with many improvements and bug fixes. Here's what's new! \n The post  Raspberry Pi Imager 2.1 Released, No Longer Runs as Root or Administrator  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/raspberry-pi-imager-2-1-released-no-longer-runs-as-root-or-administrator",
+    "date": "Mon, 14 Dec 2026 14:17:27 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Slax Linux Adds Password Protection for Saved Changes and Desktop Zoom",
+    "title_pt": "Slax Linux Adds Password Protection for Saved Changes and Desktop Zoom",
+    "summary_en": "Slax 2026.13 build 3 is now available for download as the latest version of this portable Linux distro with password protection for saved changes and desktop zoom. \n The post  Slax Linux Adds Password Protection for Saved Changes and Desktop Zoom  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Slax 2026.13 build 3 is now available for download as the latest version of this portable Linux distro with password protection for saved changes and desktop zoom. \n The post  Slax Linux Adds Password Protection for Saved Changes and Desktop Zoom  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/slax-linux-adds-password-protection-for-saved-changes-and-desktop-zoom",
+    "date": "Mon, 14 Dec 2026 09:24:37 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] openSUSE governance referendum 2026",
+    "title_pt": "[$] openSUSE governance referendum 2026",
+    "summary_en": "The openSUSE Project has largely retained the same governance model since its\n guiding\nprinciples  were  adopted \nin 2007, even as the sponsor company behind the project has changed hands\nseveral times. Now, however, the  project's membership  is\nvoting on  a\ngovernance proposal  that would add two new governing committees as well as\nprovide more clarity about the powers of the  openSUSE board ...",
+    "summary_pt": "The openSUSE Project has largely retained the same governance model since its\n guiding\nprinciples  were  adopted \nin 2007, even as the sponsor company behind the project has changed hands\nseveral times. Now, however, the  project's membership  is\nvoting on  a\ngovernance proposal  that would add two new governing committees as well as\nprovide more clarity about the powers of the  openSUSE board ...",
+    "link": "https://lwn.net/Articles/1112708/",
+    "date": "Mon, 14 Dec 2026 17:02:34 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Five stable kernels for Monday",
+    "title_pt": "Five stable kernels for Monday",
+    "summary_en": "Greg Kroah-Hartman has announced the release of the  7.3.9 ,  6.18.68 ,\n 6.12.122 ,  6.6.165 , and  6.1.195  stable kernels. Each contains a large set\nof important fixes; users are encouraged to upgrade.",
+    "summary_pt": "Greg Kroah-Hartman has announced the release of the  7.3.9 ,  6.18.68 ,\n 6.12.122 ,  6.6.165 , and  6.1.195  stable kernels. Each contains a large set\nof important fixes; users are encouraged to upgrade.",
+    "link": "https://lwn.net/Articles/1113853/",
+    "date": "Mon, 14 Dec 2026 16:24:30 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "An overview of Fedora Release Engineering",
+    "title_pt": "An overview of Fedora Release Engineering",
+    "summary_en": "The  Fedora Community\nBlog  has a  short\narticle  with a high-level overview of how Fedora's release process works and\nhow to get in touch with the folks involved. \n \nIf you have ever wondered what happens behind the scenes to turn thousands of\npackage updates into a finished Fedora release, this article is for you. Fedora\nRelease Engineering is one of the teams involved in that process, respon...",
+    "summary_pt": "The  Fedora Community\nBlog  has a  short\narticle  with a high-level overview of how Fedora's release process works and\nhow to get in touch with the folks involved. \n \nIf you have ever wondered what happens behind the scenes to turn thousands of\npackage updates into a finished Fedora release, this article is for you. Fedora\nRelease Engineering is one of the teams involved in that process, respon...",
+    "link": "https://lwn.net/Articles/1113837/",
+    "date": "Mon, 14 Dec 2026 14:28:05 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Monday",
+    "title_pt": "Security updates for Monday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (.NET 10.0, .NET 11.0, bluez, cups, dbus, flatpak, gdm, glibc, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd and mod_http2, httpd:2.4, kernel, kernel-rt, libreswan, luksmeta, osbuild-composer, podman, python-urllib3, and redis:7),  Debian  (chromium, dropbear, gst-plugins-base1.0, gst-plugins-good1.0, jcodings, libheif, libtomcrypt,...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (.NET 10.0, .NET 11.0, bluez, cups, dbus, flatpak, gdm, glibc, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd and mod_http2, httpd:2.4, kernel, kernel-rt, libreswan, luksmeta, osbuild-composer, podman, python-urllib3, and redis:7),  Debian  (chromium, dropbear, gst-plugins-base1.0, gst-plugins-good1.0, jcodings, libheif, libtomcrypt,...",
+    "link": "https://lwn.net/Articles/1113836/",
+    "date": "Mon, 14 Dec 2026 14:07:36 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "The Apparent End Of The Road For Oracle VirtualBox",
+    "title_pt": "The Apparent End Of The Road For Oracle VirtualBox",
+    "summary_en": "It looks like it's the end of the road for the Oracle VirtualBox virtualization software... Another open-source software project from their Sun Microsystems project facing a sad demise...",
+    "summary_pt": "It looks like it's the end of the road for the Oracle VirtualBox virtualization software... Another open-source software project from their Sun Microsystems project facing a sad demise...",
+    "link": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+    "date": "Mon, 14 Dec 2026 20:37:39 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "FreeBSD 15.2 Released With Post-Quantum Cryptography Support, Driver Improvements",
+    "title_pt": "FreeBSD 15.2 Released With Post-Quantum Cryptography Support, Driver Improvements",
+    "summary_en": "FreeBSD 15.2 is now available as the latest stable release of this popular BSD distribution. FreeBSD 15.2 brings many nice improvements and device driver enhancements to the stable channel while FreeBSD 16.0 won't be debuting until next December...",
+    "summary_pt": "FreeBSD 15.2 is now available as the latest stable release of this popular BSD distribution. FreeBSD 15.2 brings many nice improvements and device driver enhancements to the stable channel while FreeBSD 16.0 won't be debuting until next December...",
+    "link": "https://www.phoronix.com/news/FreeBSD-15.2-RELEASE",
+    "date": "Mon, 14 Dec 2026 20:12:56 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16",
+    "title_pt": "Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16",
+    "summary_en": "Back in October I posted some initial Snapdragon X2 Elite Linux benchmarks with a Phoronix reader having kindly provided remote access for testing. Fortunately, since then Qualcomm sent over a review sample of the ASUS Zenbook A16 for Linux testing and I have been putting it through its paces initially under the Ubuntu 26.10 X1/X2 Concept ISO and further evaluating its performance compared to t...",
+    "summary_pt": "Back in October I posted some initial Snapdragon X2 Elite Linux benchmarks with a Phoronix reader having kindly provided remote access for testing. Fortunately, since then Qualcomm sent over a review sample of the ASUS Zenbook A16 for Linux testing and I have been putting it through its paces initially under the Ubuntu 26.10 X1/X2 Concept ISO and further evaluating its performance compared to t...",
+    "link": "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite",
+    "date": "Mon, 14 Dec 2026 16:56:02 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Raspberry Pi 4 Networking To Support Jumbo Frames In Linux 7.5 For Better Performance",
+    "title_pt": "Raspberry Pi 4 Networking To Support Jumbo Frames In Linux 7.5 For Better Performance",
+    "summary_en": "The upcoming Linux 7.5 kernel will be adding jumbo frames support to the Broadcom GENET Ethernet driver that is most notably used by the Raspberry Pi 4 hardware family. Using jumbo frames for payloads larger than the standard Maximum Transmission Unit (MTU) can lead to greater efficiency and network performance...",
+    "summary_pt": "The upcoming Linux 7.5 kernel will be adding jumbo frames support to the Broadcom GENET Ethernet driver that is most notably used by the Raspberry Pi 4 hardware family. Using jumbo frames for payloads larger than the standard Maximum Transmission Unit (MTU) can lead to greater efficiency and network performance...",
+    "link": "https://www.phoronix.com/news/Raspberry-Pi-4-Jumbo-Frames",
+    "date": "Mon, 14 Dec 2026 11:57:59 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "NANA Proposed For Linux In Up to 128x Fewer System Calls With waitid_batch()",
+    "title_pt": "NANA Proposed For Linux In Up to 128x Fewer System Calls With waitid_batch()",
+    "summary_en": "Notification Aggregator for Nested Activity \"NANA\" was proposed on Friday to Linux kernel developers with the waitid_batch() system call as a more efficient alternative to waitid(). In leveraging NANA / waitid_batch() can lead to as much as 128x fewer system calls for more efficient behavior...",
+    "summary_pt": "Notification Aggregator for Nested Activity \"NANA\" was proposed on Friday to Linux kernel developers with the waitid_batch() system call as a more efficient alternative to waitid(). In leveraging NANA / waitid_batch() can lead to as much as 128x fewer system calls for more efficient behavior...",
+    "link": "https://www.phoronix.com/news/Linux-NANA-waitid-batch",
+    "date": "Mon, 14 Dec 2026 09:05:12 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Distributed Replicated Block Device \"DRBD\" Being Revived In Linux 7.5",
+    "title_pt": "Distributed Replicated Block Device \"DRBD\" Being Revived In Linux 7.5",
+    "summary_en": "Distributed Replicated Block Device (DRBD) that allows for mirroring block devices between multiple systems is being revived in the mainline kernel. DRBD has been part of the mainline kernel since Linux 2.6.33 in 2009 but for more than a decade fell out of sync with the out-of-tree code for the commercial DRBD work by Linbit. With Linux 7.5 a big update is coming to the code...",
+    "summary_pt": "Distributed Replicated Block Device (DRBD) that allows for mirroring block devices between multiple systems is being revived in the mainline kernel. DRBD has been part of the mainline kernel since Linux 2.6.33 in 2009 but for more than a decade fell out of sync with the out-of-tree code for the commercial DRBD work by Linbit. With Linux 7.5 a big update is coming to the code...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-DRBD",
+    "date": "Mon, 14 Dec 2026 07:57:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux Has Maintainers Again For The Intel coretemp CPU Temperature Driver",
+    "title_pt": "Linux Has Maintainers Again For The Intel coretemp CPU Temperature Driver",
+    "summary_en": "Since August 2025 following layoffs at Intel, Intel's \"coretemp\" Linux CPU temperature driver was orphaned. No Intel engineer was officially assigned to oversee this CPU temperature reporting HWMON driver in the Linux kernel. More than a year later there are now two non-Intel Linux kernel developers who have stepped into the role of maintaining this useful driver...",
+    "summary_pt": "Since August 2025 following layoffs at Intel, Intel's \"coretemp\" Linux CPU temperature driver was orphaned. No Intel engineer was officially assigned to oversee this CPU temperature reporting HWMON driver in the Linux kernel. More than a year later there are now two non-Intel Linux kernel developers who have stepped into the role of maintaining this useful driver...",
+    "link": "https://www.phoronix.com/news/Intel-coretemp-New-Maintainers",
+    "date": "Mon, 14 Dec 2026 06:31:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports",
+    "title_pt": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports",
+    "summary_en": "The BeOS-inspired Haiku operating system project published its latest monthly status report. Haiku's report covering November 2026 details how they have been flooded with bug reports for issues raised by AI/LLM agents, even with Haiku itself not allowing AI generated code in its source tree...",
+    "summary_pt": "The BeOS-inspired Haiku operating system project published its latest monthly status report. Haiku's report covering November 2026 details how they have been flooded with bug reports for issues raised by AI/LLM agents, even with Haiku itself not allowing AI generated code in its source tree...",
+    "link": "https://www.phoronix.com/news/Haiku-OS-November-2026",
+    "date": "Mon, 14 Dec 2026 06:20:52 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "BRCMAX Linux Driver Posted For Reverse-Engineered Broadcom BCM47622 802.11ax MAC",
+    "title_pt": "BRCMAX Linux Driver Posted For Reverse-Engineered Broadcom BCM47622 802.11ax MAC",
+    "summary_en": "A new open-source Linux networking driver posted to the kernel mailing list this weekend was BRCMAX as a new, reverse-engineered Broadcom driver. BRCMAX is a SoftMAC driver for supporting the 802.11ax D11 cores of the Broadcom BCM47622 chipsets...",
+    "summary_pt": "A new open-source Linux networking driver posted to the kernel mailing list this weekend was BRCMAX as a new, reverse-engineered Broadcom driver. BRCMAX is a SoftMAC driver for supporting the 802.11ax D11 cores of the Broadcom BCM47622 chipsets...",
+    "link": "https://www.phoronix.com/news/Linux-BRCMAX-RFC-Driver",
+    "date": "Mon, 14 Dec 2026 06:11:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Etnavk Being Developed As New Mesa Vulkan Driver For Vivante GPUs",
+    "title_pt": "Etnavk Being Developed As New Mesa Vulkan Driver For Vivante GPUs",
+    "summary_en": "Etnaviv has been around for years as the Mesa Gallium3D driver for Vivante graphics IP for OpenGL support. With time it's also seen Vivante NPU support while now Etnavk is being developed as a Vulkan driver for Vivante graphics...",
+    "summary_pt": "Etnaviv has been around for years as the Mesa Gallium3D driver for Vivante graphics IP for OpenGL support. With time it's also seen Vivante NPU support while now Etnavk is being developed as a Vulkan driver for Vivante graphics...",
+    "link": "https://www.phoronix.com/news/Etnavk-Vivante-Vulkan-Driver",
+    "date": "Mon, 14 Dec 2026 06:00:15 -0500"
+  },
+  {
     "source": "LWN",
     "title_en": "Kernel prepatch 7.4-rc7",
     "title_pt": "Kernel prepatch 7.4-rc7",
