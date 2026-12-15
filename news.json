@@ -1,6 +1,168 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "Alpine Linux 3.25.1 Brings Updated Kernels, U-Boot Fix for Radxa ROCK 5T",
+    "title_pt": "Alpine Linux 3.25.1 Brings Updated Kernels, U-Boot Fix for Radxa ROCK 5T",
+    "summary_en": "Alpine Linux 3.25.1 distribution is now available for download with Linux 7.3.9 and Linux 6.18.68 LTS kernels, cloud-init 26.2.1, mdev-conf 4.11.1, and more. \n The post  Alpine Linux 3.25.1 Brings Updated Kernels, U-Boot Fix for Radxa ROCK 5T  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Alpine Linux 3.25.1 distribution is now available for download with Linux 7.3.9 and Linux 6.18.68 LTS kernels, cloud-init 26.2.1, mdev-conf 4.11.1, and more. \n The post  Alpine Linux 3.25.1 Brings Updated Kernels, U-Boot Fix for Radxa ROCK 5T  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/alpine-linux-3-25-1-brings-updated-kernels-u-boot-fix-for-radxa-rock-5t",
+    "date": "Tue, 15 Dec 2026 16:01:29 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Kdenlive 26.12 Open-Source Video Editor Officially Released as a Major Update",
+    "title_pt": "Kdenlive 26.12 Open-Source Video Editor Officially Released as a Major Update",
+    "summary_en": "Kdenlive 26.12 open-source video editor is now available for download as a major update that brings many new features and enhancements. Here's what's new! \n The post  Kdenlive 26.12 Open-Source Video Editor Officially Released as a Major Update  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Kdenlive 26.12 open-source video editor is now available for download as a major update that brings many new features and enhancements. Here's what's new! \n The post  Kdenlive 26.12 Open-Source Video Editor Officially Released as a Major Update  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/kdenlive-26-12-open-source-video-editor-officially-released-as-a-major-update",
+    "date": "Tue, 15 Dec 2026 15:28:49 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Firefox 162.0.1 Fixes MitID Security Key Detection on Linux and Other Issues",
+    "title_pt": "Firefox 162.0.1 Fixes MitID Security Key Detection on Linux and Other Issues",
+    "summary_en": "Mozilla Firefox 162.0.1 open-source web browser is now available for download with a fix for Denmark's national digital ID MitID chip security keys and other issues. \n The post  Firefox 162.0.1 Fixes MitID Security Key Detection on Linux and Other Issues  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Mozilla Firefox 162.0.1 open-source web browser is now available for download with a fix for Denmark's national digital ID MitID chip security keys and other issues. \n The post  Firefox 162.0.1 Fixes MitID Security Key Detection on Linux and Other Issues  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/firefox-162-0-1-fixes-mitid-security-key-detection-on-linux-and-other-issues",
+    "date": "Tue, 15 Dec 2026 14:47:08 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Ubuntu Touch OTA 2.3 Based on Ubuntu 24.04 LTS Is Out with Improvements",
+    "title_pt": "Ubuntu Touch OTA 2.3 Based on Ubuntu 24.04 LTS Is Out with Improvements",
+    "summary_en": "Ubuntu Touch OTA 2.3 rolls out to all supported Linux phones and tablets with improvements to push notifications, standby power usage, and more. \n The post  Ubuntu Touch OTA 2.3 Based on Ubuntu 24.04 LTS Is Out with Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Ubuntu Touch OTA 2.3 rolls out to all supported Linux phones and tablets with improvements to push notifications, standby power usage, and more. \n The post  Ubuntu Touch OTA 2.3 Based on Ubuntu 24.04 LTS Is Out with Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/ubuntu-touch-ota-2-3-based-on-ubuntu-24-04-lts-is-out-with-improvements",
+    "date": "Tue, 15 Dec 2026 14:13:43 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Dave Airlie (blogspot): not waking up the GPU - nouveau",
+    "title_pt": "Dave Airlie (blogspot): not waking up the GPU - nouveau",
+    "summary_en": "One problem that has been reported a bit has been since moving to Vulkan backends on multi-GPU laptops a lot of toolkits have seen delays with enumerating vulkan drivers even if they don't intend to use them.   This comes from the vulkan loader probing all installed ICDs to see who has physical devices, then letting the app choose what to use.   This leads to the question, what wakes up the GPU...",
+    "summary_pt": "One problem that has been reported a bit has been since moving to Vulkan backends on multi-GPU laptops a lot of toolkits have seen delays with enumerating vulkan drivers even if they don't intend to use them.   This comes from the vulkan loader probing all installed ICDs to see who has physical devices, then letting the app choose what to use.   This leads to the question, what wakes up the GPU...",
+    "link": "https://airlied.blogspot.com/2026/12/not-waking-up-gpu-nouveau.html",
+    "date": "Tue, 15 Dec 2026 06:44:30 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Kdenlive 26.12 released",
+    "title_pt": "Kdenlive 26.12 released",
+    "summary_en": "Version 26.12  of\nthe  Kdenlive  video editor has been released. \n \n Continuing the focus on stability, which has become a tradition in 2026, the\nteam fixed 32 crashes and many bugs. This release comes with a lot of\nunder-the-hood work, including code refactoring covering action management,\nproject and file handling, audio processing, and monitor overlays as well as\nimprovements to performance ...",
+    "summary_pt": "Version 26.12  of\nthe  Kdenlive  video editor has been released. \n \n Continuing the focus on stability, which has become a tradition in 2026, the\nteam fixed 32 crashes and many bugs. This release comes with a lot of\nunder-the-hood work, including code refactoring covering action management,\nproject and file handling, audio processing, and monitor overlays as well as\nimprovements to performance ...",
+    "link": "https://lwn.net/Articles/1114207/",
+    "date": "Tue, 15 Dec 2026 19:11:27 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Local privilege escalation via AccountsService and shadow-utils",
+    "title_pt": "Local privilege escalation via AccountsService and shadow-utils",
+    "summary_en": "Alejandro Colomar has  announced \na local-privilege escalation (LPE) vulnerability in  shadow-utils  when\nused with the  AccountsService \nD-Bus service. \n \n I've released publicly shadow-utils versions: 4.20.5, 4.19.5, 4.18.1,\n4.17.5, 4.16.1, 4.15.4, 4.14.9, and 4.13.1.  Upgrade immediately if\nyou're using AccountsService (quite likely, these days), and consider\nupgrading soon if you're not. \n ...",
+    "summary_pt": "Alejandro Colomar has  announced \na local-privilege escalation (LPE) vulnerability in  shadow-utils  when\nused with the  AccountsService \nD-Bus service. \n \n I've released publicly shadow-utils versions: 4.20.5, 4.19.5, 4.18.1,\n4.17.5, 4.16.1, 4.15.4, 4.14.9, and 4.13.1.  Upgrade immediately if\nyou're using AccountsService (quite likely, these days), and consider\nupgrading soon if you're not. \n ...",
+    "link": "https://lwn.net/Articles/1114185/",
+    "date": "Tue, 15 Dec 2026 14:56:23 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] Cancellation support in BPF",
+    "title_pt": "[$] Cancellation support in BPF",
+    "summary_en": "BPF programs can exit abnormally for many reasons: a loop that\nruns too long, a\nrecursive function that uses too much stack, or an explicit call to\n \n bpf_throw() . Until now, those eventualities have all been\nimplemented in different ways. Now, Kumar Kartikeya Dwivedi has shared\n \na patch set  that implements a uniform way for BPF programs to be canceled\nmid-execution. This mechanism includes ...",
+    "summary_pt": "BPF programs can exit abnormally for many reasons: a loop that\nruns too long, a\nrecursive function that uses too much stack, or an explicit call to\n \n bpf_throw() . Until now, those eventualities have all been\nimplemented in different ways. Now, Kumar Kartikeya Dwivedi has shared\n \na patch set  that implements a uniform way for BPF programs to be canceled\nmid-execution. This mechanism includes ...",
+    "link": "https://lwn.net/Articles/1112695/",
+    "date": "Tue, 15 Dec 2026 14:50:44 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Tuesday",
+    "title_pt": "Security updates for Tuesday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (dbus, grafana, and python-dns),  Debian  (gst-plugins-bad1.0 and network-manager-sstp),  Fedora  (abrt, baresip, freeipa, libre, libtevent, mariadb-connector-odbc, mediawiki, mingw-expat, mingw-glib2, mingw-LibRaw, mingw-python3, postgresql16-postgis, postgresql17-postgis, postgresql18-postgis, python-lxml-html-clean, python-pycryptodomex, rclon...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (dbus, grafana, and python-dns),  Debian  (gst-plugins-bad1.0 and network-manager-sstp),  Fedora  (abrt, baresip, freeipa, libre, libtevent, mariadb-connector-odbc, mediawiki, mingw-expat, mingw-glib2, mingw-LibRaw, mingw-python3, postgresql16-postgis, postgresql17-postgis, postgresql18-postgis, python-lxml-html-clean, python-pycryptodomex, rclon...",
+    "link": "https://lwn.net/Articles/1114183/",
+    "date": "Tue, 15 Dec 2026 14:18:49 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery",
+    "title_pt": "FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery",
+    "summary_en": "The FreeBSD Foundation announced today (well, last week originally but a mistake led them to retract the announcement and re-announce today; in case you are experiencing deja vu) they are receiving more than $450k USD in additional funding to expand its use of AI to discover and prevent security vulnerabilities in FreeBSD...",
+    "summary_pt": "The FreeBSD Foundation announced today (well, last week originally but a mistake led them to retract the announcement and re-announce today; in case you are experiencing deja vu) they are receiving more than $450k USD in additional funding to expand its use of AI to discover and prevent security vulnerabilities in FreeBSD...",
+    "link": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
+    "date": "Tue, 15 Dec 2026 16:11:31 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs",
+    "title_pt": "chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs",
+    "summary_en": "The open-source chipStar project, which has been focused on allowing AMD HIP and NVIDIA CUDA programs to run on SPIR-V and in turn OpenCL and Level Zero APIs, now has an experimental Vulkan back-end alternative. AMD HIP programs are now running with this experimental Vulkan code-path. From there you can even go layering crazy and get HIP programs running on macOS by chipStar atop Vulkan, interf...",
+    "summary_pt": "The open-source chipStar project, which has been focused on allowing AMD HIP and NVIDIA CUDA programs to run on SPIR-V and in turn OpenCL and Level Zero APIs, now has an experimental Vulkan back-end alternative. AMD HIP programs are now running with this experimental Vulkan code-path. From there you can even go layering crazy and get HIP programs running on macOS by chipStar atop Vulkan, interf...",
+    "link": "https://www.phoronix.com/news/chipStar-1.4",
+    "date": "Tue, 15 Dec 2026 13:50:26 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 5.10 LTS To Linux 7.4 Kernel Benchmarks: 24% Geo Mean Improvement At 83% The CPU Power",
+    "title_pt": "Linux 5.10 LTS To Linux 7.4 Kernel Benchmarks: 24% Geo Mean Improvement At 83% The CPU Power",
+    "summary_en": "Following last week's article looking at Linux 2025 vs. 2026 kernel performance, I powered up an older AMD Ryzen Threadripper server for conducting a multi-year Linux LTS kernel comparison. Today's article is looking at how the Linux kernel performance has evolved since Linux 5.10 LTS that released in December 2020. Linux 5.10, 5.15, 6.1, 6.6, 6.12, 6.18, 7.3 (likely this year's LTS), and Linux...",
+    "summary_pt": "Following last week's article looking at Linux 2025 vs. 2026 kernel performance, I powered up an older AMD Ryzen Threadripper server for conducting a multi-year Linux LTS kernel comparison. Today's article is looking at how the Linux kernel performance has evolved since Linux 5.10 LTS that released in December 2020. Linux 5.10, 5.15, 6.1, 6.6, 6.12, 6.18, 7.3 (likely this year's LTS), and Linux...",
+    "link": "https://www.phoronix.com/review/linux-510-linux-74",
+    "date": "Tue, 15 Dec 2026 12:00:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Nouveau Patches Aim To Avoid Unnecessarily Waking NVIDIA Laptop GPUs So Often",
+    "title_pt": "Nouveau Patches Aim To Avoid Unnecessarily Waking NVIDIA Laptop GPUs So Often",
+    "summary_en": "While the Nova driver is being worked on by NVIDIA, Red Hat, and others as the future baseline NVIDIA Linux kernel graphics driver upstream, Nouveau continues seeing some occasional enhancements for this existing open-source kernel graphics driver. Red Hat's David Airlie has worked out a new patch series to reduce waking up NVIDIA GPUs so often, primarily in the case of multi-GPU laptops where ...",
+    "summary_pt": "While the Nova driver is being worked on by NVIDIA, Red Hat, and others as the future baseline NVIDIA Linux kernel graphics driver upstream, Nouveau continues seeing some occasional enhancements for this existing open-source kernel graphics driver. Red Hat's David Airlie has worked out a new patch series to reduce waking up NVIDIA GPUs so often, primarily in the case of multi-GPU laptops where ...",
+    "link": "https://www.phoronix.com/news/Nouveau-Reduce-Multi-GPU-Wake",
+    "date": "Tue, 15 Dec 2026 09:58:35 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "RADV Sees A Nice Performance Boost For VirtIO Usage With Few Lines Of Code",
+    "title_pt": "RADV Sees A Nice Performance Boost For VirtIO Usage With Few Lines Of Code",
+    "summary_en": "For those making use of the Radeon RADV Vulkan driver in VMs with VirtIO, there is a nice performance optimization merged today for Mesa 27.0...",
+    "summary_pt": "For those making use of the Radeon RADV Vulkan driver in VMs with VirtIO, there is a nice performance optimization merged today for Mesa 27.0...",
+    "link": "https://www.phoronix.com/news/RADV-VirtIO-More-2026-Perf",
+    "date": "Tue, 15 Dec 2026 09:38:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD Moves Their In-House Open-Source OS To Running On Linux 7.3, Other Improvements",
+    "title_pt": "AMD Moves Their In-House Open-Source OS To Running On Linux 7.3, Other Improvements",
+    "summary_en": "One of the pleasant surprises this year out of AMD was when launching their Ryzen AI Halo systems they ended up crafting their own in-house Linux distribution rather than just shipping Ubuntu or similar. This AMD Linux distro is called the Ryzen AI Developer Platform as a customized Debian Linux based OS with great out-of-the-box support for leveraging AMD hardware for AI and compute...",
+    "summary_pt": "One of the pleasant surprises this year out of AMD was when launching their Ryzen AI Halo systems they ended up crafting their own in-house Linux distribution rather than just shipping Ubuntu or similar. This AMD Linux distro is called the Ryzen AI Developer Platform as a customized Debian Linux based OS with great out-of-the-box support for leveraging AMD hardware for AI and compute...",
+    "link": "https://www.phoronix.com/news/Ryzen-AI-Dev-Platform-Linux-7.3",
+    "date": "Tue, 15 Dec 2026 06:21:51 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Debian 14 Aims To Release Sooner, Sets Initial Freeze Dates",
+    "title_pt": "Debian 14 Aims To Release Sooner, Sets Initial Freeze Dates",
+    "summary_en": "In addition to the ongoing Debian 14 artwork voting, the Debian release team today shared their initial freeze dates for this next major release of Debian GNU/Linux...",
+    "summary_pt": "In addition to the ongoing Debian 14 artwork voting, the Debian release team today shared their initial freeze dates for this next major release of Debian GNU/Linux...",
+    "link": "https://www.phoronix.com/news/Debian-14-Freeze-Dates",
+    "date": "Tue, 15 Dec 2026 05:55:17 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Go Lays Out New Guidelines For AI/LLM-Based Contributions",
+    "title_pt": "Go Lays Out New Guidelines For AI/LLM-Based Contributions",
+    "summary_en": "Google's Go programming language project has published new guidelines for contributing to this open-source project in the era of AI/LLMs...",
+    "summary_pt": "Google's Go programming language project has published new guidelines for contributing to this open-source project in the era of AI/LLMs...",
+    "link": "https://www.phoronix.com/news/Go-Guidelines-For-Ai-LLMs",
+    "date": "Tue, 15 Dec 2026 05:45:53 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Libinput 1.33 Released With Click Lock Feature, Left-Right-None Tap",
+    "title_pt": "Libinput 1.33 Released With Click Lock Feature, Left-Right-None Tap",
+    "summary_en": "Libinput 1.33 debuted today as the newest feature release for this input handling library used on both X.Org and Wayland based Linux desktop environments. With libinput 1.33 there are primarily three new features...",
+    "summary_pt": "Libinput 1.33 debuted today as the newest feature release for this input handling library used on both X.Org and Wayland based Linux desktop environments. With libinput 1.33 there are primarily three new features...",
+    "link": "https://www.phoronix.com/news/libinput-1.33",
+    "date": "Tue, 15 Dec 2026 05:38:00 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Raspberry Pi Imager 2.1 Released, No Longer Runs as Root or Administrator",
     "title_pt": "Raspberry Pi Imager 2.1 Released, No Longer Runs as Root or Administrator",
     "summary_en": "Raspberry Pi Imager 2.1 flashing tool for Raspberry Pi devices is now available for download with many improvements and bug fixes. Here's what's new! \n The post  Raspberry Pi Imager 2.1 Released, No Longer Runs as Root or Administrator  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
