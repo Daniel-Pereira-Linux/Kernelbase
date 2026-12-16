@@ -1,5 +1,41 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "Batch Entry Freeing Shows Very Nice Improvement For Linuz Zswap Performance",
+    "title_pt": "Batch Entry Freeing Shows Very Nice Improvement For Linuz Zswap Performance",
+    "summary_en": "For those making use of Linux's Zswap as a compressed RAM cache in front of a disk's swap, a set of patches posted to the Linux kernel mailing list introduce batch entry freeing. This batching work is showing some promising results for helping further enhance Zswap performance...",
+    "summary_pt": "For those making use of Linux's Zswap as a compressed RAM cache in front of a disk's swap, a set of patches posted to the Linux kernel mailing list introduce batch entry freeing. This batching work is showing some promising results for helping further enhance Zswap performance...",
+    "link": "https://www.phoronix.com/news/Zswap-Batch-Entry-Freeing",
+    "date": "Wed, 16 Dec 2026 06:15:47 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Intel Contributes Linear Address Space Separation \"LASS\" Support To KVM",
+    "title_pt": "Intel Contributes Linear Address Space Separation \"LASS\" Support To KVM",
+    "summary_en": "The past few years Intel has been working on Linear Address Space Separation (LASS) support for the Linux kernel. LASS finally made it to the mainline kernel in Linux 7.1 while for Linux 7.5, they are extending LASS coverage to KVM virtualization for this security feature...",
+    "summary_pt": "The past few years Intel has been working on Linear Address Space Separation (LASS) support for the Linux kernel. LASS finally made it to the mainline kernel in Linux 7.1 while for Linux 7.5, they are extending LASS coverage to KVM virtualization for this security feature...",
+    "link": "https://www.phoronix.com/news/Intel-LASS-KVM-Virtualization",
+    "date": "Wed, 16 Dec 2026 06:01:48 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Introducing Razer PWM Fan Controller Driver",
+    "title_pt": "Linux 7.5 Introducing Razer PWM Fan Controller Driver",
+    "summary_en": "The upcoming Linux 7.5 kernel is set to introduce a Razer PWM PC Fan Controller driver to allow this desktop PC fan controller to be managed under Linux with the typical hardware monitoring (HWMON) Interfaces...",
+    "summary_pt": "The upcoming Linux 7.5 kernel is set to introduce a Razer PWM PC Fan Controller driver to allow this desktop PC fan controller to be managed under Linux with the typical hardware monitoring (HWMON) Interfaces...",
+    "link": "https://www.phoronix.com/news/Razer-PWM-Fan-Linux-Driver",
+    "date": "Wed, 16 Dec 2026 05:47:27 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Fedora 46 Looks To Default To DRM_Log In Place Of FBDEV Emulation For Boot Messages",
+    "title_pt": "Fedora 46 Looks To Default To DRM_Log In Place Of FBDEV Emulation For Boot Messages",
+    "summary_en": "Following Fedora 45 switching to KMSCON as a replacement to the frame-buffer console (FBCON) for the normal virtual terminal (VT), Fedora 46 is looking to make use of the DRM Log code in place of having to enable FBDEV emulation...",
+    "summary_pt": "Following Fedora 45 switching to KMSCON as a replacement to the frame-buffer console (FBCON) for the normal virtual terminal (VT), Fedora 46 is looking to make use of the DRM Log code in place of having to enable FBDEV emulation...",
+    "link": "https://www.phoronix.com/news/Fedora-46-DRM-Log",
+    "date": "Tue, 15 Dec 2026 20:32:42 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "Alpine Linux 3.25.1 Brings Updated Kernels, U-Boot Fix for Radxa ROCK 5T",
     "title_pt": "Alpine Linux 3.25.1 Brings Updated Kernels, U-Boot Fix for Radxa ROCK 5T",
