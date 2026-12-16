@@ -1,5 +1,113 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "Linux Mint 27 “Adrien” Is Now Available for Download, Here’s What’s New",
+    "title_pt": "Linux Mint 27 “Adrien” Is Now Available for Download, Here’s What’s New",
+    "summary_en": "Linux Mint 27 “Adrien” distribution is now available for download based on Ubuntu 26.04 LTS and featuring the latest Cinnamon 6.8 desktop environment. Here’s what’s new! \n The post  Linux Mint 27 “Adrien” Is Now Available for Download, Here’s What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Linux Mint 27 “Adrien” distribution is now available for download based on Ubuntu 26.04 LTS and featuring the latest Cinnamon 6.8 desktop environment. Here’s what’s new! \n The post  Linux Mint 27 “Adrien” Is Now Available for Download, Here’s What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/linux-mint-27-adrien-is-now-available-for-download-heres-whats-new",
+    "date": "Wed, 16 Dec 2026 19:27:57 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Xwayland 26.1 X11 Compatibility Layer for Wayland Released as a Standalone Project",
+    "title_pt": "Xwayland 26.1 X11 Compatibility Layer for Wayland Released as a Standalone Project",
+    "summary_en": "Xwayland 26.1 open-source software that allows X11 applications and games to run on modern Wayland desktops is now available for download. Here's what's new! \n The post  Xwayland 26.1 X11 Compatibility Layer for Wayland Released as a Standalone Project  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Xwayland 26.1 open-source software that allows X11 applications and games to run on modern Wayland desktops is now available for download. Here's what's new! \n The post  Xwayland 26.1 X11 Compatibility Layer for Wayland Released as a Standalone Project  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/xwayland-26-1-x11-compatibility-layer-for-wayland-released-as-a-standalone-project",
+    "date": "Wed, 16 Dec 2026 15:40:56 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] Late-bound argument defaults for Python",
+    "title_pt": "[$] Late-bound argument defaults for Python",
+    "summary_en": "Argument defaults for Python functions are calculated when the function is\ndefined, which can lead to some unexpected behavior at times.  Five years\nago, Chris Angelico  proposed  a way to\ngenerate those default values at run time, when the function is called, in\n PEP 671  (\"Syntax for\nlate-bound function argument defaults\").  There was a lot of discussion at\nthe time, along with  efforts  to t...",
+    "summary_pt": "Argument defaults for Python functions are calculated when the function is\ndefined, which can lead to some unexpected behavior at times.  Five years\nago, Chris Angelico  proposed  a way to\ngenerate those default values at run time, when the function is called, in\n PEP 671  (\"Syntax for\nlate-bound function argument defaults\").  There was a lot of discussion at\nthe time, along with  efforts  to t...",
+    "link": "https://lwn.net/Articles/1112333/",
+    "date": "Wed, 16 Dec 2026 15:53:02 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "A Gentle Introduction to Xenomai (Sigma Star)",
+    "title_pt": "A Gentle Introduction to Xenomai (Sigma Star)",
+    "summary_en": "The Sigma Star blog is carrying  an article by\nRichard Weinberger  about the Xenomai realtime system.\n \n \n\tXenomai doesn't try to make Linux a realtime kernel. It tames Linux\n\tinstead. From an application's point of view, it still feels like\n\tprogramming for Linux.\n \n\tXenomai places its own realtime kernel, called Cobalt, inside the\n\tLinux kernel and lets it run side by side with Linux.\n \n\tBoth...",
+    "summary_pt": "The Sigma Star blog is carrying  an article by\nRichard Weinberger  about the Xenomai realtime system.\n \n \n\tXenomai doesn't try to make Linux a realtime kernel. It tames Linux\n\tinstead. From an application's point of view, it still feels like\n\tprogramming for Linux.\n \n\tXenomai places its own realtime kernel, called Cobalt, inside the\n\tLinux kernel and lets it run side by side with Linux.\n \n\tBoth...",
+    "link": "https://lwn.net/Articles/1114418/",
+    "date": "Wed, 16 Dec 2026 15:07:32 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Wednesday",
+    "title_pt": "Security updates for Wednesday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (emacs, expat, fontforge, gstreamer1-plugins-good, kernel, mod_md, rsyslog, and webkit2gtk3),  Debian  (bluez, linux-6.12, shadow, and wpa),  Fedora  (awatcher, cups, dnf5, gnome-remote-desktop, headscale, hugo, kernel, perl-JSON-PP, pypy, python-bottle, python-curtsies, python-httpx2, sgx-pccs, and sudo-rs),  Oracle  (bluez, dbus, expat, git-lfs...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (emacs, expat, fontforge, gstreamer1-plugins-good, kernel, mod_md, rsyslog, and webkit2gtk3),  Debian  (bluez, linux-6.12, shadow, and wpa),  Fedora  (awatcher, cups, dnf5, gnome-remote-desktop, headscale, hugo, kernel, perl-JSON-PP, pypy, python-bottle, python-curtsies, python-httpx2, sgx-pccs, and sudo-rs),  Oracle  (bluez, dbus, expat, git-lfs...",
+    "link": "https://lwn.net/Articles/1114412/",
+    "date": "Wed, 16 Dec 2026 13:59:48 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs",
+    "title_pt": "RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs",
+    "summary_en": "Last Christmas was the exciting change for Linux 6.19 that moved GCN 1.0/1.1 GPUs from the legacy Radeon driver to AMDGPU driver by default and in turn delivering better performance and also allowing RADV Vulkan support to work. This Christmas, Timur Kristóf of Valve's Linux graphics team has another special present for those still relying on the GFX6 / GCN 1.0 era graphics cards on Linux...",
+    "summary_pt": "Last Christmas was the exciting change for Linux 6.19 that moved GCN 1.0/1.1 GPUs from the legacy Radeon driver to AMDGPU driver by default and in turn delivering better performance and also allowing RADV Vulkan support to work. This Christmas, Timur Kristóf of Valve's Linux graphics team has another special present for those still relying on the GFX6 / GCN 1.0 era graphics cards on Linux...",
+    "link": "https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse",
+    "date": "Wed, 16 Dec 2026 14:14:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "X.Org Server 26.1 Released As First Major Version In Five Years",
+    "title_pt": "X.Org Server 26.1 Released As First Major Version In Five Years",
+    "summary_en": "For devoted X11 fans, following today's XWayland 26.1 release, there is now X.Org Server 26.1 as the first major release of the xorg-server in five years...",
+    "summary_pt": "For devoted X11 fans, following today's XWayland 26.1 release, there is now X.Org Server 26.1 as the first major release of the xorg-server in five years...",
+    "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
+    "date": "Wed, 16 Dec 2026 12:52:24 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5's Crypto Library To See Better AES-GCM Performance With AES-NI, AVX2, AVX-512",
+    "title_pt": "Linux 7.5's Crypto Library To See Better AES-GCM Performance With AES-NI, AVX2, AVX-512",
+    "summary_en": "Google engineer Eric Biggers continues relentlessly optimizing the Linux kernel's cryptographic code for better performance on modern Intel and AMD processors. On top of other optimizations queued for the upcoming Linux 7.5 kernel, he also has some AES-GCM performance improvements on the way for the libcrypto library code for CPUs with AES-NI, AVX2, and/or AVX-512 support...",
+    "summary_pt": "Google engineer Eric Biggers continues relentlessly optimizing the Linux kernel's cryptographic code for better performance on modern Intel and AMD processors. On top of other optimizations queued for the upcoming Linux 7.5 kernel, he also has some AES-GCM performance improvements on the way for the libcrypto library code for CPUs with AES-NI, AVX2, and/or AVX-512 support...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-AVX2-AVX512-Crypto",
+    "date": "Wed, 16 Dec 2026 12:32:33 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Bcachefs 1.40 Benchmarks Show Faster Random Reads But Slower Elsewhere",
+    "title_pt": "Bcachefs 1.40 Benchmarks Show Faster Random Reads But Slower Elsewhere",
+    "summary_en": "This week marked the release of Bcachefs 1.40 and is significant for now being 100% converted to Rust. There are \"no C remains in the codebase.\" With the significant Bcachefs out-of-tree file-system update, I was curious to see how the new version is performing relative to the prior Bcachefs 1.39 series.",
+    "summary_pt": "This week marked the release of Bcachefs 1.40 and is significant for now being 100% converted to Rust. There are \"no C remains in the codebase.\" With the significant Bcachefs out-of-tree file-system update, I was curious to see how the new version is performing relative to the prior Bcachefs 1.39 series.",
+    "link": "https://www.phoronix.com/review/bcachefs-140",
+    "date": "Wed, 16 Dec 2026 09:47:34 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "XWayland 26.1 Released With Two Years Worth Of Improvements",
+    "title_pt": "XWayland 26.1 Released With Two Years Worth Of Improvements",
+    "summary_en": "Just in time for the holidays and sticking to the \"26.x\" versioning, XWayland 26.1 is out today as the first feature release since XWayland 24.1 debuted two years ago...",
+    "summary_pt": "Just in time for the holidays and sticking to the \"26.x\" versioning, XWayland 26.1 is out today as the first feature release since XWayland 24.1 debuted two years ago...",
+    "link": "https://www.phoronix.com/news/XWayland-26.1-Released",
+    "date": "Wed, 16 Dec 2026 09:17:48 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.4 Is A Wonderful Christmas Gift For AMD Users With HDMI 2.1, PerfOpt & More",
+    "title_pt": "Linux 7.4 Is A Wonderful Christmas Gift For AMD Users With HDMI 2.1, PerfOpt & More",
+    "summary_en": "The Linux 7.4 kernel is expected to be released this weekend as a wonderful end-of-year holiday gift to Linux users. Here is a look at the most exciting aspects of this new kernel, which is especially beneficial for AMD Linux users...",
+    "summary_pt": "The Linux 7.4 kernel is expected to be released this weekend as a wonderful end-of-year holiday gift to Linux users. Here is a look at the most exciting aspects of this new kernel, which is especially beneficial for AMD Linux users...",
+    "link": "https://www.phoronix.com/news/Linux-7.4-Feature-Reminder",
+    "date": "Wed, 16 Dec 2026 08:48:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Generic \"gpu_type\" Proposed For Linux DRM Drivers For Differentiating iGPU vs. dGPU",
+    "title_pt": "Generic \"gpu_type\" Proposed For Linux DRM Drivers For Differentiating iGPU vs. dGPU",
+    "summary_en": "As an evolution from the earlier proposal for the AMDGPU Linux driver indicating whether a GPU is an iGPU/APU rather than discrete GPU, there is now a multi-driver patch series for introducing a \"gpu_type\" sysfs attribute for more readily indicating whether a given graphics device on Linux is integrated or discrete graphics...",
+    "summary_pt": "As an evolution from the earlier proposal for the AMDGPU Linux driver indicating whether a GPU is an iGPU/APU rather than discrete GPU, there is now a multi-driver patch series for introducing a \"gpu_type\" sysfs attribute for more readily indicating whether a given graphics device on Linux is integrated or discrete graphics...",
+    "link": "https://www.phoronix.com/news/Linux-GPU-Type-Proposal",
+    "date": "Wed, 16 Dec 2026 07:19:11 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "Batch Entry Freeing Shows Very Nice Improvement For Linuz Zswap Performance",
     "title_pt": "Batch Entry Freeing Shows Very Nice Improvement For Linuz Zswap Performance",
