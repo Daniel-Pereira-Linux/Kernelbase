@@ -1,5 +1,14 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills",
+    "title_pt": "Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills",
+    "summary_en": "While Linux 7.4 has many exciting features/changes and should be released as stable this coming weekend if no last minute concerns, Linux 7.5 is set to be even more exciting in typical kernel development fashion. Here is a preview of some material that is expected to be submitted for the Linux 7.5 merge window...",
+    "summary_pt": "While Linux 7.4 has many exciting features/changes and should be released as stable this coming weekend if no last minute concerns, Linux 7.5 is set to be even more exciting in typical kernel development fashion. Here is a preview of some material that is expected to be submitted for the Linux 7.5 merge window...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Feature-Preview",
+    "date": "Wed, 16 Dec 2026 20:58:21 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes",
     "title_pt": "Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes",
