@@ -1,6 +1,33 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes",
+    "title_pt": "Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes",
+    "summary_en": "Wireshark 5.0.1 open-source network protocol analyzer is now available for download with updated protocol and capture file support, as well as various bug and security fixes. \n The post  Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrap...",
+    "summary_pt": "Wireshark 5.0.1 open-source network protocol analyzer is now available for download with updated protocol and capture file support, as well as various bug and security fixes. \n The post  Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrap...",
+    "link": "https://9to5linux.com/wireshark-5-0-1-released-with-updated-protocol-support-security-and-bug-fixes",
+    "date": "Wed, 16 Dec 2026 23:31:02 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] LWN.net Weekly Edition for December 17, 2026",
+    "title_pt": "[$] LWN.net Weekly Edition for December 17, 2026",
+    "summary_en": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : openSUSE governance; Removing high memory; Python late-bound arguments; BPF cancellation; Correct scheduling for heterogenous systems.\n               Briefs : shadow-utils security; Home Assistant security; OpenWrt security policy; Xenomai explanation; Fedora elections; Kdenlive 26.12; Quote; ...\n               Announcements : Ne...",
+    "summary_pt": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : openSUSE governance; Removing high memory; Python late-bound arguments; BPF cancellation; Correct scheduling for heterogenous systems.\n               Briefs : shadow-utils security; Home Assistant security; OpenWrt security policy; Xenomai explanation; Fedora elections; Kdenlive 26.12; Quote; ...\n               Announcements : Ne...",
+    "link": "https://lwn.net/Articles/1112856/",
+    "date": "Thu, 17 Dec 2026 00:15:32 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux Program Loading 2.7x To 11x Faster With Experimental Research",
+    "title_pt": "Linux Program Loading 2.7x To 11x Faster With Experimental Research",
+    "summary_en": "Rui Ueyama, the lead developer of the high speed Mold linker and before that known for his work on LLVM's LLD, along with University of Tokyo researcher Takahiro Shinagawa have been exploring faster program loading on Linux. The results of this work are mighty impressive with 2.7x to 11x faster program loading on Linux...",
+    "summary_pt": "Rui Ueyama, the lead developer of the high speed Mold linker and before that known for his work on LLVM's LLD, along with University of Tokyo researcher Takahiro Shinagawa have been exploring faster program loading on Linux. The results of this work are mighty impressive with 2.7x to 11x faster program loading on Linux...",
+    "link": "https://www.phoronix.com/news/Linux-Faster-Program-Loading",
+    "date": "Wed, 16 Dec 2026 19:33:41 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Linux Mint 27 “Adrien” Is Now Available for Download, Here’s What’s New",
     "title_pt": "Linux Mint 27 “Adrien” Is Now Available for Download, Here’s What’s New",
     "summary_en": "Linux Mint 27 “Adrien” distribution is now available for download based on Ubuntu 26.04 LTS and featuring the latest Cinnamon 6.8 desktop environment. Here’s what’s new! \n The post  Linux Mint 27 “Adrien” Is Now Available for Download, Here’s What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
