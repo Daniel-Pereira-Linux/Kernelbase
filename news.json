@@ -1,6 +1,105 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "QEMU 11.2 Released with ARM, RISC-V, PowerPC, and x86 Emulation Improvements",
+    "title_pt": "QEMU 11.2 Released with ARM, RISC-V, PowerPC, and x86 Emulation Improvements",
+    "summary_en": "QEMU 11.2 open-source virtualization software is now available for download with ARM, RISC-V, PowerPC, HPPA, Hexagon, and x86 emulation improvements. \n The post  QEMU 11.2 Released with ARM, RISC-V, PowerPC, and x86 Emulation Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "QEMU 11.2 open-source virtualization software is now available for download with ARM, RISC-V, PowerPC, HPPA, Hexagon, and x86 emulation improvements. \n The post  QEMU 11.2 Released with ARM, RISC-V, PowerPC, and x86 Emulation Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/qemu-11-2-released-with-arm-risc-v-powerpc-and-x86-emulation-improvements",
+    "date": "Fri, 18 Dec 2026 18:35:36 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "How to Upgrade Linux Mint 22.3 to Linux Mint 27",
+    "title_pt": "How to Upgrade Linux Mint 22.3 to Linux Mint 27",
+    "summary_en": "Linux Mint 22.3 “Zena” users can now upgrade their installations to the Linux Mint 27 “Adrien” release. Here’s a step-by-step tutorial on how to achieve that! \n The post  How to Upgrade Linux Mint 22.3 to Linux Mint 27  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Linux Mint 22.3 “Zena” users can now upgrade their installations to the Linux Mint 27 “Adrien” release. Here’s a step-by-step tutorial on how to achieve that! \n The post  How to Upgrade Linux Mint 22.3 to Linux Mint 27  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/how-to-upgrade-linux-mint-22-3-to-linux-mint-27",
+    "date": "Fri, 18 Dec 2026 13:45:29 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Nocera: BlueZ news 2026",
+    "title_pt": "Nocera: BlueZ news 2026",
+    "summary_en": "Bastien Nocera has written a  blog post  about\nsome of the things he's been working on for the  BlueZ  Linux Bluetooth stack, as well as\nwhat's next. He notes the trouble the project has had with the old .org domain\nfor the BlueZ project, working to move to the  Meson build system , documentation\nimprovements, and looking to integrate Rust code. He also hopes to expand the\n\" inner maintainer ci...",
+    "summary_pt": "Bastien Nocera has written a  blog post  about\nsome of the things he's been working on for the  BlueZ  Linux Bluetooth stack, as well as\nwhat's next. He notes the trouble the project has had with the old .org domain\nfor the BlueZ project, working to move to the  Meson build system , documentation\nimprovements, and looking to integrate Rust code. He also hopes to expand the\n\" inner maintainer ci...",
+    "link": "https://lwn.net/Articles/1115151/",
+    "date": "Fri, 18 Dec 2026 19:36:24 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] Git prepares for its 3.0 release",
+    "title_pt": "[$] Git prepares for its 3.0 release",
+    "summary_en": "Junio C. Hamano\n announced  the\nsecond release candidate for Git v2.98.0 on December 15. The new version adds a\nnumber of new features, and includes a good amount of\n \npreparatory work for\nversion 3.0 , which has been planned for some time. That plan includes making\nSHA-256 hashes the default, a change that the ecosystem may not be ready for.",
+    "summary_pt": "Junio C. Hamano\n announced  the\nsecond release candidate for Git v2.98.0 on December 15. The new version adds a\nnumber of new features, and includes a good amount of\n \npreparatory work for\nversion 3.0 , which has been planned for some time. That plan includes making\nSHA-256 hashes the default, a change that the ecosystem may not be ready for.",
+    "link": "https://lwn.net/Articles/1113183/",
+    "date": "Fri, 18 Dec 2026 14:53:37 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Linux Mint 27 released",
+    "title_pt": "Linux Mint 27 released",
+    "summary_en": "Linux Mint 27  (\"Adrien\") has\nbeen released. This is a long-term-support release that will be updated through\n2031. Notable changes include a new calendar application called \" Clockenstein \",\na number of new tools for system administration, resurrection of hibernation\nmode, the Cinnamon 6.8 desktop, and more. See the \" New features \"\narticle for more on this release.",
+    "summary_pt": "Linux Mint 27  (\"Adrien\") has\nbeen released. This is a long-term-support release that will be updated through\n2031. Notable changes include a new calendar application called \" Clockenstein \",\na number of new tools for system administration, resurrection of hibernation\nmode, the Cinnamon 6.8 desktop, and more. See the \" New features \"\narticle for more on this release.",
+    "link": "https://lwn.net/Articles/1115134/",
+    "date": "Fri, 18 Dec 2026 14:35:11 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Friday",
+    "title_pt": "Security updates for Friday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (cockpit-appstream, freerdp, grafana, kernel, mariadb-devel:10.3, nodejs22, nodejs24, nodejs:22, perl-libwww-perl:6.34, postgresql-odbc, redis:6, and redis:7),  Debian  (dropbear, libtomcrypt, php8.2, and php8.4),  Fedora  (certbot, expat, perl-Error, php, php-getid3, proftpd, python-jwcrypto, python-multipart, python-urllib3, python-zstandard, p...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (cockpit-appstream, freerdp, grafana, kernel, mariadb-devel:10.3, nodejs22, nodejs24, nodejs:22, perl-libwww-perl:6.34, postgresql-odbc, redis:6, and redis:7),  Debian  (dropbear, libtomcrypt, php8.2, and php8.4),  Fedora  (certbot, expat, perl-Error, php, php-getid3, proftpd, python-jwcrypto, python-multipart, python-urllib3, python-zstandard, p...",
+    "link": "https://lwn.net/Articles/1115133/",
+    "date": "Fri, 18 Dec 2026 14:20:01 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "GCC 16 To Serve As The Default Compiler In Ubuntu 27.04",
+    "title_pt": "GCC 16 To Serve As The Default Compiler In Ubuntu 27.04",
+    "summary_en": "While for many years it was customary that the Ubuntu xx.10 release would incorporate that year's annual GNU Compiler Collection (GCC) release from earlier in the year, that didn't happen this year. Ubuntu 26.10 stuck to using GCC 15 by default even though GCC 16.1 was out on time this year, etc. But for the Ubuntu 27.04 release in the spring, GCC 16 will now be the default...",
+    "summary_pt": "While for many years it was customary that the Ubuntu xx.10 release would incorporate that year's annual GNU Compiler Collection (GCC) release from earlier in the year, that didn't happen this year. Ubuntu 26.10 stuck to using GCC 15 by default even though GCC 16.1 was out on time this year, etc. But for the Ubuntu 27.04 release in the spring, GCC 16 will now be the default...",
+    "link": "https://www.phoronix.com/news/Ubuntu-27.04-Default-GCC-16",
+    "date": "Fri, 18 Dec 2026 14:00:37 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Snapdragon X2 Linux Seeing Significant Performance Gains With Upcoming Kernel Patches",
+    "title_pt": "Snapdragon X2 Linux Seeing Significant Performance Gains With Upcoming Kernel Patches",
+    "summary_en": "With now having Qualcomm Snapdragon X2 hardware in the lab, recently I provided a fresh look at the Snapdragon X2 Elite Extreme Linux performance with the ASUS Zenbook A16. That performance on Ubuntu 26.10 was in good standing compared to the AMD Ryzen AI and Intel Core Ultra competition atop the Linux 7.3 kernel. But with pending patches set to go mainline in 2027, the Snapdragon X2 Elite Extr...",
+    "summary_pt": "With now having Qualcomm Snapdragon X2 hardware in the lab, recently I provided a fresh look at the Snapdragon X2 Elite Extreme Linux performance with the ASUS Zenbook A16. That performance on Ubuntu 26.10 was in good standing compared to the AMD Ryzen AI and Intel Core Ultra competition atop the Linux 7.3 kernel. But with pending patches set to go mainline in 2027, the Snapdragon X2 Elite Extr...",
+    "link": "https://www.phoronix.com/review/snapdragon-x2-linux-next",
+    "date": "Fri, 18 Dec 2026 10:58:03 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Rust SR-IOV & VFIO Infrastructure Coming For Linux 7.5",
+    "title_pt": "Rust SR-IOV & VFIO Infrastructure Coming For Linux 7.5",
+    "summary_en": "For Linux 7.4 there were more than 17k lines of new Rust kernel code  while for Linux 7.5 it looks like it will be another big cycle for bringing up more Linux kernel infrastructure in the Rust programming language...",
+    "summary_pt": "For Linux 7.4 there were more than 17k lines of new Rust kernel code  while for Linux 7.5 it looks like it will be another big cycle for bringing up more Linux kernel infrastructure in the Rust programming language...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO",
+    "date": "Fri, 18 Dec 2026 09:35:08 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "ARM64 BTI Being Re-Enabled For Linux 7.5, Cleanups From \"Ongoing AI Onslaught\"",
+    "title_pt": "ARM64 BTI Being Re-Enabled For Linux 7.5, Cleanups From \"Ongoing AI Onslaught\"",
+    "summary_en": "In advance of the Linux 7.5 merge window expected to open next week, all of the ARM64 architectural changes have already been mailed out to Linus Torvalds to prepare for this next kernel version...",
+    "summary_pt": "In advance of the Linux 7.5 merge window expected to open next week, all of the ARM64 architectural changes have already been mailed out to Linus Torvalds to prepare for this next kernel version...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-ARM64",
+    "date": "Fri, 18 Dec 2026 08:52:45 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux Mint 27 Released, Based On Ubuntu 26.04 LTS + Good Wayland Support",
+    "title_pt": "Linux Mint 27 Released, Based On Ubuntu 26.04 LTS + Good Wayland Support",
+    "summary_en": "Linux Mint 27 is officially out today as the newest major release of this popular desktop Linux distribution. Notable with Linux Mint 27 is shifting to Ubuntu 26.04 LTS for its package base and with plans of maintaining Linux Mint 27 to the year 2031...",
+    "summary_pt": "Linux Mint 27 is officially out today as the newest major release of this popular desktop Linux distribution. Notable with Linux Mint 27 is shifting to Ubuntu 26.04 LTS for its package base and with plans of maintaining Linux Mint 27 to the year 2031...",
+    "link": "https://www.phoronix.com/news/Linux-Mint-27-Released",
+    "date": "Fri, 18 Dec 2026 07:48:04 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "IPFire Hardened Linux Firewall Distro Gets a Brand-New Monitoring Engine",
     "title_pt": "IPFire Hardened Linux Firewall Distro Gets a Brand-New Monitoring Engine",
     "summary_en": "IPFire 2.29 Core Update 207 open-source hardened Linux distribution is now available for download with a brand-new monitoring engine and many other changes. \n The post  IPFire Hardened Linux Firewall Distro Gets a Brand-New Monitoring Engine  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
@@ -8899,104 +8998,5 @@
     "summary_pt": "Além de agosto trazer o tão esperado lançamento do Haiku R1 Beta 6, também houve muito progresso no desenvolvimento deste sistema operacional inspirado no BeOS durante o mês passado...",
     "link": "https://www.phoronix.com/news/Haiku-OS-August-2026",
     "date": "Thu, 10 Sep 2026 20:55:29 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "GIMP 3.2.6 Released With Some Early Preparations Toward Eventual GTK4 Port",
-    "title_pt": "GIMP 3.2.6 lançado com alguns preparativos iniciais para uma eventual porta GTK4",
-    "summary_en": "The long-awaited GIMP 3.0 release for transitioning from GTK2 to GTK3 only saw its stable release last year. But with GTK4 already being out for years, GIMP developers have begun making some very early preparations toward an inevitable GTK4 port...",
-    "summary_pt": "O tão esperado lançamento do GIMP 3.0 para a transição do GTK2 para o GTK3 só teve seu lançamento estável no ano passado. Mas com o GTK4 já lançado há anos, os desenvolvedores do GIMP começaram a fazer alguns preparativos iniciais para uma porta inevitável do GTK4...",
-    "link": "https://www.phoronix.com/news/GIMP-3.2.6-Released",
-    "date": "Thu, 10 Sep 2026 18:12:22 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Mesa 26.3 RADV + RadeonSI Ready With DRM Format Modifiers For Older AMD GPUs",
-    "title_pt": "Mesa 26.3 RADV + RadeonSI pronto com modificadores de formato DRM para GPUs AMD mais antigas",
-    "summary_en": "Coming with Linux 7.3 is DRM format modifiers for GFX6 through GFX8 era GPUs covering the original Raddeon HD 7000 (GCN 1.0) graphics cards up through the Polaris and Fiji series. This work by Valve's Timur Kristóf is necessary for these older GPUs to support Vulkan-based Wayland compositors, better interoperability between OpenGL and Vulkan or other APis, compositors running on the Zink OpenGL...",
-    "summary_pt": "Vindo com o Linux 7.3 estão modificadores de formato DRM para GPUs da era GFX6 a GFX8, cobrindo as placas gráficas originais Raddeon HD 7000 (GCN 1.0) até as séries Polaris e Fiji. Este trabalho de Timur Kristóf da Valve é necessário para que essas GPUs mais antigas suportem compositores Wayland baseados em Vulkan, melhor interoperabilidade entre OpenGL e Vulkan ou outros APis, compositores rodando no Zink OpenGL...",
-    "link": "https://www.phoronix.com/news/Mesa-26.3-GFX6-GFX8-Modifiers",
-    "date": "Thu, 10 Sep 2026 17:19:11 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Ubuntu 24.04.5 LTS Released With Linux 7.0 HWE Stack",
-    "title_pt": "Ubuntu 24.04.5 LTS lançado com Linux 7.0 HWE Stack",
-    "summary_en": "For those continuing to make use of the Ubuntu 24.04 Long Term Support \"LTS\" series, Ubuntu 24.04.5 LTS is out today as the newest point release...",
-    "summary_pt": "For those continuing to make use of the Ubuntu 24.04 Long Term Support \"LTS\" series, Ubuntu 24.04.5 LTS is out today as the newest point release...",
-    "link": "https://www.phoronix.com/news/Ubuntu-24.04.5-LTS",
-    "date": "Thu, 10 Sep 2026 13:49:03 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Intel Xeon 600 Workstation Performance vs. AMD Threadripper 9000 In Nearly 400 Benchmarks",
-    "title_pt": "Intel Xeon 600 Workstation Performance vs. AMD Threadripper 9000 In Nearly 400 Benchmarks",
-    "summary_en": "Last month I had the chance to test the Xeon 678X workstation processor as my first hands-on opportunity with the Xeon 600 \"Granite Rapids WS\" series. The Intel Xeon 678X was within the HP Z4 G6i workstation and used it for a number of different benchmarks. In that HP workstation review were also some comparison points to the likes of AMD Ryzen Threadripper while in this article are some much m...",
-    "summary_pt": "Last month I had the chance to test the Xeon 678X workstation processor as my first hands-on opportunity with the Xeon 600 \"Granite Rapids WS\" series. The Intel Xeon 678X was within the HP Z4 G6i workstation and used it for a number of different benchmarks. In that HP workstation review were also some comparison points to the likes of AMD Ryzen Threadripper while in this article are some much m...",
-    "link": "https://www.phoronix.com/review/intel-xeon-600-amd-threadripper-9000",
-    "date": "Thu, 10 Sep 2026 12:43:00 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "KDE Plasma 6.8 Beta Released With Many Great Improvements, Kup Backup Scheduler",
-    "title_pt": "KDE Plasma 6.8 Beta Released With Many Great Improvements, Kup Backup Scheduler",
-    "summary_en": "Ahead of the stable release of Plasma 6.8 due out on 14 October that also marks the 30th anniversary of the KDE project, out today is the much anticipated beta release...",
-    "summary_pt": "Antes do lançamento estável do Plasma 6.8, previsto para 14 de outubro, que também marca o 30º aniversário do projeto KDE, hoje é lançado o tão aguardado lançamento beta...",
-    "link": "https://www.phoronix.com/news/KDE-Plasma-6.8-Beta",
-    "date": "Thu, 10 Sep 2026 12:39:24 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Intel BFF Driver Slated For Linux 7.4 Introduction",
-    "title_pt": "Driver Intel BFF previsto para introdução ao Linux 7.4",
-    "summary_en": "Last month I covered Intel posting a new driver named \"BFF\" for the Linux kernel. This BFF driver is for a new hardware feature debuting with next-gen Diamond Rapids processors for better dealing with aging CPU silicon where some bits may become stuck over time...",
-    "summary_pt": "No mês passado, cobri a postagem da Intel sobre um novo driver chamado “BFF” para o kernel Linux. Este driver BFF é para um novo recurso de hardware que estreia com processadores Diamond Rapids de última geração para lidar melhor com o envelhecimento do silício da CPU, onde alguns bits podem ficar presos com o tempo...",
-    "link": "https://www.phoronix.com/news/Intel-BFF-Driver-For-Linux-7.4",
-    "date": "Thu, 10 Sep 2026 08:54:35 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "NVIDIA NVK Driver Lands Improvement To Help With Valve's Gamescope",
-    "title_pt": "Melhoria do driver NVIDIA NVK para ajudar no Gamescope da Valve",
-    "summary_en": "Merged today for next quarter's Mesa 26.3 release is an improvement for the open-source NVIDIA \"NVK\" Vulkan driver paired with the Nouveau kernel driver. This latest NVK improvement benefits usage of Valve's Gamescope micro-compositor and should help with performance during game recording and remote play...",
-    "summary_pt": "Fundido hoje para o lançamento do Mesa 26.3 do próximo trimestre é uma melhoria para o driver NVIDIA \"NVK\" Vulkan de código aberto emparelhado com o driver de kernel Nouveau. Esta última melhoria do NVK beneficia o uso do microcompositor Gamescope da Valve e deve ajudar no desempenho durante a gravação de jogos e jogo remoto...",
-    "link": "https://www.phoronix.com/news/NVIDIA-NVK-BAR-Host-Cached",
-    "date": "Thu, 10 Sep 2026 07:17:47 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "X.Org Server 26.1 Moves Closer To Release As Half-Decade Update",
-    "title_pt": "X.Org Server 26.1 se aproxima do lançamento como atualização de meia década",
-    "summary_en": "We're getting closer to the X.Org Server 26.1 stable release as the first new tagged feature release since X.Org Server 21.1 debuted back in October 2021. There have been some new features, many code reverts, and many bug fixes merged over the past five years that will culminate with the X.Org Server 26.1 stable release...",
-    "summary_pt": "Estamos nos aproximando da versão estável do X.Org Server 26.1 como o primeiro novo lançamento de recurso marcado desde que o X.Org Server 21.1 estreou em outubro de 2021. Houve alguns novos recursos, muitas reversões de código e muitas correções de bugs mescladas nos últimos cinco anos que culminarão com a versão estável do X.Org Server 26.1...",
-    "link": "https://www.phoronix.com/news/X.Org-Server-26.1-Released",
-    "date": "Thu, 10 Sep 2026 06:29:00 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "GNOME 51 Adds Support For Custom Pointer Acceleration Profiles",
-    "title_pt": "GNOME 51 adiciona suporte para perfis personalizados de aceleração de ponteiro",
-    "summary_en": "As a last minute change ahead of next week's GNOME 51 desktop release, changes to Mutter and gsettings-desktop-schemas have now landed for supporting custom pointer acceleration profiles...",
-    "summary_pt": "Como uma mudança de última hora antes do lançamento do desktop GNOME 51 da próxima semana, mudanças nos esquemas Mutter e gsettings-desktop chegaram para suportar perfis de aceleração de ponteiro personalizados...",
-    "link": "https://www.phoronix.com/news/GNOME-51-Custom-Accel-Profiles",
-    "date": "Thu, 10 Sep 2026 06:16:56 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "COSMIC Epoch 1.8 Provides Latest Fixes & Minor Improvements For This Rust Desktop",
-    "title_pt": "COSMIC Epoch 1.8 fornece as últimas correções e pequenas melhorias para este Rust Desktop",
-    "summary_en": "Released overnight was the newest version of the Rust-based COSMIC desktop environment developed by System76 as part of the effort on their  Pop!_OS Linux distribution...",
-    "summary_pt": "Lançada durante a noite foi a mais nova versão do ambiente de desktop COSMIC baseado em Rust desenvolvido pela System76 como parte do esforço em sua distribuição Pop!_OS Linux...",
-    "link": "https://www.phoronix.com/news/COSMIC-Epoch-1.8",
-    "date": "Thu, 10 Sep 2026 06:04:04 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "GNU Automake 1.19 Released With More Than One Year Worth Of Fixes",
-    "title_pt": "GNU Automake 1.19 lançado com mais de um ano de correções",
-    "summary_en": "For those continuing to use GNU Automake over the likes of Meson or CMake for your build system, Automake 1.19 is out today as the first new release in 15 months. Among the many fixes in this release is for a bug dating back 14 years...",
-    "summary_pt": "Para aqueles que continuam a usar GNU Automake em vez de Meson ou CMake para seu sistema de compilação, o Automake 1.19 foi lançado hoje como o primeiro novo lançamento em 15 meses. Entre as muitas correções nesta versão está um bug que remonta a 14 anos...",
-    "link": "https://www.phoronix.com/news/GNU-Automake-1.19",
-    "date": "Thu, 10 Sep 2026 05:50:14 -0400"
   }
 ]
