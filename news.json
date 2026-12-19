@@ -1,5 +1,59 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "Mixxx 2.5.7 Open-Source DJ App Improves Controller Support and Fixes Bugs",
+    "title_pt": "Mixxx 2.5.7 Open-Source DJ App Improves Controller Support and Fixes Bugs",
+    "summary_en": "Mixxx 2.5.7 open-source virtual DJ software for performing live mixes is now available for download with controller improvements as well as numerous bug fixes. \n The post  Mixxx 2.5.7 Open-Source DJ App Improves Controller Support and Fixes Bugs  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Mixxx 2.5.7 open-source virtual DJ software for performing live mixes is now available for download with controller improvements as well as numerous bug fixes. \n The post  Mixxx 2.5.7 Open-Source DJ App Improves Controller Support and Fixes Bugs  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/mixxx-2-5-7-open-source-dj-app-improves-controller-support-and-fixes-bugs",
+    "date": "Sat, 19 Dec 2026 11:30:40 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "SVT-AV2 Available For Testing As First Open-Source AV2 Encoder",
+    "title_pt": "SVT-AV2 Available For Testing As First Open-Source AV2 Encoder",
+    "summary_en": "Following in the footsteps of the wonderful SVT-AV1 video encoder, SVT-AV2 is now available in its early form as an open-source AV2 encoder...",
+    "summary_pt": "Following in the footsteps of the wonderful SVT-AV1 video encoder, SVT-AV2 is now available in its early form as an open-source AV2 encoder...",
+    "link": "https://www.phoronix.com/news/SVT-AV2-Available",
+    "date": "Sat, 19 Dec 2026 09:39:05 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 AMD EDAC Driver Ready For Zen 6 Clients With ECC Memory",
+    "title_pt": "Linux 7.5 AMD EDAC Driver Ready For Zen 6 Clients With ECC Memory",
+    "summary_en": "Among the increasing number of early pull requests submitted for the upcoming Linux 7.5 kernel are the Error Detection And Correction \"EDAC\" changes that were sent out today...",
+    "summary_pt": "Among the increasing number of early pull requests submitted for the upcoming Linux 7.5 kernel are the Error Detection And Correction \"EDAC\" changes that were sent out today...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-EDAC",
+    "date": "Sat, 19 Dec 2026 08:42:27 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Btrfs Ready With More Performance Enhancements In Linux 7.5",
+    "title_pt": "Btrfs Ready With More Performance Enhancements In Linux 7.5",
+    "summary_en": "Btrfs continues seeing more performance improvements with the upstream Linux kernel. The upcoming Linux 7.5 merge window is set to land some more enhancements for delivering better Btrfs performance in 2027...",
+    "summary_pt": "Btrfs continues seeing more performance improvements with the upstream Linux kernel. The upcoming Linux 7.5 merge window is set to land some more enhancements for delivering better Btrfs performance in 2027...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Btrfs",
+    "date": "Sat, 19 Dec 2026 08:24:15 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "GNOME Settings Finally Has An Option For Setting Default Terminal",
+    "title_pt": "GNOME Settings Finally Has An Option For Setting Default Terminal",
+    "summary_en": "A new feature for GNOME ahead of the holidays is that GNOME Settings finally allows changing the default terminal...",
+    "summary_pt": "A new feature for GNOME ahead of the holidays is that GNOME Settings finally allows changing the default terminal...",
+    "link": "https://www.phoronix.com/news/GNOME-Settings-Default-Terminal",
+    "date": "Sat, 19 Dec 2026 06:10:26 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD Sends In Last Minute Fixes & New Hardware Updates For Linux 7.5",
+    "title_pt": "AMD Sends In Last Minute Fixes & New Hardware Updates For Linux 7.5",
+    "summary_en": "Earlier this month was the last planned AMDGPU and AMDKFD feature changes for Linux 7.5 with the Direct Rendering Manager cut-off of new material for the next kernel typically being around -rc6 of the current cycle. But for Linux 7.5, AMD is now trying to get some last minute changes into this next kernel version...",
+    "summary_pt": "Earlier this month was the last planned AMDGPU and AMDKFD feature changes for Linux 7.5 with the Direct Rendering Manager cut-off of new material for the next kernel typically being around -rc6 of the current cycle. But for Linux 7.5, AMD is now trying to get some last minute changes into this next kernel version...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU",
+    "date": "Sat, 19 Dec 2026 06:02:00 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement",
     "title_pt": "KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement",
@@ -8944,59 +8998,5 @@
     "summary_pt": "O Laboratório Europeu de Física de Partículas, geralmente chamado apenas de CERN, não é apenas o berço do\nna World Wide Web, é o lar do Grande Hádron\nCollider (LHC), a maior e mais energética partícula do mundo\nacelerador. Como tal, seu ambiente de computação é verdadeiramente único e de\ngrande interesse para pessoas fora do CERN que esperam encontrar lições aplicáveis\nseu próprio computador...",
     "link": "https://lwn.net/Articles/1092512/",
     "date": "Mon, 07 Sep 2026 16:57:12 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Three stable kernels for Monday",
-    "title_pt": "Três kernels estáveis ​​para segunda-feira",
-    "summary_en": "Greg Kroah-Hartman has announced the release of the  7.2.4 ,  6.18.50 ,\nand  6.12.109  stable kernels. Each contains\nimportant fixes throughout the tree. Users are advised to upgrade.",
-    "summary_pt": "Greg Kroah-Hartman anunciou o lançamento do 7.2.4 , 6.18.50 ,\ne 6.12.109 kernels estáveis. Cada um contém\ncorreções importantes em toda a árvore. Os usuários são aconselhados a atualizar.",
-    "link": "https://lwn.net/Articles/1092984/",
-    "date": "Mon, 07 Sep 2026 16:50:43 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] Fixing the TCMalloc regression with RSEQ operations",
-    "title_pt": "[$] Corrigindo a regressão TCMalloc com operações RSEQ",
-    "summary_en": "The  restartable sequences  feature is one of\nthe stranger corners of the kernel's user-space interface; it provides a\nway for user space to carry out simple lockless operations and be informed\nif it is preempted over the course of an operation (and must, thus,\nrestart).  Work merged in the 6.19 release to  improve the performance of restartable\nsequences  broke the  TCMalloc allocator ,\nwhich ...",
-    "summary_pt": "O recurso de sequências reiniciáveis é um dos\nos cantos mais estranhos da interface do espaço do usuário do kernel; fornece um\nmaneira para o espaço do usuário realizar operações simples sem bloqueio e ser informado\nse for preemptado ao longo de uma operação (e deve, portanto,\nreiniciar).  Trabalho mesclado na versão 6.19 para melhorar o desempenho do reiniciável\nsequências quebraram o alocador TCMalloc,\nque ...",
-    "link": "https://lwn.net/Articles/1092555/",
-    "date": "Mon, 07 Sep 2026 14:33:43 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Linux Mint Debuts Xepub As New EPUB Reader, Clockenstein Calendar App",
-    "title_pt": "Linux Mint estreia Xepub como novo leitor de EPUB, aplicativo de calendário Clockenstein",
-    "summary_en": "The Linux Mint project today published their August 2026 development report, including some new applications added to their XApp collection...",
-    "summary_pt": "O projeto Linux Mint publicou hoje seu relatório de desenvolvimento de agosto de 2026, incluindo alguns novos aplicativos adicionados à sua coleção XApp...",
-    "link": "https://www.phoronix.com/news/Linux-Mint-Xepub-Clockenstein",
-    "date": "Fri, 11 Sep 2026 08:20:48 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Patches Ready For AMDGPU HDMI 2.1 Enabled By Default With Linux 7.4 With FreeSync, VRR & ALLM",
-    "title_pt": "Patches prontos para AMDGPU HDMI 2.1 habilitados por padrão com Linux 7.4 com FreeSync, VRR e ALLM",
-    "summary_en": "Linux 7.4 is now set to reach the elusive milestone of HDMI 2.1 support for the AMDGPU kernel graphics driver. After the HDMI Forum previously rejected HDMI 2.1 for the AMDGPU open-source driver implementation going back years, earlier this year something changed -- widely speculated to be with Valve's involvement -- that HDMI 2.1 patches began appearing for the AMDGPU driver. With the upcoming...",
-    "summary_pt": "Linux 7.4 is now set to reach the elusive milestone of HDMI 2.1 support for the AMDGPU kernel graphics driver. After the HDMI Forum previously rejected HDMI 2.1 for the AMDGPU open-source driver implementation going back years, earlier this year something changed -- widely speculated to be with Valve's involvement -- that HDMI 2.1 patches began appearing for the AMDGPU driver. With the upcoming...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-AMDGPU-HDMI-2.1-Go",
-    "date": "Fri, 11 Sep 2026 06:39:00 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Git 2.56-rc0 Released With Updated Contribution Guidelines, Improvements For Swift",
-    "title_pt": "Git 2.56-rc0 Released With Updated Contribution Guidelines, Improvements For Swift",
-    "summary_en": "While still ultimately working toward Git 3.0 with SHA-256 hashes by default and the \"main\" branch name by default, among other breaking changes (and potentially coming around the end of 2026), Git 2.56-rc0 is now available for testing...",
-    "summary_pt": "While still ultimately working toward Git 3.0 with SHA-256 hashes by default and the \"main\" branch name by default, among other breaking changes (and potentially coming around the end of 2026), Git 2.56-rc0 is now available for testing...",
-    "link": "https://www.phoronix.com/news/Git-2.56-rc0",
-    "date": "Fri, 11 Sep 2026 06:20:00 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Intel Thermald 2.5.13 Restores Accidentally Deleted Wildcat Lake Support",
-    "title_pt": "Intel Thermald 2.5.13 Restores Accidentally Deleted Wildcat Lake Support",
-    "summary_en": "Intel's Thermald released on Thursday as the newest update to this daemon for thermal monitoring on Intel hardware that was also recently extended for beginning to support Qualcomm/ARM hardware too. The main change with Thermald 2.5.13 is adding back Intel Wildcat Lake platform support after it was accidentally removed in the prior release...",
-    "summary_pt": "Intel's Thermald released on Thursday as the newest update to this daemon for thermal monitoring on Intel hardware that was also recently extended for beginning to support Qualcomm/ARM hardware too. The main change with Thermald 2.5.13 is adding back Intel Wildcat Lake platform support after it was accidentally removed in the prior release...",
-    "link": "https://www.phoronix.com/news/Intel-Thermald-2.5.13",
-    "date": "Fri, 11 Sep 2026 06:01:22 -0400"
   }
 ]
