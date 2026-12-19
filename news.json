@@ -1,5 +1,32 @@
 [
   {
+    "source": "LWN",
+    "title_en": "Stable kernels for Saturday",
+    "title_pt": "Stable kernels for Saturday",
+    "summary_en": "The\n 7.3.10 ,\n 6.18.69 ,\n 6.12.123 ,\n 6.6.166 , and\n 6.1.196 \nstable kernel updates have been released; each contains another set of\nimportant fixes.",
+    "summary_pt": "The\n 7.3.10 ,\n 6.18.69 ,\n 6.12.123 ,\n 6.6.166 , and\n 6.1.196 \nstable kernel updates have been released; each contains another set of\nimportant fixes.",
+    "link": "https://lwn.net/Articles/1115166/",
+    "date": "Sat, 19 Dec 2026 20:00:46 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "SDL 3.6 Beta Released With New APIs, Wayland Improvements",
+    "title_pt": "SDL 3.6 Beta Released With New APIs, Wayland Improvements",
+    "summary_en": "SDL 3.5.2 is out today as what is considered the beta preview release of the upcoming SDL 3.6 release. SDL 3.6 is preparing many new features for this cross-platform hardware/software abstraction library that is important to the Steam Runtime and many cross-platform games...",
+    "summary_pt": "SDL 3.5.2 is out today as what is considered the beta preview release of the upcoming SDL 3.6 release. SDL 3.6 is preparing many new features for this cross-platform hardware/software abstraction library that is important to the Steam Runtime and many cross-platform games...",
+    "link": "https://www.phoronix.com/news/SDL-3.6-Beta",
+    "date": "Sat, 19 Dec 2026 15:53:11 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Torvalds Adjusts His Speculative Helpers: \"Pointing Fingers At Incompetent Compilers\"",
+    "title_pt": "Torvalds Adjusts His Speculative Helpers: \"Pointing Fingers At Incompetent Compilers\"",
+    "summary_en": "Last week Linus Torvalds added new helpers to the Linux kernel for helping to avoid control CPU speculation issues. It turns out his kernel helpers weren't quite as hardened as envisioned in part due to \"incompetent compilers doing truly stupid things\" and thus leading to a last minute change ahead of tomorrow's planned Linux 7.4 stable release...",
+    "summary_pt": "Last week Linus Torvalds added new helpers to the Linux kernel for helping to avoid control CPU speculation issues. It turns out his kernel helpers weren't quite as hardened as envisioned in part due to \"incompetent compilers doing truly stupid things\" and thus leading to a last minute change ahead of tomorrow's planned Linux 7.4 stable release...",
+    "link": "https://www.phoronix.com/news/Torvalds-Fixes-Speculative-Help",
+    "date": "Sat, 19 Dec 2026 15:35:02 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "Mixxx 2.5.7 Open-Source DJ App Improves Controller Support and Fixes Bugs",
     "title_pt": "Mixxx 2.5.7 Open-Source DJ App Improves Controller Support and Fixes Bugs",
@@ -8971,32 +8998,5 @@
     "summary_pt": "A function's return type is supposed to indicate the kind of data that it\nproduces. \nRust's \"never\" type, which is\n \ndenoted by an exclamation mark  (\" ! \"), is the type the language uses to mark\na function that never returns and other places where a value can never occur. For\na long time, the never type was used internally by the compiler, but was\nconsidered an unstable feature. On\n \nAugust 24...",
     "link": "https://lwn.net/Articles/1091015/",
     "date": "Tue, 08 Sep 2026 13:34:38 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Jellyfin 12.0 released",
-    "title_pt": "Jellyfin 12.0 lançado",
-    "summary_en": "Version 12  of\nthe  Jellyfin  media-management system has\nbeen released. Notable changes include  database\nperformance improvements ,  an\nupgrade to FFmpeg 8.1 for media transcoding , as well as  better\nhandling of book and comic media . See the release notes for the  web\nclient  and  server  for a\nfull list of changes.",
-    "summary_pt": "Versão 12 de\no sistema de gerenciamento de mídia Jellyfin tem\nfoi liberado. Mudanças notáveis incluem banco de dados\nmelhorias de desempenho, uma\natualize para FFmpeg 8.1 para transcodificação de mídia e melhor\nmanuseio de mídia de livros e quadrinhos. Veja as notas de versão para a web\ncliente e servidor para um\nlista completa de alterações.",
-    "link": "https://lwn.net/Articles/1093145/",
-    "date": "Tue, 08 Sep 2026 13:20:02 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Security updates for Tuesday",
-    "title_pt": "Atualizações de segurança para terça-feira",
-    "summary_en": "Security updates have been issued by  AlmaLinux  (expat, git-lfs, grafana-pcp, kernel-rt, python3.14-cryptography, redis:6, skopeo, and xmlrpc-c),  Debian  (jbig2dec and strongswan),  Fedora  (baresip, chirp, chromium, corosync, emacs, GitPython, libre, libsoup3, nsd, perl-Net-OAuth, and perl-XML-Bare),  Mageia  (apache-mod_auth_openidc, exiv2, freerdp, python-pyasn1, and tor),  Red Hat  (build...",
-    "summary_pt": "Atualizações de segurança foram emitidas por AlmaLinux (expat, git-lfs, grafana-pcp, kernel-rt, python3.14-cryptography, redis:6, skopeo e xmlrpc-c), Debian (jbig2dec e strongswan), Fedora (baresip, chirp, chromium, corosync, emacs, GitPython, libre, libsoup3, nsd, perl-Net-OAuth e perl-XML-Bare), Mageia (apache-mod_auth_openidc, exiv2, freerdp, python-pyasn1 e tor), Red Hat (construção...",
-    "link": "https://lwn.net/Articles/1093144/",
-    "date": "Tue, 08 Sep 2026 13:11:34 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] CERN's migration path from CentOS Linux to Debian",
-    "title_pt": "[$] Caminho de migração do CERN do CentOS Linux para o Debian",
-    "summary_en": "The European Laboratory for Particle Physics, usually just called  CERN , is not only the  birthplace of\nthe World Wide Web , it is home to the  Large Hadron\nCollider  (LHC), the world's largest and highest-energy  particle\naccelerator . As such, its computing environment is both truly unique and of\ngreat interest to people outside of CERN who hope to find lessons applicable to\ntheir own comput...",
-    "summary_pt": "O Laboratório Europeu de Física de Partículas, geralmente chamado apenas de CERN, não é apenas o berço do\nna World Wide Web, é o lar do Grande Hádron\nCollider (LHC), a maior e mais energética partícula do mundo\nacelerador. Como tal, seu ambiente de computação é verdadeiramente único e de\ngrande interesse para pessoas fora do CERN que esperam encontrar lições aplicáveis\nseu próprio computador...",
-    "link": "https://lwn.net/Articles/1092512/",
-    "date": "Mon, 07 Sep 2026 16:57:12 +0000"
   }
 ]
