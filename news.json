@@ -1,5 +1,14 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug",
+    "title_pt": "Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug",
+    "summary_en": "Wine 12.0 is one step closer to releasing with today's Wine 12.0-rc3 test candidate...",
+    "summary_pt": "Wine 12.0 is one step closer to releasing with today's Wine 12.0-rc3 test candidate...",
+    "link": "https://www.phoronix.com/news/Wine-12.0-rc3-Released",
+    "date": "Fri, 18 Dec 2026 18:55:18 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "QEMU 11.2 Released with ARM, RISC-V, PowerPC, and x86 Emulation Improvements",
     "title_pt": "QEMU 11.2 Released with ARM, RISC-V, PowerPC, and x86 Emulation Improvements",
@@ -8989,14 +8998,5 @@
     "summary_pt": "For those continuing to rely on the GCC 13 compiler in production that debuted more than three years ago, GCC 13.5 released today with more than 265 bug fixes. GCC 13.5 also caps off the GCC 13 series as the last planned point release...",
     "link": "https://www.phoronix.com/news/GCC-13.5-Released",
     "date": "Fri, 11 Sep 2026 05:47:06 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "BeOS-Inspired Haiku Now Supports Changing Audio Outputs Live, Other Improvements",
-    "title_pt": "BeOS-Inspired Haiku Now Supports Changing Audio Outputs Live, Other Improvements",
-    "summary_en": "In addition to August bringing the long-awaited Haiku R1 Beta 6 release, there was also a lot of development progress on this BeOS-inspired operating system too during the course of the past month...",
-    "summary_pt": "Além de agosto trazer o tão esperado lançamento do Haiku R1 Beta 6, também houve muito progresso no desenvolvimento deste sistema operacional inspirado no BeOS durante o mês passado...",
-    "link": "https://www.phoronix.com/news/Haiku-OS-August-2026",
-    "date": "Thu, 10 Sep 2026 20:55:29 -0400"
   }
 ]
