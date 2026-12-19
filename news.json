@@ -1,6 +1,15 @@
 [
   {
     "source": "Phoronix",
+    "title_en": "KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement",
+    "title_pt": "KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement",
+    "summary_en": "Among other nice year-end improvements now merged for KDE Plasma 6.9 is a nice multi-GPU improvement for the KWin compositor...",
+    "summary_pt": "Among other nice year-end improvements now merged for KDE Plasma 6.9 is a nice multi-GPU improvement for the KWin compositor...",
+    "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU",
+    "date": "Fri, 18 Dec 2026 20:51:12 -0500"
+  },
+  {
+    "source": "Phoronix",
     "title_en": "Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug",
     "title_pt": "Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug",
     "summary_en": "Wine 12.0 is one step closer to releasing with today's Wine 12.0-rc3 test candidate...",
@@ -8989,14 +8998,5 @@
     "summary_pt": "Intel's Thermald released on Thursday as the newest update to this daemon for thermal monitoring on Intel hardware that was also recently extended for beginning to support Qualcomm/ARM hardware too. The main change with Thermald 2.5.13 is adding back Intel Wildcat Lake platform support after it was accidentally removed in the prior release...",
     "link": "https://www.phoronix.com/news/Intel-Thermald-2.5.13",
     "date": "Fri, 11 Sep 2026 06:01:22 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "GCC 13.5 Released With 265+ Bug Fixes",
-    "title_pt": "GCC 13.5 Released With 265+ Bug Fixes",
-    "summary_en": "For those continuing to rely on the GCC 13 compiler in production that debuted more than three years ago, GCC 13.5 released today with more than 265 bug fixes. GCC 13.5 also caps off the GCC 13 series as the last planned point release...",
-    "summary_pt": "For those continuing to rely on the GCC 13 compiler in production that debuted more than three years ago, GCC 13.5 released today with more than 265 bug fixes. GCC 13.5 also caps off the GCC 13 series as the last planned point release...",
-    "link": "https://www.phoronix.com/news/GCC-13.5-Released",
-    "date": "Fri, 11 Sep 2026 05:47:06 -0400"
   }
 ]
