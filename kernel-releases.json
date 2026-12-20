@@ -38,21 +38,21 @@
     },
     {
       "moniker": "longterm",
-      "version": "6.18.69",
+      "version": "6.18.70",
       "iseol": false,
       "released": {
-        "timestamp": 1797684528,
-        "isodate": "2026-12-19"
+        "timestamp": 1797783739,
+        "isodate": "2026-12-20"
       },
-      "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.69.tar.xz",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.69.tar.sign",
+      "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
+      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.sign",
       "patch": {
-        "full": "https://cdn.kernel.org/pub/linux/kernel/v6.x/patch-6.18.69.xz",
-        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v6.x/incr/patch-6.18.68-69.xz"
+        "full": "https://cdn.kernel.org/pub/linux/kernel/v6.x/patch-6.18.70.xz",
+        "incremental": "https://cdn.kernel.org/pub/linux/kernel/v6.x/incr/patch-6.18.69-70.xz"
       },
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.69",
-      "gitweb": "https://git.kernel.org/stable/h/v6.18.69",
-      "diffview": "https://git.kernel.org/stable/ds/v6.18.69/v6.18.68"
+      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.70",
+      "gitweb": "https://git.kernel.org/stable/h/v6.18.70",
+      "diffview": "https://git.kernel.org/stable/ds/v6.18.70/v6.18.69"
     },
     {
       "moniker": "longterm",

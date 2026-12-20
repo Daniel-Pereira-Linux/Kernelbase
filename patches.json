@@ -1,5 +1,13 @@
 [
   {
+    "title": "Re: [PATCH v3] docs: pt_BR: process: debugging: Translate the kgdb.rst",
+    "author": "Daniel Pereira",
+    "email": "danielmaraboo@gmail.com",
+    "updated": "2026-12-20T16:42:23Z",
+    "link": "https://lore.kernel.org/linux-doc/CAMAsx6d3EGVWkfHc4f-Lntze_gHiAgaPchs7a9UNJf14D1O6PQ@mail.gmail.com/",
+    "content": "Em sex., 18 de dez. de 2026 às 01:39, Álysson Gleyson da Silva\n<alyssongleyson.dev@gmail.com> escreveu:\n>\n> Translate Documentation/process/debugging/kgdb.rst\n> into Brazilian Portuguese and add it to the debugging index.\n>\n> Update the translation through commit dd07489fead4\n> (\"docs: kgdb: Fix path of driver options\")\n>\n> Signed-off-by: Álysson Gleyson da Silva <alyssongleyson.dev@gmail.com>\n> ---\n\nReviewed-by: Daniel Pereira <daniel.pereira@linux.dev>\n\nThanks,\nDaniel"
+  },
+  {
     "title": "Re: [PATCH] docs: pt_BR: translate process/stable-kernel-rules.rst",
     "author": "Daniel Pereira",
     "email": "danielmaraboo@gmail.com",
@@ -1590,13 +1598,5 @@
     "updated": "2026-10-13T00:37:08Z",
     "link": "https://lore.kernel.org/linux-doc/20261013003702.5824-1-danielmaraboo@gmail.com/",
     "content": "Jonathan, apologies: an earlier test send of this series reached you\nby mistake, without the lists in Cc.  This is the proper posting; please\nignore the previous one.\n\nThe documentation has seven translations, but the English documentation\nhas no guide on how to contribute to them; the only one that exists,\nDocumentation/translations/zh_CN/how-to.rst, is in Chinese and covers\nzh_CN only.  As a result, the same problems keep coming up in the review\nof translation patches: labels copied from the original that collide\nwith the English ones, partial builds that hide those collisions,\ndocuments left out of any toctree, missing commit descriptions and\nmissing recipients.\n\nPatch 1 adds Documentation/doc-guide/translations.rst, a guide that\ncovers the whole workflow of a translation, from choosing what to\ntranslate to sending the patch and keeping the translation up to date.\n\nPatch 2 translates the guide into Brazilian Portuguese.  Since it is\nbased on the original added by patch 1, whose commit hash is only known\nonce the series is applied, it does not carry the \"Update the\ntranslation through commit\" line that the guide suggests.\n\nBoth patches were checked with a full \"make htmldocs\" build, with no new\nwarnings, and with scripts/checkpatch.pl --strict.\n\nDaniel Pereira (2):\n  docs: doc-guide: add a guide for translators\n  docs: pt_BR: translate doc-guide/translations.rst\n\n Documentation/doc-guide/index.rst             |   1 +\n Documentation/doc-guide/translations.rst      | 693 +++++++++++++++++\n Documentation/translations/index.rst          |   3 +\n .../translations/pt_BR/doc-guide/index.rst    |  19 +\n .../pt_BR/doc-guide/translations.rst          | 709 ++++++++++++++++++\n Documentation/translations/pt_BR/index.rst    |  11 +\n 6 files changed, 1436 insertions(+)\n create mode 100644 Documentation/doc-guide/translations.rst\n create mode 100644 Documentation/translations/pt_BR/doc-guide/index.rst\n create mode 100644 Documentation/translations/pt_BR/doc-guide/translations.rst\n\n-- \n2.47.3"
-  },
-  {
-    "title": "Re: [PATCH v3] docs: pt_BR: process: translate userspace debugging guide",
-    "author": "Daniel Pereira",
-    "email": "danielmaraboo@gmail.com",
-    "updated": "2026-10-12T23:48:00Z",
-    "link": "https://lore.kernel.org/linux-doc/CAMAsx6cr_2h=fZArNZkRJWedbLRO13dj-VMQ2fuYJo=j_Vpt4g@mail.gmail.com/",
-    "content": "Em seg., 12 de out. de 2026 às 20:44, Igor Giamoniano\n<igorgphotoarte@gmail.com> escreveu:\n>\n> Signed-off-by: Igor Giamoniano <igorgphotoarte@gmail.com>\n> ---\n> Changes in v3:\n> - Point the \"conselhos gerais\" :doc: reference to the translated index\n>   (relative <index>) instead of the English /process/debugging/index\n>   (Daniel Pereira)\n\nHi Igor,\n\nThanks for addressing the feedback and sending v3!\nThe patch looks good to me.\n\n    Reviewed-by: Daniel Pereira <danielmaraboo@gmail.com>\n\n Thanks,\n Daniel"
   }
 ]
