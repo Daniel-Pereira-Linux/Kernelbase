@@ -1,5 +1,23 @@
 [
   {
+    "source": "LWN",
+    "title_en": "Stable kernel for Sunday with one fix",
+    "title_pt": "Stable kernel for Sunday with one fix",
+    "summary_en": "Greg Kroah-Hartman has announced the release of the  6.18.70  stable kernel update. This update  reverts two\ncommits  that were found to  cause problems with\nping . Affected users should upgrade.",
+    "summary_pt": "Greg Kroah-Hartman has announced the release of the  6.18.70  stable kernel update. This update  reverts two\ncommits  that were found to  cause problems with\nping . Affected users should upgrade.",
+    "link": "https://lwn.net/Articles/1115194/",
+    "date": "Sun, 20 Dec 2026 17:40:20 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5",
+    "title_pt": "KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5",
+    "summary_en": "For those making use of Linux's KSMBD as the in-kernel SMB/CIFS server implementation, in the new year with Linux 7.5 are some rather nice performance optimizations...",
+    "summary_pt": "For those making use of Linux's KSMBD as the in-kernel SMB/CIFS server implementation, in the new year with Linux 7.5 are some rather nice performance optimizations...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
+    "date": "Sun, 20 Dec 2026 13:55:57 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "9to5Linux Weekly Roundup: December 20th, 2026",
     "title_pt": "9to5Linux Weekly Roundup: December 20th, 2026",
@@ -8980,23 +8998,5 @@
     "summary_pt": "PostgreSQL 19  was \nexpected to be released in September, in keeping with the database\nproject's longstanding tradition of a major release every year. However,\nsome late-breaking concerns about several of the features slated for inclusion\nhas some developers worried about the quality of the release. On August 25, PostgreSQL\ncontributor Robert Haas  sent\nan email  with the subject \" scary patch ...",
     "link": "https://lwn.net/Articles/1092003/",
     "date": "Thu, 10 Sep 2026 17:29:06 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Julia 1.13 released",
-    "title_pt": "Julia 1.13 released",
-    "summary_en": "Version\n1.13  of the  Julia programming language \nhas been released. Highlights include faster precompilation of packages,\nimprovements to Julia's REPL, and  Juliaup ,\na graphical interface for the Julia version manager. A full list of changes can\nbe found in the  release\nnotes . LWN  covered Julia\n1.12  in November 2025.",
-    "summary_pt": "Versão\n1.13 da linguagem de programação Julia \nfoi lançado. Os destaques incluem pré-compilação mais rápida de pacotes,\nmelhorias no REPL de Julia e Juliaup ,\numa interface gráfica para o gerenciador de versões Julia. Uma lista completa de alterações pode\nser encontrado no lançamento\nnotas. LWN cobriu Julia\n1,12 em novembro de 2025.",
-    "link": "https://lwn.net/Articles/1093567/",
-    "date": "Thu, 10 Sep 2026 13:23:50 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Security updates for Thursday",
-    "title_pt": "Security updates for Thursday",
-    "summary_en": "Security updates have been issued by  AlmaLinux  (389-ds-base, ansible-core, buildah, expat, glib2, gpsd, gpsd-minimal, gzip, kernel, kernel-rt, opentelemetry-collector, osbuild-composer, perl-DBI, python-lxml, python3.12-lxml, qt5-qtbase, thunderbird, valkey, vim, and xz),  Debian  (pyasn1),  Fedora  (darktable, freeipa, freerdp2, gdk-pixbuf2, GitPython, libsoup3, openssl, perl-Net-DNS, rust-p...",
-    "summary_pt": "Security updates have been issued by  AlmaLinux  (389-ds-base, ansible-core, buildah, expat, glib2, gpsd, gpsd-minimal, gzip, kernel, kernel-rt, opentelemetry-collector, osbuild-composer, perl-DBI, python-lxml, python3.12-lxml, qt5-qtbase, thunderbird, valkey, vim, and xz),  Debian  (pyasn1),  Fedora  (darktable, freeipa, freerdp2, gdk-pixbuf2, GitPython, libsoup3, openssl, perl-Net-DNS, rust-p...",
-    "link": "https://lwn.net/Articles/1093566/",
-    "date": "Thu, 10 Sep 2026 13:14:35 +0000"
   }
 ]
