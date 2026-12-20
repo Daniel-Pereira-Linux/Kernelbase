@@ -1,5 +1,14 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+    "title_pt": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+    "summary_en": "The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the modern world is very limited to impractical...",
+    "summary_pt": "The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the modern world is very limited to impractical...",
+    "link": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
+    "date": "Sat, 19 Dec 2026 20:37:47 -0500"
+  },
+  {
     "source": "LWN",
     "title_en": "Stable kernels for Saturday",
     "title_pt": "Stable kernels for Saturday",
@@ -8989,14 +8998,5 @@
     "summary_pt": "Security updates have been issued by  AlmaLinux  (expat, glib2, microcode_ctl, mrtg, pam, redis, thunderbird, and valkey),  Debian  (fort-validator, gst-plugins-base1.0, kernel, and slurm-wlm),  Fedora  (complyctl, libevent, openvpn, and tar),  Mageia  (dovecot and spice-vdagent),  Red Hat  (ignition, opentelemetry-collector, and osbuild-composer),  SUSE  (amazon-ssm-agent, aws-nitro-enclaves-c...",
     "link": "https://lwn.net/Articles/1093342/",
     "date": "Wed, 09 Sep 2026 13:04:46 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] Stabilizing Rust's never type",
-    "title_pt": "[$] Stabilizing Rust's never type",
-    "summary_en": "A function's return type is supposed to indicate the kind of data that it\nproduces. \nRust's \"never\" type, which is\n \ndenoted by an exclamation mark  (\" ! \"), is the type the language uses to mark\na function that never returns and other places where a value can never occur. For\na long time, the never type was used internally by the compiler, but was\nconsidered an unstable feature. On\n \nAugust 24...",
-    "summary_pt": "A function's return type is supposed to indicate the kind of data that it\nproduces. \nRust's \"never\" type, which is\n \ndenoted by an exclamation mark  (\" ! \"), is the type the language uses to mark\na function that never returns and other places where a value can never occur. For\na long time, the never type was used internally by the compiler, but was\nconsidered an unstable feature. On\n \nAugust 24...",
-    "link": "https://lwn.net/Articles/1091015/",
-    "date": "Tue, 08 Sep 2026 13:34:38 +0000"
   }
 ]
