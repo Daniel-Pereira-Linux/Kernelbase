@@ -1,5 +1,50 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "9to5Linux Weekly Roundup: December 20th, 2026",
+    "title_pt": "9to5Linux Weekly Roundup: December 20th, 2026",
+    "summary_en": "9to5Linux Weekly Roundup for December 20th 2026, brings news about Linux Mint 27, BunsenLabs Carbon 2, Ubuntu Touch OTA 2.3, Alpine Linux 3.25.1, Kdenlive 26.12, Slimbook EVO Gen3, Tails 7.19.1, Agama 26, Raspberry Pi Imager 2.1, Xwayland 26.1, Wireshark 5.0.1, Calibre 9.21, QEMU 11.2, Mixxx 2.5.7, and more. \n The post  9to5Linux Weekly Roundup: December 20th, 2026  appeared first on  9to5Linux...",
+    "summary_pt": "9to5Linux Weekly Roundup for December 20th 2026, brings news about Linux Mint 27, BunsenLabs Carbon 2, Ubuntu Touch OTA 2.3, Alpine Linux 3.25.1, Kdenlive 26.12, Slimbook EVO Gen3, Tails 7.19.1, Agama 26, Raspberry Pi Imager 2.1, Xwayland 26.1, Wireshark 5.0.1, Calibre 9.21, QEMU 11.2, Mixxx 2.5.7, and more. \n The post  9to5Linux Weekly Roundup: December 20th, 2026  appeared first on  9to5Linux...",
+    "link": "https://9to5linux.com/9to5linux-weekly-roundup-december-20th-2026",
+    "date": "Sun, 20 Dec 2026 12:07:33 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+    "title_pt": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+    "summary_en": "Oxygen Labs is a new umbrella project hosted by KDE for experimental Oygen-related desktop work. Some of their latest design mockups for Oxygen Labs have been shown, which introduce a lot of transparency and immediately gave off Windows 7 and Windows Vista vibes...",
+    "summary_pt": "Oxygen Labs is a new umbrella project hosted by KDE for experimental Oygen-related desktop work. Some of their latest design mockups for Oxygen Labs have been shown, which introduce a lot of transparency and immediately gave off Windows 7 and Windows Vista vibes...",
+    "link": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
+    "date": "Sun, 20 Dec 2026 06:35:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "FUSE Bringing Atomic Open To Linux 7.5",
+    "title_pt": "FUSE Bringing Atomic Open To Linux 7.5",
+    "summary_en": "The FUSE changes have been submitted for Linux 7.5 in further improving user-space file-system implementations. The main feature highlight for this next kernel is atomic open support...",
+    "summary_pt": "The FUSE changes have been submitted for Linux 7.5 in further improving user-space file-system implementations. The main feature highlight for this next kernel is atomic open support...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-FUSE",
+    "date": "Sun, 20 Dec 2026 06:11:42 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
+    "title_pt": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
+    "summary_en": "Darling is the decade old open-source project for enabling unmodified macOS software to run on Linux. Over the years they have made some fair progress on macOS games/apps on Linux while recently they began leveraging AI in their efforts and that seems to have helped accelerate their efforts...",
+    "summary_pt": "Darling is the decade old open-source project for enabling unmodified macOS software to run on Linux. Over the years they have made some fair progress on macOS games/apps on Linux while recently they began leveraging AI in their efforts and that seems to have helped accelerate their efforts...",
+    "link": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
+    "date": "Sun, 20 Dec 2026 06:01:11 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Nouveau Sees Last Minute Improvements/Fixes For Linux 7.5",
+    "title_pt": "Nouveau Sees Last Minute Improvements/Fixes For Linux 7.5",
+    "summary_en": "This week saw a final batch of drm-misc-next changes submitted to DRM-Next ahead of the Linux 7.5 merge window expected to kickoff tomorrow...",
+    "summary_pt": "This week saw a final batch of drm-misc-next changes submitted to DRM-Next ahead of the Linux 7.5 merge window expected to kickoff tomorrow...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
+    "date": "Sun, 20 Dec 2026 05:50:25 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
     "title_pt": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
@@ -8953,50 +8998,5 @@
     "summary_pt": "Security updates have been issued by  AlmaLinux  (389-ds-base, ansible-core, buildah, expat, glib2, gpsd, gpsd-minimal, gzip, kernel, kernel-rt, opentelemetry-collector, osbuild-composer, perl-DBI, python-lxml, python3.12-lxml, qt5-qtbase, thunderbird, valkey, vim, and xz),  Debian  (pyasn1),  Fedora  (darktable, freeipa, freerdp2, gdk-pixbuf2, GitPython, libsoup3, openssl, perl-Net-DNS, rust-p...",
     "link": "https://lwn.net/Articles/1093566/",
     "date": "Thu, 10 Sep 2026 13:14:35 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] LWN.net Weekly Edition for September 10, 2026",
-    "title_pt": "[$] LWN.net Weekly Edition for September 10, 2026",
-    "summary_en": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : Rust's never type; Debian and CERN; memory tiering; testing multithreaded Python; fixing TCMalloc; Typst.\n               Briefs : Rustls; Asahi Linux; Buildroot 2026.08; Grml 2026.09; Audacity 4.0; Jellyfin 12.0; LibreOffice Base; Quotes; ...\n               Announcements : Newsletters, conferences, security updates, patches, and ...",
-    "summary_pt": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : Rust's never type; Debian and CERN; memory tiering; testing multithreaded Python; fixing TCMalloc; Typst.\n               Briefs : Rustls; Asahi Linux; Buildroot 2026.08; Grml 2026.09; Audacity 4.0; Jellyfin 12.0; LibreOffice Base; Quotes; ...\n               Announcements : Newsletters, conferences, security updates, patches, and ...",
-    "link": "https://lwn.net/Articles/1092273/",
-    "date": "Thu, 10 Sep 2026 01:43:03 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "A decade of Rustls",
-    "title_pt": "A decade of Rustls",
-    "summary_en": "Joe Birr-Pixton has written  a blog post \nreflecting on a decade of the Rustls TLS-library project and looking ahead to\nthe upcoming 0.24 release and an eventual 1.0 release. \n \n Rustls began with  a\nfirst commit  on May 2, 2016. Progress was quick: a month later, on June 5,\nit could interoperate with most sites on the web. The first release, 0.1.0,\nfollowed on August 27, 2016 – less than four ...",
-    "summary_pt": "Joe Birr-Pixton has written  a blog post \nreflecting on a decade of the Rustls TLS-library project and looking ahead to\nthe upcoming 0.24 release and an eventual 1.0 release. \n \n Rustls began with  a\nfirst commit  on May 2, 2016. Progress was quick: a month later, on June 5,\nit could interoperate with most sites on the web. The first release, 0.1.0,\nfollowed on August 27, 2016 – less than four ...",
-    "link": "https://lwn.net/Articles/1093391/",
-    "date": "Wed, 09 Sep 2026 18:11:54 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "LibreOffice Base survey results",
-    "title_pt": "LibreOffice Base survey results",
-    "summary_en": "Heiko Tietze has  published\na blog post  summarizing the results of a  recent\nsurvey  about the use of LibreOffice's database application, Base. 455 people\nparticipated in the survey, including more than 330 who use Base on Linux, with\nuse cases ranging from maintaining records of personal media such as CDs or DVDs\nto use enterprise-resource planning (ERP) and finance. Of course, users had many...",
-    "summary_pt": "Heiko Tietze has  published\na blog post  summarizing the results of a  recent\nsurvey  about the use of LibreOffice's database application, Base. 455 people\nparticipated in the survey, including more than 330 who use Base on Linux, with\nuse cases ranging from maintaining records of personal media such as CDs or DVDs\nto use enterprise-resource planning (ERP) and finance. Of course, users had many...",
-    "link": "https://lwn.net/Articles/1093388/",
-    "date": "Wed, 09 Sep 2026 17:07:42 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] Typst makes big strides",
-    "title_pt": "[$] Typst makes big strides",
-    "summary_en": "Typst  is a system for typesetting documents\ninto various formats: PDF, SVG, PNG, and, in progress, HTML. It is adept at\nhandling technical material, and is often considered to be an eventual  LaTeX  replacement. We last   looked\nin on Typst  a year ago, when it had reached version 0.13.  A new version,\n0.15, was  released  in\nJune with lots of   new features , including support for variable fo...",
-    "summary_pt": "Typst  is a system for typesetting documents\ninto various formats: PDF, SVG, PNG, and, in progress, HTML. It is adept at\nhandling technical material, and is often considered to be an eventual  LaTeX  replacement. We last   looked\nin on Typst  a year ago, when it had reached version 0.13.  A new version,\n0.15, was  released  in\nJune with lots of   new features , including support for variable fo...",
-    "link": "https://lwn.net/Articles/1092993/",
-    "date": "Wed, 09 Sep 2026 15:37:55 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Security updates for Wednesday",
-    "title_pt": "Security updates for Wednesday",
-    "summary_en": "Security updates have been issued by  AlmaLinux  (expat, glib2, microcode_ctl, mrtg, pam, redis, thunderbird, and valkey),  Debian  (fort-validator, gst-plugins-base1.0, kernel, and slurm-wlm),  Fedora  (complyctl, libevent, openvpn, and tar),  Mageia  (dovecot and spice-vdagent),  Red Hat  (ignition, opentelemetry-collector, and osbuild-composer),  SUSE  (amazon-ssm-agent, aws-nitro-enclaves-c...",
-    "summary_pt": "Security updates have been issued by  AlmaLinux  (expat, glib2, microcode_ctl, mrtg, pam, redis, thunderbird, and valkey),  Debian  (fort-validator, gst-plugins-base1.0, kernel, and slurm-wlm),  Fedora  (complyctl, libevent, openvpn, and tar),  Mageia  (dovecot and spice-vdagent),  Red Hat  (ignition, opentelemetry-collector, and osbuild-composer),  SUSE  (amazon-ssm-agent, aws-nitro-enclaves-c...",
-    "link": "https://lwn.net/Articles/1093342/",
-    "date": "Wed, 09 Sep 2026 13:04:46 +0000"
   }
 ]
