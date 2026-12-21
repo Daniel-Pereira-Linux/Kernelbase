@@ -1,6 +1,33 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "GNU Linux-Libre 7.4 Kernel Is Now Available for Software Freedom Lovers",
+    "title_pt": "GNU Linux-Libre 7.4 Kernel Is Now Available for Software Freedom Lovers",
+    "summary_en": "GNU Linux-libre 7.4 kernel is now available for download for those who want to build a 100% free computer and seek 100% freedom for their PCs, based on Linux kernel 7.4. \n The post  GNU Linux-Libre 7.4 Kernel Is Now Available for Software Freedom Lovers  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "GNU Linux-libre 7.4 kernel is now available for download for those who want to build a 100% free computer and seek 100% freedom for their PCs, based on Linux kernel 7.4. \n The post  GNU Linux-Libre 7.4 Kernel Is Now Available for Software Freedom Lovers  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/gnu-linux-libre-7-4-kernel-is-now-available-for-software-freedom-lovers",
+    "date": "Mon, 21 Dec 2026 02:34:12 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "MX Linux 25.4 “Infinity” Is Out with Linux Kernel 7.3, Based on Debian 13.8",
+    "title_pt": "MX Linux 25.4 “Infinity” Is Out with Linux Kernel 7.3, Based on Debian 13.8",
+    "summary_en": "MX Linux 25.4 distribution is now available for download with Debian 13.8 base, Linux kernel 7.3 and Mesa 26.1.4 on the AHS builds from Debian Sid, and various improvements. \n The post  MX Linux 25.4 “Infinity” Is Out with Linux Kernel 7.3, Based on Debian 13.8  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "MX Linux 25.4 distribution is now available for download with Debian 13.8 base, Linux kernel 7.3 and Mesa 26.1.4 on the AHS builds from Debian Sid, and various improvements. \n The post  MX Linux 25.4 “Infinity” Is Out with Linux Kernel 7.3, Based on Debian 13.8  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/mx-linux-25-4-infinity-is-out-with-linux-kernel-7-3-based-on-debian-13-8",
+    "date": "Mon, 21 Dec 2026 01:55:38 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
+    "title_pt": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
+    "summary_en": "Following today's Linux 7.4 stable kernel release, the GNU Linux-libre 7.4-gnu downstream kernel is now out for that kernel flavor that strips out non-free-software microcode/firmware elements, other blob-like data in the C code, and stripping out the ability to load non-free kernel modules. But in acknowledging that most modern hardware does rely these days on firmware loaded at run-time, they...",
+    "summary_pt": "Following today's Linux 7.4 stable kernel release, the GNU Linux-libre 7.4-gnu downstream kernel is now out for that kernel flavor that strips out non-free-software microcode/firmware elements, other blob-like data in the C code, and stripping out the ability to load non-free kernel modules. But in acknowledging that most modern hardware does rely these days on firmware loaded at run-time, they...",
+    "link": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
+    "date": "Sun, 20 Dec 2026 20:17:27 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Linux Kernel 7.4 Officially Released, This Is What’s New",
     "title_pt": "Linux Kernel 7.4 Officially Released, This Is What’s New",
     "summary_en": "Linux kernel 7.4 is now available for download with new features, new and updated drivers for better hardware support, improvements to filesystems, networking, and security, and more. \n The post  Linux Kernel 7.4 Officially Released, This Is What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
@@ -8971,32 +8998,5 @@
     "summary_pt": "Submissions for the Refereed Track, Kernel Summit, BoF and Microconferences are now  open . Linux Plumbers will be held this year in Prague, Czechia from October 5-7th. \n The  Refereed presentations  are 45 minutes in length (Talk+Q&A) and should focus on a specific aspect of the “plumbing” in a Linux ecosystem. Examples of Linux plumbing include core kernel subsystems, init systems, core libra...",
     "link": "https://lpc.events/blog/current/index.php/2026/03/23/submission-time-for-linux-plumbers-2026/",
     "date": "Mon, 23 Mar 2026 20:51:32 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Matthew Garrett: SSH certificates and git signing",
-    "title_pt": "Matthew Garrett: certificados SSH e assinatura git",
-    "summary_en": "When you’re looking at source code it can be helpful to have some evidence\nindicating who wrote it. Author tags give a surface level indication,  but\nit turns out you can just\nlie \nand if someone isn’t paying attention when merging stuff there’s certainly a\nrisk that a commit could be merged with an author field that doesn’t\nrepresent reality. Account compromise can make this even worse - a PR ...",
-    "summary_pt": "Quando você analisa o código-fonte, pode ser útil ter algumas evidências\nindicando quem o escreveu. As tags de autor fornecem uma indicação do nível da superfície, mas\nacontece que você pode simplesmente\nmentir \ne se alguém não estiver prestando atenção ao mesclar as coisas, certamente há um\nrisco de que um commit possa ser mesclado com um campo de autor que não\nrepresentar a realidade. O comprometimento da conta pode tornar isso ainda pior – um PR...",
-    "link": "https://codon.org.uk/~mjg59/blog/p/ssh-certificates-and-git-signing/",
-    "date": "Sat, 21 Mar 2026 19:38:07 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Matthew Garrett: To update blobs or not to update blobs",
-    "title_pt": "Matthew Garrett: Para atualizar blobs ou não atualizar blobs",
-    "summary_en": "A lot of hardware runs non-free software. Sometimes that non-free software is in ROM. Sometimes it’s in flash. Sometimes it’s not stored on the device at all, it’s pushed into it at runtime by another piece of hardware or by the operating system. We typically refer to this software as “firmware” to differentiate it from the software run on the CPU after the OS has started 1 , but a lot of it (a...",
-    "summary_pt": "A lot of hardware runs non-free software. Sometimes that non-free software is in ROM. Sometimes it’s in flash. Sometimes it’s not stored on the device at all, it’s pushed into it at runtime by another piece of hardware or by the operating system. We typically refer to this software as “firmware” to differentiate it from the software run on the CPU after the OS has started 1 , but a lot of it (a...",
-    "link": "https://codon.org.uk/~mjg59/blog/p/to-update-blobs-or-not-to-update-blobs/",
-    "date": "Tue, 03 Mar 2026 03:09:48 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Pete Zaitcev: Meanwhile in space",
-    "title_pt": "Pete Zaitcev: Meanwhile in space",
-    "summary_en": "Jonny Dyer : \n \n ODCs ( Orbital Data Centers — zaitcev ) will happen. The incentives are aligned from too many directions for them not to. But if you’re still debating whether datacenters in space “make sense,” you’ve missed the point. \n The real story is a technology revolution hiding in plain sight. Access to space has transformed over the last decade. Space and terrestrial infrastructure are...",
-    "summary_pt": "Jonny Dyer : \n \n ODCs ( Orbital Data Centers — zaitcev ) will happen. The incentives are aligned from too many directions for them not to. But if you’re still debating whether datacenters in space “make sense,” you’ve missed the point. \n The real story is a technology revolution hiding in plain sight. Access to space has transformed over the last decade. Space and terrestrial infrastructure are...",
-    "link": "https://zaitcev.livejournal.com/270241.html",
-    "date": "Thu, 19 Feb 2026 02:55:43 +0000"
   }
 ]
