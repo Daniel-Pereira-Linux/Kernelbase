@@ -1,5 +1,50 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "Linux Kernel 7.4 Officially Released, This Is What’s New",
+    "title_pt": "Linux Kernel 7.4 Officially Released, This Is What’s New",
+    "summary_en": "Linux kernel 7.4 is now available for download with new features, new and updated drivers for better hardware support, improvements to filesystems, networking, and security, and more. \n The post  Linux Kernel 7.4 Officially Released, This Is What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Linux kernel 7.4 is now available for download with new features, new and updated drivers for better hardware support, improvements to filesystems, networking, and security, and more. \n The post  Linux Kernel 7.4 Officially Released, This Is What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/linux-kernel-7-4-officially-released-this-is-whats-new",
+    "date": "Sun, 20 Dec 2026 20:48:32 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "HandBrake 1.12 Video Transcoder Released with NVIDIA NVENC H.264 10-Bit Support",
+    "title_pt": "HandBrake 1.12 Video Transcoder Released with NVIDIA NVENC H.264 10-Bit Support",
+    "summary_en": "HandBrake 1.12 open-source video transcoder is now available for download with NVIDIA NVENC H.264 10-bit support, experimental AMD VCN hardware decoding, and many other changes. \n The post  HandBrake 1.12 Video Transcoder Released with NVIDIA NVENC H.264 10-Bit Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not s...",
+    "summary_pt": "HandBrake 1.12 open-source video transcoder is now available for download with NVIDIA NVENC H.264 10-bit support, experimental AMD VCN hardware decoding, and many other changes. \n The post  HandBrake 1.12 Video Transcoder Released with NVIDIA NVENC H.264 10-Bit Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not s...",
+    "link": "https://9to5linux.com/handbrake-1-12-video-transcoder-released-with-nvidia-nvenc-h-264-10-bit-support",
+    "date": "Sun, 20 Dec 2026 19:22:52 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "The 7.4 kernel has been released",
+    "title_pt": "The 7.4 kernel has been released",
+    "summary_en": "Linus has  released the 7.4 kernel .\n\" Ok, a pretty big final week to cap off a big release \".  This\nrelease was a record breaker on many fronts; it brought in nearly 24,000\nnon-merge changesets from nearly 3,500 contributors, over 1,000 of whom\nwere first-time contributors.\n \nSignificant changes in this release include:\na couple of new  close_range() \noptions ,\nsupport for  lazy preemption  an...",
+    "summary_pt": "Linus has  released the 7.4 kernel .\n\" Ok, a pretty big final week to cap off a big release \".  This\nrelease was a record breaker on many fronts; it brought in nearly 24,000\nnon-merge changesets from nearly 3,500 contributors, over 1,000 of whom\nwere first-time contributors.\n \nSignificant changes in this release include:\na couple of new  close_range() \noptions ,\nsupport for  lazy preemption  an...",
+    "link": "https://lwn.net/Articles/1115143/",
+    "date": "Sun, 20 Dec 2026 21:16:49 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+    "title_pt": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+    "summary_en": "As anticipated, the Linux 7.4 stable kernel is out today as the final kernel release of 2026. The 2026 LTS kernel version has yet to be officially declared as what is typically the last major kernel release of the calendar year, but Greg KH previously suggested that Linux 7.3 would likely be the LTS version...",
+    "summary_pt": "As anticipated, the Linux 7.4 stable kernel is out today as the final kernel release of 2026. The 2026 LTS kernel version has yet to be officially declared as what is typically the last major kernel release of the calendar year, but Greg KH previously suggested that Linux 7.3 would likely be the LTS version...",
+    "link": "https://www.phoronix.com/news/Linux-7.4-Released",
+    "date": "Sun, 20 Dec 2026 15:53:35 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
+    "title_pt": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
+    "summary_en": "The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support...",
+    "summary_pt": "The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support...",
+    "link": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
+    "date": "Sun, 20 Dec 2026 15:02:14 -0500"
+  },
+  {
     "source": "LWN",
     "title_en": "Stable kernel for Sunday with one fix",
     "title_pt": "Stable kernel for Sunday with one fix",
@@ -8953,50 +8998,5 @@
     "summary_pt": "Jonny Dyer : \n \n ODCs ( Orbital Data Centers — zaitcev ) will happen. The incentives are aligned from too many directions for them not to. But if you’re still debating whether datacenters in space “make sense,” you’ve missed the point. \n The real story is a technology revolution hiding in plain sight. Access to space has transformed over the last decade. Space and terrestrial infrastructure are...",
     "link": "https://zaitcev.livejournal.com/270241.html",
     "date": "Thu, 19 Feb 2026 02:55:43 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Pete Zaitcev: The end of MinIO",
-    "title_pt": "Pete Zaitcev: The end of MinIO",
-    "summary_en": "Someone wrote  about the collapse of MinIO (as an open-source project): \n The CNCF badge isn’t a safety net. MinIO was a CNCF-associated project. That association didn’t prevent any of this. The CNCF doesn’t control the licensing or business decisions of associated projects. If your risk model assumes that CNCF membership means long-term stability, MinIO is your counterexample. \n Swift is not m...",
-    "summary_pt": "Someone wrote  about the collapse of MinIO (as an open-source project): \n The CNCF badge isn’t a safety net. MinIO was a CNCF-associated project. That association didn’t prevent any of this. The CNCF doesn’t control the licensing or business decisions of associated projects. If your risk model assumes that CNCF membership means long-term stability, MinIO is your counterexample. \n Swift is not m...",
-    "link": "https://zaitcev.livejournal.com/269969.html",
-    "date": "Thu, 19 Feb 2026 02:46:36 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Greg Kroah-Hartman: Linux CVE assignment process",
-    "title_pt": "Greg Kroah-Hartman: Linux CVE assignment process",
-    "summary_en": "As  described previously ,\nthe Linux kernel security team does not identify or mark or announce any sort\nof security fixes that are made to the Linux kernel tree.  So how, if the Linux\nkernel were to become a CVE Numbering Authority (CNA) and responsible for\nissuing CVEs, would the identification of security fixes happen in a way that\ncan be done by a volunteer staff?  This post goes into the p...",
-    "summary_pt": "As  described previously ,\nthe Linux kernel security team does not identify or mark or announce any sort\nof security fixes that are made to the Linux kernel tree.  So how, if the Linux\nkernel were to become a CVE Numbering Authority (CNA) and responsible for\nissuing CVEs, would the identification of security fixes happen in a way that\ncan be done by a volunteer staff?  This post goes into the p...",
-    "link": "http://www.kroah.com/log/blog/2026/02/16/linux-cve-assignment-process/",
-    "date": "Mon, 16 Feb 2026 00:00:00 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Dave Airlie (blogspot): drm subsystem AI patch review",
-    "title_pt": "Dave Airlie (blogspot): drm subsystem AI patch review",
-    "summary_en": "This topic came up at kernel maintainers summit and some other groups have been playing around with it, particularly the BPF folks, and Chris Mason's work on kernel review prompts[1] for regressions. Red Hat have asked engineers to investigate some workflow enhancements with AI tooling, so I decided to let the vibecoding off the leash. My main goal: - Provide AI led patch review for drm patches...",
-    "summary_pt": "This topic came up at kernel maintainers summit and some other groups have been playing around with it, particularly the BPF folks, and Chris Mason's work on kernel review prompts[1] for regressions. Red Hat have asked engineers to investigate some workflow enhancements with AI tooling, so I decided to let the vibecoding off the leash. My main goal: - Provide AI led patch review for drm patches...",
-    "link": "https://airlied.blogspot.com/2026/02/drm-subsystem-ai-patch-review.html",
-    "date": "Fri, 13 Feb 2026 06:56:33 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Forgejo 16.0.4 and 15.0.8 address critical security vulnerability",
-    "title_pt": "Forgejo 16.0.4 and 15.0.8 address critical security vulnerability",
-    "summary_en": "The  Forgejo  software-forge project has  announced  the\nrelease of versions  16.0.4 \nand  15.0.8 ,\nwhich fixes two security vulnerabilities. One is a critical flaw that would\nallow remote-code execution (RCE): \n \nWhen generating a new repository from a template repository, Forgejo clones the\ntemplate repository, removes the  .git  folder, performs variable template\nexpansion on files listed in...",
-    "summary_pt": "The  Forgejo  software-forge project has  announced  the\nrelease of versions  16.0.4 \nand  15.0.8 ,\nwhich fixes two security vulnerabilities. One is a critical flaw that would\nallow remote-code execution (RCE): \n \nWhen generating a new repository from a template repository, Forgejo clones the\ntemplate repository, removes the  .git  folder, performs variable template\nexpansion on files listed in...",
-    "link": "https://lwn.net/Articles/1093671/",
-    "date": "Thu, 10 Sep 2026 20:05:50 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] PostgreSQL 19's \"scary patch contest\"",
-    "title_pt": "[$] PostgreSQL 19's \"scary patch contest\"",
-    "summary_en": "PostgreSQL 19  was \nexpected to be released in September, in keeping with the database\nproject's longstanding tradition of a major release every year. However,\nsome late-breaking concerns about several of the features slated for inclusion\nhas some developers worried about the quality of the release. On August 25, PostgreSQL\ncontributor Robert Haas  sent\nan email  with the subject \" scary patch ...",
-    "summary_pt": "PostgreSQL 19  was \nexpected to be released in September, in keeping with the database\nproject's longstanding tradition of a major release every year. However,\nsome late-breaking concerns about several of the features slated for inclusion\nhas some developers worried about the quality of the release. On August 25, PostgreSQL\ncontributor Robert Haas  sent\nan email  with the subject \" scary patch ...",
-    "link": "https://lwn.net/Articles/1092003/",
-    "date": "Thu, 10 Sep 2026 17:29:06 +0000"
   }
 ]
