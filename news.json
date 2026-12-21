@@ -1,6 +1,213 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase",
+    "title_pt": "Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase",
+    "summary_en": "Juno Computers announced that the Juno Tab 4 Wi-Fi Linux-powered tablet is now officially available for purchase with the keyboard and stylus pen included in the box. \n The post  Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Juno Computers announced that the Juno Tab 4 Wi-Fi Linux-powered tablet is now officially available for purchase with the keyboard and stylus pen included in the box. \n The post  Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/juno-tab-4-wi-fi-linux-tablet-is-now-officially-available-for-purchase",
+    "date": "Mon, 21 Dec 2026 15:50:39 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Firefox 162.0.2 Is Out with Fixes for Tab Crashes, RTL Text, and WebRTC Calls",
+    "title_pt": "Firefox 162.0.2 Is Out with Fixes for Tab Crashes, RTL Text, and WebRTC Calls",
+    "summary_en": "Mozilla Firefox 162.0.2 open-source web browser is now available for download with various fixes for X and YouTube sites, WebRTC calls, and sites that use SVG text effects. \n The post  Firefox 162.0.2 Is Out with Fixes for Tab Crashes, RTL Text, and WebRTC Calls  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Mozilla Firefox 162.0.2 open-source web browser is now available for download with various fixes for X and YouTube sites, WebRTC calls, and sites that use SVG text effects. \n The post  Firefox 162.0.2 Is Out with Fixes for Tab Crashes, RTL Text, and WebRTC Calls  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/firefox-162-0-2-is-out-with-fixes-for-tab-crashes-rtl-text-and-webrtc-calls",
+    "date": "Mon, 21 Dec 2026 14:42:39 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "SparkyLinux 8.5 Released with Linux Kernel 7.4 Support and Debian 13.8 Base",
+    "title_pt": "SparkyLinux 8.5 Released with Linux Kernel 7.4 Support and Debian 13.8 Base",
+    "summary_en": "SparkyLinux 8.5 distribution is now available for download with support for Linux kernel 7.4, the latest updates from Debian 13.8 “Trixie”, and more. \n The post  SparkyLinux 8.5 Released with Linux Kernel 7.4 Support and Debian 13.8 Base  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "SparkyLinux 8.5 distribution is now available for download with support for Linux kernel 7.4, the latest updates from Debian 13.8 “Trixie”, and more. \n The post  SparkyLinux 8.5 Released with Linux Kernel 7.4 Support and Debian 13.8 Base  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/sparkylinux-8-5-released-with-linux-kernel-7-4-support-and-debian-13-8-base",
+    "date": "Mon, 21 Dec 2026 13:35:31 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Mixxx 2.6 Open-Source DJ App Released with STEM File and AppImage Support",
+    "title_pt": "Mixxx 2.6 Open-Source DJ App Released with STEM File and AppImage Support",
+    "summary_en": "Mixxx 2.6 open-source virtual DJ software for performing live mixes is now available for download as a major update that brings many new features and improvements. \n The post  Mixxx 2.6 Open-Source DJ App Released with STEM File and AppImage Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Mixxx 2.6 open-source virtual DJ software for performing live mixes is now available for download as a major update that brings many new features and improvements. \n The post  Mixxx 2.6 Open-Source DJ App Released with STEM File and AppImage Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/mixxx-2-6-open-source-dj-app-released-with-stem-file-and-appimage-support",
+    "date": "Mon, 21 Dec 2026 12:32:23 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Darktable 5.8 Open-Source RAW Image Editor Released as a Major Update",
+    "title_pt": "Darktable 5.8 Open-Source RAW Image Editor Released as a Major Update",
+    "summary_en": "Darktable 5.8 open-source RAW image editor is now available for download with a new tone mapper for analog film simulation, support for new cameras, and much more. \n The post  Darktable 5.8 Open-Source RAW Image Editor Released as a Major Update  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Darktable 5.8 open-source RAW image editor is now available for download with a new tone mapper for analog film simulation, support for new cameras, and much more. \n The post  Darktable 5.8 Open-Source RAW Image Editor Released as a Major Update  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/darktable-5-8-open-source-raw-image-editor-released-as-a-major-update",
+    "date": "Mon, 21 Dec 2026 12:02:47 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Slackware-Based PorteuX 3.0 Is Out with Its Own Xfce Wayland Compositor, Linux 7.4",
+    "title_pt": "Slackware-Based PorteuX 3.0 Is Out with Its Own Xfce Wayland Compositor, Linux 7.4",
+    "summary_en": "PorteuX 3.0 Linux distribution based on Slackware is now available for download with Linux kernel 7.4, Xfce Wayland compositor, new installer, and many other changes. \n The post  Slackware-Based PorteuX 3.0 Is Out with Its Own Xfce Wayland Compositor, Linux 7.4  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "PorteuX 3.0 Linux distribution based on Slackware is now available for download with Linux kernel 7.4, Xfce Wayland compositor, new installer, and many other changes. \n The post  Slackware-Based PorteuX 3.0 Is Out with Its Own Xfce Wayland Compositor, Linux 7.4  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/slackware-based-porteux-3-0-is-out-with-its-own-xfce-wayland-compositor-linux-7-4",
+    "date": "Mon, 21 Dec 2026 11:31:05 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "OpenWrt 25.12.7 fixes critical vulnerability",
+    "title_pt": "OpenWrt 25.12.7 fixes critical vulnerability",
+    "summary_en": "Version\n25.12.7  of the OpenWrt router distribution has been released. This release\naddresses a number of security problems, including a flaw in the  uHTTPd  web server\nthat would allow anyone who can reach the web interface to run commands as root\nwithout authentication. OpenWrt's default firewall settings block access to\nuHTTPd from the WAN, but any attacker with access to the LAN or another ...",
+    "summary_pt": "Version\n25.12.7  of the OpenWrt router distribution has been released. This release\naddresses a number of security problems, including a flaw in the  uHTTPd  web server\nthat would allow anyone who can reach the web interface to run commands as root\nwithout authentication. OpenWrt's default firewall settings block access to\nuHTTPd from the WAN, but any attacker with access to the LAN or another ...",
+    "link": "https://lwn.net/Articles/1115634/",
+    "date": "Mon, 21 Dec 2026 19:48:17 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Git 2.98.0 released",
+    "title_pt": "Git 2.98.0 released",
+    "summary_en": "Git maintainer Junio Hamano has  announced \nGit 2.98.0, which includes contributions from 161 people—83 of whom are\nfirst-time contributors. A few of the notable changes include the addition of a\n squash  subcommand for  git history , a new  Git tutorial  written by  Julia Evans , more consistent command-line\ninterfaces, and more. See the announcement for full details. \n Astute readers may have...",
+    "summary_pt": "Git maintainer Junio Hamano has  announced \nGit 2.98.0, which includes contributions from 161 people—83 of whom are\nfirst-time contributors. A few of the notable changes include the addition of a\n squash  subcommand for  git history , a new  Git tutorial  written by  Julia Evans , more consistent command-line\ninterfaces, and more. See the announcement for full details. \n Astute readers may have...",
+    "link": "https://lwn.net/Articles/1115628/",
+    "date": "Mon, 21 Dec 2026 18:07:43 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] Some 7.4 kernel development statistics",
+    "title_pt": "[$] Some 7.4 kernel development statistics",
+    "summary_en": "The 7.4 kernel was  released \non December 20, as expected.  This was by far the busiest development cycle\nin the kernel project's long history; by the time it concluded,\n23,816 non-merge changesets has been pulled into the mainline,\nadding a net 755,000 lines of code to the kernel.  That is a rate of\nnearly 16 patches per hour for every hour of this 63-day development\ncycle.  The time has come ...",
+    "summary_pt": "The 7.4 kernel was  released \non December 20, as expected.  This was by far the busiest development cycle\nin the kernel project's long history; by the time it concluded,\n23,816 non-merge changesets has been pulled into the mainline,\nadding a net 755,000 lines of code to the kernel.  That is a rate of\nnearly 16 patches per hour for every hour of this 63-day development\ncycle.  The time has come ...",
+    "link": "https://lwn.net/Articles/1114209/",
+    "date": "Mon, 21 Dec 2026 15:19:30 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Darktable 5.8.0 released",
+    "title_pt": "Darktable 5.8.0 released",
+    "summary_en": "Version\n5.8.0  of the  Darktable  digital\nlight table and darkroom has been released. Notable changes in this release\ninclude a analog-film simulation tone mapper to give photos the look of real\nfilm, a long list of user-experience improvements, as well as support for\nWayland's  color-management\nprotocol . See the release notes for a full list of changes.",
+    "summary_pt": "Version\n5.8.0  of the  Darktable  digital\nlight table and darkroom has been released. Notable changes in this release\ninclude a analog-film simulation tone mapper to give photos the look of real\nfilm, a long list of user-experience improvements, as well as support for\nWayland's  color-management\nprotocol . See the release notes for a full list of changes.",
+    "link": "https://lwn.net/Articles/1115620/",
+    "date": "Mon, 21 Dec 2026 14:25:28 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Monday",
+    "title_pt": "Security updates for Monday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (php, php:7.4, and php:8.3),  Debian  (bubblewrap, chromium, davical, expat, fastnetmon, flatpak, ruby-graphql, symfony, and wordpress),  Fedora  (antiword, chromium, composer, dropbear, goaccess, golang, gosec, grub2, httpd, id3lib, kernel, knot, libcdio, mingw-djvulibre, moby-engine, NetworkManager, nextcloud, nginx, nginx-mod-brotli, nginx-mod...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (php, php:7.4, and php:8.3),  Debian  (bubblewrap, chromium, davical, expat, fastnetmon, flatpak, ruby-graphql, symfony, and wordpress),  Fedora  (antiword, chromium, composer, dropbear, goaccess, golang, gosec, grub2, httpd, id3lib, kernel, knot, libcdio, mingw-djvulibre, moby-engine, NetworkManager, nextcloud, nginx, nginx-mod-brotli, nginx-mod...",
+    "link": "https://lwn.net/Articles/1115619/",
+    "date": "Mon, 21 Dec 2026 14:15:50 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32",
+    "title_pt": "Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32",
+    "summary_en": "For those using cheap USB 3.0 flash drives with the common FAT32 file-system default, writing to them can be much faster when moving to the Linux 7.5 kernel thanks to a now-merged optimization...",
+    "summary_pt": "For those using cheap USB 3.0 flash drives with the common FAT32 file-system default, writing to them can be much faster when moving to the Linux 7.5 kernel thanks to a now-merged optimization...",
+    "link": "https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash",
+    "date": "Mon, 21 Dec 2026 15:06:31 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Gets Rid Of The Long Obsolete OMFS File-System",
+    "title_pt": "Linux 7.5 Gets Rid Of The Long Obsolete OMFS File-System",
+    "summary_en": "Linux 7.5 has gotten rid of the Optimized MPEG File-System \"OMFS\" as a file-system for consumer multimedia hardware from more than twenty years ago...",
+    "summary_pt": "Linux 7.5 has gotten rid of the Optimized MPEG File-System \"OMFS\" as a file-system for consumer multimedia hardware from more than twenty years ago...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Drops-OMFS",
+    "date": "Mon, 21 Dec 2026 14:35:22 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Git 2.98 Released In Closing In On Git 3.0",
+    "title_pt": "Git 2.98 Released In Closing In On Git 3.0",
+    "summary_en": "Succeeding the current Git 2.56 stable release today is now Git 2.98 in approaching the long-anticipated Git 3.0 release...",
+    "summary_pt": "Succeeding the current Git 2.56 stable release today is now Git 2.98 in approaching the long-anticipated Git 3.0 release...",
+    "link": "https://www.phoronix.com/news/Git-2.98-Released",
+    "date": "Mon, 21 Dec 2026 12:51:08 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Faster 4K Direct I/O Reads With Linux 7.5",
+    "title_pt": "Faster 4K Direct I/O Reads With Linux 7.5",
+    "summary_en": "In addition to the 8~21% faster listing of big directories under Linux 7.5, another VFS change merged for this new kernel is providing faster 4K reads when using direct I/O...",
+    "summary_pt": "In addition to the 8~21% faster listing of big directories under Linux 7.5, another VFS change merged for this new kernel is providing faster 4K reads when using direct I/O...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Faster-4K-Direct-Read",
+    "date": "Mon, 21 Dec 2026 12:39:53 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "UK IPO Opinions Sought In DisplayLink Patent Dispute With Open-Source Vino Driver",
+    "title_pt": "UK IPO Opinions Sought In DisplayLink Patent Dispute With Open-Source Vino Driver",
+    "summary_en": "Debuting earlier this year was the open-source Vino driver as an AI-assisted, reverse-engineered driver for modern DisplayLink hardware. DisplayLink owner Synapyics then used legal threats to block this open-source driver on alleged patent infringement. That led the Vino driver developer to take a stand against the allegations by re-publishing the open-source driver code with the alleged infrin...",
+    "summary_pt": "Debuting earlier this year was the open-source Vino driver as an AI-assisted, reverse-engineered driver for modern DisplayLink hardware. DisplayLink owner Synapyics then used legal threats to block this open-source driver on alleged patent infringement. That led the Vino driver developer to take a stand against the allegations by re-publishing the open-source driver code with the alleged infrin...",
+    "link": "https://www.phoronix.com/news/DisplayLink-Vino-UK-IPO-Opinion",
+    "date": "Mon, 21 Dec 2026 12:17:51 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Benchmarking The AI+Rust Created NVDRIVER Against Nouveau vs. NVIDIA R620 Linux GPU Drivers",
+    "title_pt": "Benchmarking The AI+Rust Created NVDRIVER Against Nouveau vs. NVIDIA R620 Linux GPU Drivers",
+    "summary_en": "Appearing last month was NVDRIVER as an AI generated, reverse-engineered open-source driver for NVIDIA GPUs on Linux. While there is already the upstream Nouveau open-source kernel driver reverse engineered for about the past two decades, the in-development Nova open-source upstream kernel driver being worked on by NVIDIA, and then NVIDIA's open-source out-of-tree driver the past few years, NVD...",
+    "summary_pt": "Appearing last month was NVDRIVER as an AI generated, reverse-engineered open-source driver for NVIDIA GPUs on Linux. While there is already the upstream Nouveau open-source kernel driver reverse engineered for about the past two decades, the in-development Nova open-source upstream kernel driver being worked on by NVIDIA, and then NVIDIA's open-source out-of-tree driver the past few years, NVD...",
+    "link": "https://www.phoronix.com/review/nvdriver-benchmarks",
+    "date": "Mon, 21 Dec 2026 09:40:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Introducing The Ability To Create + Open Directory In One Go",
+    "title_pt": "Linux 7.5 Introducing The Ability To Create + Open Directory In One Go",
+    "summary_en": "While the Linux kernel has supported the notion of creating a file and returning its file descriptor, for directories on Linux until now it has relied on first creating a directory and then opening it. But with Linux 7.5 is now the ability to create and open a directory in one-go...",
+    "summary_pt": "While the Linux kernel has supported the notion of creating a file and returning its file descriptor, for directories on Linux until now it has relied on first creating a directory and then opening it. But with Linux 7.5 is now the ability to create and open a directory in one-go...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Create-Open-Directory",
+    "date": "Mon, 21 Dec 2026 08:27:57 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "AMD's Open-Source FastFlowLM 1.0.17 Now Fully MIT Licensed Throughout",
+    "title_pt": "AMD's Open-Source FastFlowLM 1.0.17 Now Fully MIT Licensed Throughout",
+    "summary_en": "AMD's FastFlowLM software that is part of ROCm since earlier this year for running LLMs on Ryzen AI NPUs is now fully MIT-licensed throughout the entire codebase...",
+    "summary_pt": "AMD's FastFlowLM software that is part of ROCm since earlier this year for running LLMs on Ryzen AI NPUs is now fully MIT-licensed throughout the entire codebase...",
+    "link": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.17",
+    "date": "Mon, 21 Dec 2026 07:37:32 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Makes It 8~21% Faster Listing Big Directories",
+    "title_pt": "Linux 7.5 Makes It 8~21% Faster Listing Big Directories",
+    "summary_en": "Among the early pull requests that Linus Torvalds has already begun merging for the Linux 7.5 kernel are the many Virtual File-System (VFS) updates. This cycle the readdir changes for Linux 7.5 are particularly notable as it can make listing files in a directory much faster -- as much as 21% faster for directories with lots of files...",
+    "summary_pt": "Among the early pull requests that Linus Torvalds has already begun merging for the Linux 7.5 kernel are the many Virtual File-System (VFS) updates. This cycle the readdir changes for Linux 7.5 are particularly notable as it can make listing files in a directory much faster -- as much as 21% faster for directories with lots of files...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Listing-Big-Directory",
+    "date": "Mon, 21 Dec 2026 06:22:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Darktable 5.8 Released With Wayland Wide Gamut & HDR Support, MCP Server",
+    "title_pt": "Darktable 5.8 Released With Wayland Wide Gamut & HDR Support, MCP Server",
+    "summary_en": "Darktable 5.8 is out today as the newest feature update for this RAW photo app and photography workflow application. Very exciting for this leading open-source RAW photo app is having wide gamut and HDR color support on Wayland...",
+    "summary_pt": "Darktable 5.8 is out today as the newest feature update for this RAW photo app and photography workflow application. Very exciting for this leading open-source RAW photo app is having wide gamut and HDR color support on Wayland...",
+    "link": "https://www.phoronix.com/news/Darktable-5.8-Released",
+    "date": "Mon, 21 Dec 2026 06:18:51 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Merges Optimization Yielding 18x Time Reduction For Landlock Operation",
+    "title_pt": "Linux 7.5 Merges Optimization Yielding 18x Time Reduction For Landlock Operation",
+    "summary_en": "In addition to directory listings being 8~21% faster with already-merged VFS code for Linux 7.5, another one of the Virtual File-System pulls brought another heavy hitting optimization for those making use of the Landlock Linux Security Module (LSM)...",
+    "summary_pt": "In addition to directory listings being 8~21% faster with already-merged VFS code for Linux 7.5, another one of the Virtual File-System pulls brought another heavy hitting optimization for those making use of the Landlock Linux Security Module (LSM)...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Landlock-18x",
+    "date": "Mon, 21 Dec 2026 06:07:20 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Intel oneDNN 3.15 Promotes RISC-V From Experimental To Production",
+    "title_pt": "Intel oneDNN 3.15 Promotes RISC-V From Experimental To Production",
+    "summary_en": "Intel and the UXL Foundation today released a new version of oneDNN, their open-source library for deep learning operations focused on Intel CPUs and GPUs while also continuing to diversify the spectrum of non-Intel hardware supported too. With oneDNN 3.15, RISC-V processor support was moved from experimental to production rated...",
+    "summary_pt": "Intel and the UXL Foundation today released a new version of oneDNN, their open-source library for deep learning operations focused on Intel CPUs and GPUs while also continuing to diversify the spectrum of non-Intel hardware supported too. With oneDNN 3.15, RISC-V processor support was moved from experimental to production rated...",
+    "link": "https://www.phoronix.com/news/Intel-oneDNN-3.15",
+    "date": "Mon, 21 Dec 2026 05:50:41 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "GNU Linux-Libre 7.4 Kernel Is Now Available for Software Freedom Lovers",
     "title_pt": "GNU Linux-Libre 7.4 Kernel Is Now Available for Software Freedom Lovers",
     "summary_en": "GNU Linux-libre 7.4 kernel is now available for download for those who want to build a 100% free computer and seek 100% freedom for their PCs, based on Linux kernel 7.4. \n The post  GNU Linux-Libre 7.4 Kernel Is Now Available for Software Freedom Lovers  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
@@ -8791,212 +8998,5 @@
     "summary_pt": "With the Linux 7.4 kernel and also marked for back-porting to the v7.2 and v7.3 series is finally the ability to monitor temperature sensors on AMD 600 Series chipsets that launched alongside the Ryzen 7000 series processors...",
     "link": "https://www.phoronix.com/news/AMD-600-Series-Linux-Temp",
     "date": "Sun, 25 Oct 2026 06:14:00 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Google's C Binder Driver Removed With Rust Binder Ready For \"Few Billion Devices\"",
-    "title_pt": "Google's C Binder Driver Removed With Rust Binder Ready For \"Few Billion Devices\"",
-    "summary_en": "Linus Torvalds merged the \"char/misc\" changes for the Linux 7.4 kernel driver on Saturday. Most notable this cycle for char/misc is what's being removed: Google's C-written Binder driver has left the kernel with the Rust-based modern Binder driver ready to take for the role of being used by all future Android devices...",
-    "summary_pt": "Linus Torvalds merged the \"char/misc\" changes for the Linux 7.4 kernel driver on Saturday. Most notable this cycle for char/misc is what's being removed: Google's C-written Binder driver has left the kernel with the Rust-based modern Binder driver ready to take for the role of being used by all future Android devices...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Char-Misc",
-    "date": "Sun, 25 Oct 2026 05:59:30 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Linux 7.4 Block Updates Range From Floppy Disk Driver Fixes To Apple M4 NVMe Support",
-    "title_pt": "Linux 7.4 Block Updates Range From Floppy Disk Driver Fixes To Apple M4 NVMe Support",
-    "summary_en": "The Linux 7.4 block/storage and IO_uring updates were merged today for the ongoing merge window. With the breadth of Linux hardware support, the pull request varies from fixes to Linux's floppy driver to enabling support for NVMe storage on Apple M4 devices...",
-    "summary_pt": "The Linux 7.4 block/storage and IO_uring updates were merged today for the ongoing merge window. With the breadth of Linux hardware support, the pull request varies from fixes to Linux's floppy driver to enabling support for NVMe storage on Apple M4 devices...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Block",
-    "date": "Sat, 24 Oct 2026 20:42:28 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "SteamOS 3.9.5 Released With Linux 7.2 Kernel, KDE Plasma 6.7 Desktop & Other Updates",
-    "title_pt": "SteamOS 3.9.5 Released With Linux 7.2 Kernel, KDE Plasma 6.7 Desktop & Other Updates",
-    "summary_en": "On Friday Valve released SteamOS 3.9.5 as their first stable release in the SteamOS 3.9 series. This brings all the great improvements previously available in preview form with many package updates and other enhancements...",
-    "summary_pt": "On Friday Valve released SteamOS 3.9.5 as their first stable release in the SteamOS 3.9 series. This brings all the great improvements previously available in preview form with many package updates and other enhancements...",
-    "link": "https://www.phoronix.com/news/SteamOS-3.9.5",
-    "date": "Sat, 24 Oct 2026 14:54:10 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Linux's Early Boot-Time Physical Memory Allocator Sees Big Speed-Up: ~268s To ~50ms",
-    "title_pt": "Linux's Early Boot-Time Physical Memory Allocator Sees Big Speed-Up: ~268s To ~50ms",
-    "summary_en": "Sent out today for the Linux 7.4 kernel were a set of memblock improvements. Most notable is a performance optimization within mm/memblock.c that implements the kernel's early boot-time physical memory allocator that is used prior to the bring-up of the full page allocator...",
-    "summary_pt": "Sent out today for the Linux 7.4 kernel were a set of memblock improvements. Most notable is a performance optimization within mm/memblock.c that implements the kernel's early boot-time physical memory allocator that is used prior to the bring-up of the full page allocator...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-memblock",
-    "date": "Sat, 24 Oct 2026 09:00:00 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "systemd Merges Support For Rust Programs",
-    "title_pt": "systemd Merges Support For Rust Programs",
-    "summary_en": "As of today in systemd Git it's now possible for the systemd programs to be written in the Rust programming language as an alternative to C...",
-    "summary_pt": "As of today in systemd Git it's now possible for the systemd programs to be written in the Rust programming language as an alternative to C...",
-    "link": "https://www.phoronix.com/news/systemd-Merges-Rust-Programs",
-    "date": "Sat, 24 Oct 2026 07:11:00 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "539 MM Patches Merged For Linux 7.4 From Optimizations To More DAMON",
-    "title_pt": "539 MM Patches Merged For Linux 7.4 From Optimizations To More DAMON",
-    "summary_en": "Andrew Morton sent out the big set of memory management \"MM\" related patches for the Linux 7.4 merge window. This cycle it topped out at 539 total patches and a reviewed rate of 76%...",
-    "summary_pt": "Andrew Morton sent out the big set of memory management \"MM\" related patches for the Linux 7.4 merge window. This cycle it topped out at 539 total patches and a reviewed rate of 76%...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-MM",
-    "date": "Sat, 24 Oct 2026 07:05:56 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Wild 0.11 Linker Released - Now Able To Link Linux Kernel Modules, WASM By Default",
-    "title_pt": "Wild 0.11 Linker Released - Now Able To Link Linux Kernel Modules, WASM By Default",
-    "summary_en": "Wild 0.11 is out as the latest feature release of this very fast linker currently targeting Linux systems and focused on iterative development...",
-    "summary_pt": "Wild 0.11 is out as the latest feature release of this very fast linker currently targeting Linux systems and focused on iterative development...",
-    "link": "https://www.phoronix.com/news/Wild-0.11-Released",
-    "date": "Sat, 24 Oct 2026 06:12:15 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Linux 7.4 Graphics Driver Changes Headlined By AMDGPU HDMI 2.1 Features",
-    "title_pt": "Linux 7.4 Graphics Driver Changes Headlined By AMDGPU HDMI 2.1 Features",
-    "summary_en": "Merged overnight were all the Direct Rendering Manager (DRM) driver updates consisting of many kernel graphics/display driver improvements. Arguably most exciting with these updates for Linux 7.4 is the AMD Radeon (AMDGPU) driver seeing HDMI 2.1 FRL enabled by default along with other HDMI 2.1 features...",
-    "summary_pt": "Merged overnight were all the Direct Rendering Manager (DRM) driver updates consisting of many kernel graphics/display driver improvements. Arguably most exciting with these updates for Linux 7.4 is the AMD Radeon (AMDGPU) driver seeing HDMI 2.1 FRL enabled by default along with other HDMI 2.1 features...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Graphics-Drivers",
-    "date": "Sat, 24 Oct 2026 06:00:00 -0400"
-  },
-  {
-    "source": "Kernel.org",
-    "title_en": "next-20260910: linux-next",
-    "title_pt": "next-20260910: linux-next",
-    "summary_en": "Version: next-20260910  (linux-next) \n Released: 2026-09-10",
-    "summary_pt": "Versão: next-20260910 (linux-next) \n Lançado: 10/09/2026",
-    "link": "https://www.kernel.org/",
-    "date": "Thu, 10 Sep 2026 16:27:04 -0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Dave Airlie (blogspot): nouveau on nvidia spark GB10 - it's alive!",
-    "title_pt": "Dave Airlie (blogspot): nouveau no nvidia spark GB10 - está vivo!",
-    "summary_en": "After much back and forth and hoops jumping, I can finally reveal nouveau/nvk running on a NVIDIA Spark box.  This is running on a version of nouveau[1] that has a) ported to the 610 NVIDIA firmware  b) a bunch of display rework from Moham c) a bunch of 0 VRAM and L2 cache handling fixes d) spark boot support  e) spark display support  and NVK[2] with patches to handle gb10 depth/stencil differ...",
-    "summary_pt": "Depois de muitas idas e vindas e pulos, posso finalmente revelar o nouveau/nvk rodando em uma caixa NVIDIA Spark.  Ele está sendo executado em uma versão do nouveau[1] que tem a) portado para o firmware NVIDIA 610 b) um monte de retrabalhos de exibição de Moham c) um monte de correções de manipulação de cache L2 e 0 VRAM d) suporte a spark boot e) suporte a spark display e NVK[2] com patches para lidar com diferenças de profundidade/estêncil gb10...",
-    "link": "https://airlied.blogspot.com/2026/09/nouveau-on-nvidia-spark-gb10-its-alive.html",
-    "date": "Wed, 09 Sep 2026 19:56:34 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Matthew Garrett: SystemIO conflicts are not firmware bugs",
-    "title_pt": "Matthew Garrett: Conflitos SystemIO não são bugs de firmware",
-    "summary_en": "I’m looking at something entirely unrelated, but tripped over some search results that made me realise that a lot of people still think getting errors like  ACPI Warning: SystemIO range 0x0000000000001828-0x000000000000182F conflicts with OpRegion 0x0000000000001800-0x000000000000187F  indicate a firmware bug. This is generally untrue. We need to dive a little into what ACPI is to clarify why. ...",
-    "summary_pt": "Estou olhando para algo totalmente não relacionado, mas tropecei em alguns resultados de pesquisa que me fizeram perceber que muitas pessoas ainda pensam em receber erros como ACPI Warning: SystemIO range 0x0000000000001828-0x000000000000182F conflitos com OpRegion 0x000000000001800-0x00000000000187F indica um bug de firmware. Isso geralmente não é verdade. Precisamos nos aprofundar um pouco no que é ACPI para esclarecer o porquê. ...",
-    "link": "https://codon.org.uk/~mjg59/blog/p/systemio-conflicts-are-not-firmware-bugs/",
-    "date": "Wed, 09 Sep 2026 18:15:55 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Matthew Garrett: Hooking an old magicJack adapter to modern Asterisk",
-    "title_pt": "Matthew Garrett: Conectando um antigo adaptador magicJack ao Asterisk moderno",
-    "summary_en": "I’m on a VPN setup with several friends that, obviously, includes a VoIP\nnetwork. I also have an old\n magicJack  adapter and a deep and\nabiding need to use hardware in ways I should not. There was obvious synergy\nhere. \n Plugging in the magicJack gives a USB vendor id of 0x06e6, which belonged to\na company called TigerJet who made a range of chips for hooking up phones to\ncomputers, either via ...",
-    "summary_pt": "Estou em uma configuração de VPN com vários amigos que, obviamente, inclui VoIP\nrede. Eu também tenho um antigo\n adaptador magicJack e um profundo e\nnecessidade permanente de usar hardware de maneiras que eu não deveria. Houve uma sinergia óbvia\naqui. \n Conectar o magicJack fornece um ID de fornecedor USB 0x06e6, que pertencia a\numa empresa chamada TigerJet que fabricava uma série de chips para conectar telefones a\ncomputadores, seja via ...",
-    "link": "https://codon.org.uk/~mjg59/blog/p/hooking-an-old-magicjack-adapter-to-modern-asterisk/",
-    "date": "Wed, 26 Aug 2026 04:04:17 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Linux Plumbers Conference: Linux Plumbers Conference 2026 is now SOLD OUT!",
-    "title_pt": "Conferência de encanadores Linux: Conferência de encanadores Linux 2026 já está ESGOTADA!",
-    "summary_en": "It has become a trend for us now. Linux Plumbers Conference 2026 that is to be held in Prague on October 5th through to the 7th is now sold out. But do not fret, you may still be able to attend, but to do so, you will need to add yourself to the  wait-list . \n Please note that the wait-list is a priority ordered list but adding yourself early still does help. The highest priority is for people ...",
-    "summary_pt": "Tornou-se uma tendência para nós agora. A Linux Plumbers Conference 2026, que será realizada em Praga de 5 a 7 de outubro, já está esgotada. Mas não se preocupe, você ainda poderá comparecer, mas para isso precisará se adicionar à lista de espera. \n Observe que a lista de espera é uma lista ordenada por prioridade, mas adicionar-se antecipadamente ainda ajuda. A maior prioridade é para as pessoas...",
-    "link": "https://lpc.events/blog/current/index.php/2026/08/15/linux-plumbers-conference-2026-is-now-sold-out/",
-    "date": "Sat, 15 Aug 2026 14:25:39 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Linux Plumbers Conference: Microconference Topic CfP is coming to an End",
-    "title_pt": "Conferência de encanadores Linux: Tópico de microconferência CfP está chegando ao fim",
-    "summary_en": "This Friday (August 7th) is the last day to submit a topic to any of the Microconferences. If you have something interesting to discuss at a Microconference, do not hesitate,  submit now ! It’s also a good idea to reread  The Ideal Microconference Topic Session . Notifications for accepted and rejected topics will happen on or before August 21st.",
-    "summary_pt": "This Friday (August 7th) is the last day to submit a topic to any of the Microconferences. If you have something interesting to discuss at a Microconference, do not hesitate,  submit now ! It’s also a good idea to reread  The Ideal Microconference Topic Session . Notifications for accepted and rejected topics will happen on or before August 21st.",
-    "link": "https://lpc.events/blog/current/index.php/2026/08/05/microconference-topic-cfp-is-coming-to-an-end/",
-    "date": "Wed, 05 Aug 2026 19:52:22 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Linux Plumbers Conference: Linux Plumbers Conference Registration is now Open",
-    "title_pt": "Linux Plumbers Conference: Linux Plumbers Conference Registration is now Open",
-    "summary_en": "We’re pleased to announce Linux Plumbers Conference registration is now open. Please see our  attend  page for details.",
-    "summary_pt": "We’re pleased to announce Linux Plumbers Conference registration is now open. Please see our  attend  page for details.",
-    "link": "https://lpc.events/blog/current/index.php/2026/07/24/linux-plumbers-conference-registration-is-now-open/",
-    "date": "Fri, 24 Jul 2026 16:05:03 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Matthew Garrett: Securing agentic identity",
-    "title_pt": "Matthew Garrett: Securing agentic identity",
-    "summary_en": "As is the case for many people working in the security industry, the last\nfew months of my life have been focused on dealing with people wanting to\nuse LLMs everywhere. From an enterprise security perspective that’s not an\ninherent problem - what’s more of a problem is that people want those agents\nto have access to resources like their calendar and email and so on, and now\nwe have somewhat non...",
-    "summary_pt": "As is the case for many people working in the security industry, the last\nfew months of my life have been focused on dealing with people wanting to\nuse LLMs everywhere. From an enterprise security perspective that’s not an\ninherent problem - what’s more of a problem is that people want those agents\nto have access to resources like their calendar and email and so on, and now\nwe have somewhat non...",
-    "link": "https://codon.org.uk/~mjg59/blog/p/securing-agentic-identity/",
-    "date": "Fri, 03 Jul 2026 00:38:23 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Matthew Garrett: Preventing token theft",
-    "title_pt": "Matthew Garrett: Preventing token theft",
-    "summary_en": "When you log into a service you’re given an authentication token. Each\nfurther request to the site includes that token, allowing the server to\nfigure out who you are and ensuring that you have access to your\ndata. Depending on site policy, this token may either be stored in memory\n(and so vanish if you restart your browser) or disk. The token is the proof\nof your identity. As far as the site is...",
-    "summary_pt": "When you log into a service you’re given an authentication token. Each\nfurther request to the site includes that token, allowing the server to\nfigure out who you are and ensuring that you have access to your\ndata. Depending on site policy, this token may either be stored in memory\n(and so vanish if you restart your browser) or disk. The token is the proof\nof your identity. As far as the site is...",
-    "link": "https://codon.org.uk/~mjg59/blog/p/preventing-token-theft/",
-    "date": "Thu, 02 Jul 2026 02:23:45 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Dave Airlie (blogspot): Appearing on the Software Engineering Radio Podcast",
-    "title_pt": "Dave Airlie (blogspot): Appearing on the Software Engineering Radio Podcast",
-    "summary_en": "Software Engineering Radio is a podcast for people in IT/development with over 700 episodes across many topics over 20 years. They haven't touched on the Linux kernel much. I was invited on as part of my role at Red Hat as a Distinguished Engineer, but the podcast is really an insight into kernel maintenance, in graphics and beyond, touching on the scope and scale of the project. It was my firs...",
-    "summary_pt": "Software Engineering Radio is a podcast for people in IT/development with over 700 episodes across many topics over 20 years. They haven't touched on the Linux kernel much. I was invited on as part of my role at Red Hat as a Distinguished Engineer, but the podcast is really an insight into kernel maintenance, in graphics and beyond, touching on the scope and scale of the project. It was my firs...",
-    "link": "https://airlied.blogspot.com/2026/06/appearing-on-software-engineering-radio.html",
-    "date": "Thu, 04 Jun 2026 00:05:46 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Linux Plumbers Conference: All Microconferences have now been accepted!",
-    "title_pt": "Linux Plumbers Conference: All Microconferences have now been accepted!",
-    "summary_en": "Hello Linux Plumbers community! \n All Microconferences have now been accepted. Please go ahead and  take a look at them  and if you find something you would like to discuss, please submit a contribution. To do so, go to the  Call for Proposals page , select the  Submit new abstract  button, add your discussion topic and submit. Make sure to select the proper Microconference in the  Track  field...",
-    "summary_pt": "Olá comunidade de encanadores Linux! \n Todas as microconferências já foram aceitas. Por favor, vá em frente e dê uma olhada neles e se você encontrar algo que gostaria de discutir, envie uma contribuição. Para isso, acesse a página Chamada de Propostas, selecione o botão Enviar novo resumo, adicione seu tema de discussão e envie. Certifique-se de selecionar a Microconferência adequada no campo Rastrear...",
-    "link": "https://lpc.events/blog/current/index.php/2026/06/01/all-microconferences-have-now-been-accepted/",
-    "date": "Mon, 01 Jun 2026 20:25:06 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Linux Plumbers Conference: Changes to Registration Availability for 2026",
-    "title_pt": "Linux Plumbers Conference: Changes to Registration Availability for 2026",
-    "summary_en": "As most of you are painfully aware, Linux Plumbers Conference registrations can run out very fast (yes, we got lots of complaints last year).  This year, we’re taking a couple of steps to alleviate the issue.  Firstly, we’re expanding the venue size in Prague to match the number of attendees we got in Vienna (800) which will hopefully mean we have more than enough places to keep registration op...",
-    "summary_pt": "As most of you are painfully aware, Linux Plumbers Conference registrations can run out very fast (yes, we got lots of complaints last year).  This year, we’re taking a couple of steps to alleviate the issue.  Firstly, we’re expanding the venue size in Prague to match the number of attendees we got in Vienna (800) which will hopefully mean we have more than enough places to keep registration op...",
-    "link": "https://lpc.events/blog/current/index.php/2026/04/06/changes-to-registration-availability-for-2026/",
-    "date": "Mon, 06 Apr 2026 16:13:03 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Dave Airlie (blogspot): drm subsystem contributor numbers",
-    "title_pt": "Dave Airlie (blogspot): drm subsystem contributor numbers",
-    "summary_en": "I'm doing a podcast recording this week, so I wanted to run some numbers so I could have some facts rather than feels. It turns out my feels were off by a factor of 3 or so. If asked, I've always said the contributor count to the drm subsystem is probably in the 100 or so developers per release cycle. Did the simplest: git log --format='%aN' v6.14..v6.15 drivers/gpu/drm/ include/uapi/drm/ inclu...",
-    "summary_pt": "I'm doing a podcast recording this week, so I wanted to run some numbers so I could have some facts rather than feels. It turns out my feels were off by a factor of 3 or so. If asked, I've always said the contributor count to the drm subsystem is probably in the 100 or so developers per release cycle. Did the simplest: git log --format='%aN' v6.14..v6.15 drivers/gpu/drm/ include/uapi/drm/ inclu...",
-    "link": "https://airlied.blogspot.com/2026/04/drm-subsystem-contributor-numbers.html",
-    "date": "Wed, 01 Apr 2026 20:59:25 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Matthew Garrett: Self hosting as much of my online presence as practical",
-    "title_pt": "Matthew Garrett: Self hosting as much of my online presence as practical",
-    "summary_en": "Because I am bad at giving up on things, I’ve been running my own email\nserver for over 20 years. Some of that time it’s been a PC at the end of a\nDSL line, some of that time it’s been a Mac Mini in a data centre, and some\nof that time it’s been a hosted VM. Last year I decided to bring it in\nhouse, and since then I’ve been gradually consolidating as much of the rest\nof my online presence as po...",
-    "summary_pt": "Because I am bad at giving up on things, I’ve been running my own email\nserver for over 20 years. Some of that time it’s been a PC at the end of a\nDSL line, some of that time it’s been a Mac Mini in a data centre, and some\nof that time it’s been a hosted VM. Last year I decided to bring it in\nhouse, and since then I’ve been gradually consolidating as much of the rest\nof my online presence as po...",
-    "link": "https://codon.org.uk/~mjg59/blog/p/self-hosting-as-much-of-my-online-presence-as-practical/",
-    "date": "Wed, 01 Apr 2026 02:35:43 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Linux Plumbers Conference: Submission time for Linux Plumbers 2026",
-    "title_pt": "Linux Plumbers Conference: Submission time for Linux Plumbers 2026",
-    "summary_en": "Submissions for the Refereed Track, Kernel Summit, BoF and Microconferences are now  open . Linux Plumbers will be held this year in Prague, Czechia from October 5-7th. \n The  Refereed presentations  are 45 minutes in length (Talk+Q&A) and should focus on a specific aspect of the “plumbing” in a Linux ecosystem. Examples of Linux plumbing include core kernel subsystems, init systems, core libra...",
-    "summary_pt": "Submissions for the Refereed Track, Kernel Summit, BoF and Microconferences are now  open . Linux Plumbers will be held this year in Prague, Czechia from October 5-7th. \n The  Refereed presentations  are 45 minutes in length (Talk+Q&A) and should focus on a specific aspect of the “plumbing” in a Linux ecosystem. Examples of Linux plumbing include core kernel subsystems, init systems, core libra...",
-    "link": "https://lpc.events/blog/current/index.php/2026/03/23/submission-time-for-linux-plumbers-2026/",
-    "date": "Mon, 23 Mar 2026 20:51:32 +0000"
   }
 ]
