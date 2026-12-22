@@ -1,5 +1,131 @@
 [
   {
+    "source": "Kernel.org",
+    "title_en": "next-20261221: linux-next",
+    "title_pt": "next-20261221: linux-next",
+    "summary_en": "Version: next-20261221  (linux-next) \n Released: 2026-12-21",
+    "summary_pt": "Version: next-20261221  (linux-next) \n Released: 2026-12-21",
+    "link": "https://www.kernel.org/",
+    "date": "Mon, 21 Dec 2026 17:02:10 -0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Dave Airlie (blogspot): nouveau on nvidia spark GB10 - it's alive!",
+    "title_pt": "Dave Airlie (blogspot): nouveau on nvidia spark GB10 - it's alive!",
+    "summary_en": "After much back and forth and hoops jumping, I can finally reveal nouveau/nvk running on a NVIDIA Spark box.  This is running on a version of nouveau[1] that has a) ported to the 610 NVIDIA firmware  b) a bunch of display rework from Moham c) a bunch of 0 VRAM and L2 cache handling fixes d) spark boot support  e) spark display support  and NVK[2] with patches to handle gb10 depth/stencil differ...",
+    "summary_pt": "After much back and forth and hoops jumping, I can finally reveal nouveau/nvk running on a NVIDIA Spark box.  This is running on a version of nouveau[1] that has a) ported to the 610 NVIDIA firmware  b) a bunch of display rework from Moham c) a bunch of 0 VRAM and L2 cache handling fixes d) spark boot support  e) spark display support  and NVK[2] with patches to handle gb10 depth/stencil differ...",
+    "link": "https://airlied.blogspot.com/2026/09/nouveau-on-nvidia-spark-gb10-its-alive.html",
+    "date": "Wed, 09 Sep 2026 19:56:34 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Matthew Garrett: SystemIO conflicts are not firmware bugs",
+    "title_pt": "Matthew Garrett: SystemIO conflicts are not firmware bugs",
+    "summary_en": "I’m looking at something entirely unrelated, but tripped over some search results that made me realise that a lot of people still think getting errors like  ACPI Warning: SystemIO range 0x0000000000001828-0x000000000000182F conflicts with OpRegion 0x0000000000001800-0x000000000000187F  indicate a firmware bug. This is generally untrue. We need to dive a little into what ACPI is to clarify why. ...",
+    "summary_pt": "I’m looking at something entirely unrelated, but tripped over some search results that made me realise that a lot of people still think getting errors like  ACPI Warning: SystemIO range 0x0000000000001828-0x000000000000182F conflicts with OpRegion 0x0000000000001800-0x000000000000187F  indicate a firmware bug. This is generally untrue. We need to dive a little into what ACPI is to clarify why. ...",
+    "link": "https://codon.org.uk/~mjg59/blog/p/systemio-conflicts-are-not-firmware-bugs/",
+    "date": "Wed, 09 Sep 2026 18:15:55 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Matthew Garrett: Hooking an old magicJack adapter to modern Asterisk",
+    "title_pt": "Matthew Garrett: Hooking an old magicJack adapter to modern Asterisk",
+    "summary_en": "I’m on a VPN setup with several friends that, obviously, includes a VoIP\nnetwork. I also have an old\n magicJack  adapter and a deep and\nabiding need to use hardware in ways I should not. There was obvious synergy\nhere. \n Plugging in the magicJack gives a USB vendor id of 0x06e6, which belonged to\na company called TigerJet who made a range of chips for hooking up phones to\ncomputers, either via ...",
+    "summary_pt": "I’m on a VPN setup with several friends that, obviously, includes a VoIP\nnetwork. I also have an old\n magicJack  adapter and a deep and\nabiding need to use hardware in ways I should not. There was obvious synergy\nhere. \n Plugging in the magicJack gives a USB vendor id of 0x06e6, which belonged to\na company called TigerJet who made a range of chips for hooking up phones to\ncomputers, either via ...",
+    "link": "https://codon.org.uk/~mjg59/blog/p/hooking-an-old-magicjack-adapter-to-modern-asterisk/",
+    "date": "Wed, 26 Aug 2026 04:04:17 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Linux Plumbers Conference: Linux Plumbers Conference 2026 is now SOLD OUT!",
+    "title_pt": "Linux Plumbers Conference: Linux Plumbers Conference 2026 is now SOLD OUT!",
+    "summary_en": "It has become a trend for us now. Linux Plumbers Conference 2026 that is to be held in Prague on October 5th through to the 7th is now sold out. But do not fret, you may still be able to attend, but to do so, you will need to add yourself to the  wait-list . \n Please note that the wait-list is a priority ordered list but adding yourself early still does help. The highest priority is for people ...",
+    "summary_pt": "It has become a trend for us now. Linux Plumbers Conference 2026 that is to be held in Prague on October 5th through to the 7th is now sold out. But do not fret, you may still be able to attend, but to do so, you will need to add yourself to the  wait-list . \n Please note that the wait-list is a priority ordered list but adding yourself early still does help. The highest priority is for people ...",
+    "link": "https://lpc.events/blog/current/index.php/2026/08/15/linux-plumbers-conference-2026-is-now-sold-out/",
+    "date": "Sat, 15 Aug 2026 14:25:39 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Linux Plumbers Conference: Microconference Topic CfP is coming to an End",
+    "title_pt": "Linux Plumbers Conference: Microconference Topic CfP is coming to an End",
+    "summary_en": "This Friday (August 7th) is the last day to submit a topic to any of the Microconferences. If you have something interesting to discuss at a Microconference, do not hesitate,  submit now ! It’s also a good idea to reread  The Ideal Microconference Topic Session . Notifications for accepted and rejected topics will happen on or before August 21st.",
+    "summary_pt": "This Friday (August 7th) is the last day to submit a topic to any of the Microconferences. If you have something interesting to discuss at a Microconference, do not hesitate,  submit now ! It’s also a good idea to reread  The Ideal Microconference Topic Session . Notifications for accepted and rejected topics will happen on or before August 21st.",
+    "link": "https://lpc.events/blog/current/index.php/2026/08/05/microconference-topic-cfp-is-coming-to-an-end/",
+    "date": "Wed, 05 Aug 2026 19:52:22 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Linux Plumbers Conference: Linux Plumbers Conference Registration is now Open",
+    "title_pt": "Linux Plumbers Conference: Linux Plumbers Conference Registration is now Open",
+    "summary_en": "We’re pleased to announce Linux Plumbers Conference registration is now open. Please see our  attend  page for details.",
+    "summary_pt": "We’re pleased to announce Linux Plumbers Conference registration is now open. Please see our  attend  page for details.",
+    "link": "https://lpc.events/blog/current/index.php/2026/07/24/linux-plumbers-conference-registration-is-now-open/",
+    "date": "Fri, 24 Jul 2026 16:05:03 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Matthew Garrett: Securing agentic identity",
+    "title_pt": "Matthew Garrett: Securing agentic identity",
+    "summary_en": "As is the case for many people working in the security industry, the last\nfew months of my life have been focused on dealing with people wanting to\nuse LLMs everywhere. From an enterprise security perspective that’s not an\ninherent problem - what’s more of a problem is that people want those agents\nto have access to resources like their calendar and email and so on, and now\nwe have somewhat non...",
+    "summary_pt": "As is the case for many people working in the security industry, the last\nfew months of my life have been focused on dealing with people wanting to\nuse LLMs everywhere. From an enterprise security perspective that’s not an\ninherent problem - what’s more of a problem is that people want those agents\nto have access to resources like their calendar and email and so on, and now\nwe have somewhat non...",
+    "link": "https://codon.org.uk/~mjg59/blog/p/securing-agentic-identity/",
+    "date": "Fri, 03 Jul 2026 00:38:23 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Matthew Garrett: Preventing token theft",
+    "title_pt": "Matthew Garrett: Preventing token theft",
+    "summary_en": "When you log into a service you’re given an authentication token. Each\nfurther request to the site includes that token, allowing the server to\nfigure out who you are and ensuring that you have access to your\ndata. Depending on site policy, this token may either be stored in memory\n(and so vanish if you restart your browser) or disk. The token is the proof\nof your identity. As far as the site is...",
+    "summary_pt": "When you log into a service you’re given an authentication token. Each\nfurther request to the site includes that token, allowing the server to\nfigure out who you are and ensuring that you have access to your\ndata. Depending on site policy, this token may either be stored in memory\n(and so vanish if you restart your browser) or disk. The token is the proof\nof your identity. As far as the site is...",
+    "link": "https://codon.org.uk/~mjg59/blog/p/preventing-token-theft/",
+    "date": "Thu, 02 Jul 2026 02:23:45 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Dave Airlie (blogspot): Appearing on the Software Engineering Radio Podcast",
+    "title_pt": "Dave Airlie (blogspot): Appearing on the Software Engineering Radio Podcast",
+    "summary_en": "Software Engineering Radio is a podcast for people in IT/development with over 700 episodes across many topics over 20 years. They haven't touched on the Linux kernel much. I was invited on as part of my role at Red Hat as a Distinguished Engineer, but the podcast is really an insight into kernel maintenance, in graphics and beyond, touching on the scope and scale of the project. It was my firs...",
+    "summary_pt": "Software Engineering Radio is a podcast for people in IT/development with over 700 episodes across many topics over 20 years. They haven't touched on the Linux kernel much. I was invited on as part of my role at Red Hat as a Distinguished Engineer, but the podcast is really an insight into kernel maintenance, in graphics and beyond, touching on the scope and scale of the project. It was my firs...",
+    "link": "https://airlied.blogspot.com/2026/06/appearing-on-software-engineering-radio.html",
+    "date": "Thu, 04 Jun 2026 00:05:46 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Prepares Attestation Subsystem",
+    "title_pt": "Linux 7.5 Prepares Attestation Subsystem",
+    "summary_en": "The Linux Trusted Security Module (TSM) changes merged today for the Linux 7.5 kernel have laid out the initial Attestation Subsystem...",
+    "summary_pt": "The Linux Trusted Security Module (TSM) changes merged today for the Linux 7.5 kernel have laid out the initial Attestation Subsystem...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem",
+    "date": "Mon, 21 Dec 2026 21:00:44 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code",
+    "title_pt": "Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code",
+    "summary_en": "While safe Rust code is designed to completely prevent the possibility of data races at compile-time thanks to its design with borrowing rules, traits, and enforced sync primitives, in practice for Rust code within the Linux kernel it's not completely protected. But with Linux 7.5 it will be more safe than the status quo thanks to Kernel Concurrency Sanitizer \"KCSAN\" support for Rust...",
+    "summary_pt": "While safe Rust code is designed to completely prevent the possibility of data races at compile-time thanks to its design with borrowing rules, traits, and enforced sync primitives, in practice for Rust code within the Linux kernel it's not completely protected. But with Linux 7.5 it will be more safe than the status quo thanks to Kernel Concurrency Sanitizer \"KCSAN\" support for Rust...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust",
+    "date": "Mon, 21 Dec 2026 20:35:15 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Intel's Open-Source Mesa Graphics Driver Code Enables FP8 For Nova Lake P / Xe35",
+    "title_pt": "Intel's Open-Source Mesa Graphics Driver Code Enables FP8 For Nova Lake P / Xe35",
+    "summary_en": "The latest open-source Intel Mesa graphics driver improvements to land in the mainline codebase prior to closing out 2026 is getting ready the FP8 support debuting with the Intel Xe35 graphics IP version, which is found initially for Nova Lake P and Crescent Island (Intel GPU D Series) hardware...",
+    "summary_pt": "The latest open-source Intel Mesa graphics driver improvements to land in the mainline codebase prior to closing out 2026 is getting ready the FP8 support debuting with the Intel Xe35 graphics IP version, which is found initially for Nova Lake P and Crescent Island (Intel GPU D Series) hardware...",
+    "link": "https://www.phoronix.com/news/Intel-Mesa-Xe35-FP8",
+    "date": "Mon, 21 Dec 2026 20:20:02 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape",
+    "title_pt": "Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape",
+    "summary_en": "Linux 7.5 landed a patch today so VMScape security mitigations are no longer unnecessarily applied to new AMD Zen 6 Ryzen and EPYC processors...",
+    "summary_pt": "Linux 7.5 landed a patch today so VMScape security mitigations are no longer unnecessarily applied to new AMD Zen 6 Ryzen and EPYC processors...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape",
+    "date": "Mon, 21 Dec 2026 17:42:29 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase",
     "title_pt": "Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase",
@@ -8872,131 +8998,5 @@
     "summary_pt": "Nix flakes  are an\nexperimental feature of the  Nix package-management\ntool  designed to build projects in a more self-contained and reproducible\nway. Despite the feature's experimental status, it has become increasingly\npopular for open-source projects to publish  flake.nix  files that offer\npredefined development environments and build automation even when those\nrepositories may not offer an ...",
     "link": "https://lwn.net/Articles/1094226/",
     "date": "Wed, 21 Oct 2026 14:33:54 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "PHP patches released for two critical RCEs",
-    "title_pt": "PHP patches released for two critical RCEs",
-    "summary_en": "The PHP project has  published  PHP\nversions  8.5.12 ,\n 8.4.27 ,  8.3.36  and  8.2.35  to address\ntwo critical vulnerabilities that could allow unauthenticated remote code\nexecution. \n \n Who is at risk:  all PHP installations serving web requests,\nincluding PHP-FPM, Apache with mod_php, php-cgi, FrankenPHP and LiteSpeed. We\nconsider the risk highest for mod_php, with a demonstrated exploit wher...",
-    "summary_pt": "The PHP project has  published  PHP\nversions  8.5.12 ,\n 8.4.27 ,  8.3.36  and  8.2.35  to address\ntwo critical vulnerabilities that could allow unauthenticated remote code\nexecution. \n \n Who is at risk:  all PHP installations serving web requests,\nincluding PHP-FPM, Apache with mod_php, php-cgi, FrankenPHP and LiteSpeed. We\nconsider the risk highest for mod_php, with a demonstrated exploit wher...",
-    "link": "https://lwn.net/Articles/1102014/",
-    "date": "Wed, 21 Oct 2026 13:53:18 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Four stable kernels for Wednesday",
-    "title_pt": "Four stable kernels for Wednesday",
-    "summary_en": "Greg Kroah-Hartman has announced the release of the  7.2.12 ,\n 6.18.58 ,\n 6.12.114 , and \n 6.6.160  stable kernels. Each contains a number\nof important fixes; users are advised to upgrade.",
-    "summary_pt": "Greg Kroah-Hartman has announced the release of the  7.2.12 ,\n 6.18.58 ,\n 6.12.114 , and \n 6.6.160  stable kernels. Each contains a number\nof important fixes; users are advised to upgrade.",
-    "link": "https://lwn.net/Articles/1101758/",
-    "date": "Wed, 21 Oct 2026 13:24:25 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Nouveau-DKMS Aims For Better NVIDIA Open-Source Experience On Old GPUs",
-    "title_pt": "Nouveau-DKMS Aims For Better NVIDIA Open-Source Experience On Old GPUs",
-    "summary_en": "Nouveau-DKMS is in development as an out-of-tree spin-off of the open-source NVIDIA \"Nouveau\" driver focused on providing better support for NVIDIA GeForce 400/500 \"Fermi\" series graphics processors and potentially other generations too pre-Turing where the modern Nova driver is in development by NVIDIA...",
-    "summary_pt": "Nouveau-DKMS is in development as an out-of-tree spin-off of the open-source NVIDIA \"Nouveau\" driver focused on providing better support for NVIDIA GeForce 400/500 \"Fermi\" series graphics processors and potentially other generations too pre-Turing where the modern Nova driver is in development by NVIDIA...",
-    "link": "https://www.phoronix.com/news/Nouveau-DKMS",
-    "date": "Mon, 26 Oct 2026 08:24:01 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Linux 7.4 Begins Employing New \"Core MM\" Tree",
-    "title_pt": "Linux 7.4 Begins Employing New \"Core MM\" Tree",
-    "summary_en": "Core memory management patches to the Linux kernel have typically been routed to mainline via Andrew Morton's \"MM\" branch, which is where also a variety of broader memory management related patches are also queued like all the ongoing work to DAMON/DAMOS. Kernel maintainers have now agreed to a new \"Core MM\" tree as the home for all of the core memory management changes moving forward...",
-    "summary_pt": "Core memory management patches to the Linux kernel have typically been routed to mainline via Andrew Morton's \"MM\" branch, which is where also a variety of broader memory management related patches are also queued like all the ongoing work to DAMON/DAMOS. Kernel maintainers have now agreed to a new \"Core MM\" tree as the home for all of the core memory management changes moving forward...",
-    "link": "https://www.phoronix.com/news/Linux-Core-MM-Tree",
-    "date": "Mon, 26 Oct 2026 07:42:27 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Linux Fixes AMD Ryzen AI 9 HX 370 Regression Due To Cache Aware Scheduling",
-    "title_pt": "Linux Fixes AMD Ryzen AI 9 HX 370 Regression Due To Cache Aware Scheduling",
-    "summary_en": "Merged for Linux 7.4 Git and marked for back-porting to Linux 7.2/7.3 stable is a regression fix affecting at least the AMD Ryzen AI 9 HX 370 \"Strix Point\" laptop SoC when making use of Cache Aware Scheduling...",
-    "summary_pt": "Merged for Linux 7.4 Git and marked for back-porting to Linux 7.2/7.3 stable is a regression fix affecting at least the AMD Ryzen AI 9 HX 370 \"Strix Point\" laptop SoC when making use of Cache Aware Scheduling...",
-    "link": "https://www.phoronix.com/news/Linux-CAS-Regression-AMD-HX-370",
-    "date": "Mon, 26 Oct 2026 06:22:28 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Moxnox: NT-Like, POSIX-Compatible Hobby OS Running Atop Btrfs",
-    "title_pt": "Moxnox: NT-Like, POSIX-Compatible Hobby OS Running Atop Btrfs",
-    "summary_en": "Open-source developer Mark Harmstone who is known for his work on developing a Btrfs file-system driver for Windows has spent the past few years working on a new hobby operating system. Moxnox is an NT-like, POSIX-compatible operating system...",
-    "summary_pt": "Open-source developer Mark Harmstone who is known for his work on developing a Btrfs file-system driver for Windows has spent the past few years working on a new hobby operating system. Moxnox is an NT-like, POSIX-compatible operating system...",
-    "link": "https://www.phoronix.com/news/Moxnox-OS",
-    "date": "Mon, 26 Oct 2026 06:04:34 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "EXT4 Lands Optional Buffered IOmap For Significant Performance Win With Large Writes",
-    "title_pt": "EXT4 Lands Optional Buffered IOmap For Significant Performance Win With Large Writes",
-    "summary_en": "The EXT4 file-system changes were merged Sunday night for the ongoing Linux 7.4 merge window. The headline feature of EXT4 in this new kernel version is opt-in support for buffered IOmap usage that can lead to \"significant\" performance improvements for large writes...",
-    "summary_pt": "The EXT4 file-system changes were merged Sunday night for the ongoing Linux 7.4 merge window. The headline feature of EXT4 in this new kernel version is opt-in support for buffered IOmap usage that can lead to \"significant\" performance improvements for large writes...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-EXT4",
-    "date": "Mon, 26 Oct 2026 05:53:55 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Redox OS Landed Nice Performance Improvements In September",
-    "title_pt": "Redox OS Landed Nice Performance Improvements In September",
-    "summary_en": "The Rust-based open-source operating system Redox OS had a very eventful September as they outlined in a status update published this weekend...",
-    "summary_pt": "The Rust-based open-source operating system Redox OS had a very eventful September as they outlined in a status update published this weekend...",
-    "link": "https://www.phoronix.com/news/Redox-OS-September-2026",
-    "date": "Sun, 25 Oct 2026 20:24:45 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "New Wayland Protocol Proposed For VNC/Remote Software",
-    "title_pt": "New Wayland Protocol Proposed For VNC/Remote Software",
-    "summary_en": "Prominent Wayland developer Simon Ser sent out a merge request today for introducing the new ext-transient-output protocol. With ext-transient-output, it's intent is for helping remoting software like VNC servers in a Wayland world...",
-    "summary_pt": "Prominent Wayland developer Simon Ser sent out a merge request today for introducing the new ext-transient-output protocol. With ext-transient-output, it's intent is for helping remoting software like VNC servers in a Wayland world...",
-    "link": "https://www.phoronix.com/news/Wayland-ext-transient-output",
-    "date": "Sun, 25 Oct 2026 11:05:18 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Linux 7.4 Sound Changes Merged: \"The AI Flood Continues\"",
-    "title_pt": "Linux 7.4 Sound Changes Merged: \"The AI Flood Continues\"",
-    "summary_en": "Linux sound subsystem maintainer Takashi Iwai of SUSE began the Linux 7.4 sound pull request by noting that \"the AI flood continues\" with there continuing to be a lot of new patches coming as a result of AI/LLM agents devising patches as well as uncovering new kernel bugs...",
-    "summary_pt": "Linux sound subsystem maintainer Takashi Iwai of SUSE began the Linux 7.4 sound pull request by noting that \"the AI flood continues\" with there continuing to be a lot of new patches coming as a result of AI/LLM agents devising patches as well as uncovering new kernel bugs...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Sound",
-    "date": "Sun, 25 Oct 2026 10:01:55 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Cheap GameSir Nova Lite Gaming Controller Supported By Linux 7.4",
-    "title_pt": "Cheap GameSir Nova Lite Gaming Controller Supported By Linux 7.4",
-    "summary_en": "Following all the HID driver updates/additions in Linux 7.4, the input subsystem changes were merged this weekend for this new kernel version...",
-    "summary_pt": "Following all the HID driver updates/additions in Linux 7.4, the input subsystem changes were merged this weekend for this new kernel version...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Input",
-    "date": "Sun, 25 Oct 2026 06:57:01 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "AV2 Video Codec Adoption Talked Up, SVT-AV2 Being Developed",
-    "title_pt": "AV2 Video Codec Adoption Talked Up, SVT-AV2 Being Developed",
-    "summary_en": "Back in May the AV2 v1.0 specification was released for this next-generaton, royalty-free video codec. This week the Alliance For Open Media issued a press release talking up the early adoption of AV2...",
-    "summary_pt": "Back in May the AV2 v1.0 specification was released for this next-generaton, royalty-free video codec. This week the Alliance For Open Media issued a press release talking up the early adoption of AV2...",
-    "link": "https://www.phoronix.com/news/AV2-Adoption-Plus-SVT-AV2",
-    "date": "Sun, 25 Oct 2026 06:42:00 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Realtek rtl8723bs Driver Deleted From Staging Area In Linux 7.4",
-    "title_pt": "Realtek rtl8723bs Driver Deleted From Staging Area In Linux 7.4",
-    "summary_en": "After nearly a decade in the Linux kernel's staging area and being worked on by many different kernel developer newcomers, the Realtek rtl8723bs was deleted from the staging area. This comes as Realtek rtl8723bs was added onto the more mature RTW88 driver in the Linux networking subsystem...",
-    "summary_pt": "After nearly a decade in the Linux kernel's staging area and being worked on by many different kernel developer newcomers, the Realtek rtl8723bs was deleted from the staging area. This comes as Realtek rtl8723bs was added onto the more mature RTW88 driver in the Linux networking subsystem...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Staging",
-    "date": "Sun, 25 Oct 2026 06:27:17 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "AMD 600 Series Chipsets Now Have Temperature Monitoring Support On Linux",
-    "title_pt": "AMD 600 Series Chipsets Now Have Temperature Monitoring Support On Linux",
-    "summary_en": "With the Linux 7.4 kernel and also marked for back-porting to the v7.2 and v7.3 series is finally the ability to monitor temperature sensors on AMD 600 Series chipsets that launched alongside the Ryzen 7000 series processors...",
-    "summary_pt": "With the Linux 7.4 kernel and also marked for back-porting to the v7.2 and v7.3 series is finally the ability to monitor temperature sensors on AMD 600 Series chipsets that launched alongside the Ryzen 7000 series processors...",
-    "link": "https://www.phoronix.com/news/AMD-600-Series-Linux-Temp",
-    "date": "Sun, 25 Oct 2026 06:14:00 -0400"
   }
 ]
