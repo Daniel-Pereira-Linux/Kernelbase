@@ -1,5 +1,14 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
+    "title_pt": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
+    "summary_en": "Shelly 3.4.4 graphical package manager for Arch Linux distributions is now available for download with a new look, clearer firmware upgrades, and other changes. \n The post  Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Shelly 3.4.4 graphical package manager for Arch Linux distributions is now available for download with a new look, clearer firmware upgrades, and other changes. \n The post  Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/shelly-3-4-4-graphical-package-manager-for-arch-linux-brings-a-new-look-and-feel",
+    "date": "Tue, 22 Dec 2026 07:55:41 +0000"
+  },
+  {
     "source": "Kernel.org",
     "title_en": "next-20261221: linux-next",
     "title_pt": "next-20261221: linux-next",
@@ -8989,14 +8998,5 @@
     "summary_pt": "The Collabora blog  provides\nan update on Tyr , a driver for Arm Mali GPUs.\n \n \n\tOne of our biggest challenges has been developing Tyr while the\n\tRust kernel abstractions and driver interfaces are also being\n\tdeveloped. As the driver interfaces are naturally revised and\n\timproved, we have rewritten Tyr several times to adapt to the\n\tlarger Rust ecosystem. This not only makes progress much slowe...",
     "link": "https://lwn.net/Articles/1102024/",
     "date": "Wed, 21 Oct 2026 14:58:56 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] Understanding Nix flakes",
-    "title_pt": "[$] Understanding Nix flakes",
-    "summary_en": "Nix flakes  are an\nexperimental feature of the  Nix package-management\ntool  designed to build projects in a more self-contained and reproducible\nway. Despite the feature's experimental status, it has become increasingly\npopular for open-source projects to publish  flake.nix  files that offer\npredefined development environments and build automation even when those\nrepositories may not offer an ...",
-    "summary_pt": "Nix flakes  are an\nexperimental feature of the  Nix package-management\ntool  designed to build projects in a more self-contained and reproducible\nway. Despite the feature's experimental status, it has become increasingly\npopular for open-source projects to publish  flake.nix  files that offer\npredefined development environments and build automation even when those\nrepositories may not offer an ...",
-    "link": "https://lwn.net/Articles/1094226/",
-    "date": "Wed, 21 Oct 2026 14:33:54 +0000"
   }
 ]
