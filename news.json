@@ -1,6 +1,177 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS",
+    "title_pt": "Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS",
+    "summary_en": "Debian-based Finnix 252 Linux distribution for system administrators is now available for download powered by Linux kernel 7.3 LTS and Debian Forky and Sid repos. \n The post  Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Debian-based Finnix 252 Linux distribution for system administrators is now available for download powered by Linux kernel 7.3 LTS and Debian Forky and Sid repos. \n The post  Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/debian-based-finnix-252-linux-distro-for-sysadmins-is-out-with-linux-7-3-lts",
+    "date": "Tue, 22 Dec 2026 18:59:54 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "It’s Official: Linux Kernel 7.3 Will Be LTS, Supported Until October 2028",
+    "title_pt": "It’s Official: Linux Kernel 7.3 Will Be LTS, Supported Until October 2028",
+    "summary_en": "Linux kernel 7.3 is now officially marked as LTS (Long-Term Support), the first one in the Linux 7 series, and it will be supported for two years, until October 2028. \n The post  It’s Official: Linux Kernel 7.3 Will Be LTS, Supported Until October 2028  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Linux kernel 7.3 is now officially marked as LTS (Long-Term Support), the first one in the Linux 7 series, and it will be supported for two years, until October 2028. \n The post  It’s Official: Linux Kernel 7.3 Will Be LTS, Supported Until October 2028  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/its-official-linux-kernel-7-3-will-be-lts-supported-until-october-2028",
+    "date": "Tue, 22 Dec 2026 16:57:50 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Mesa 26.3.3 Open-Source Graphics Stack Released with RADV, NVK, and ANV Fixes",
+    "title_pt": "Mesa 26.3.3 Open-Source Graphics Stack Released with RADV, NVK, and ANV Fixes",
+    "summary_en": "Mesa 26.3.3 is now available as the third bugfix update to the latest Mesa 26.3 stable series, bringing various improvements to the RADV, NVK, ANV, Turnip, and Dozen drivers. \n The post  Mesa 26.3.3 Open-Source Graphics Stack Released with RADV, NVK, and ANV Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Mesa 26.3.3 is now available as the third bugfix update to the latest Mesa 26.3 stable series, bringing various improvements to the RADV, NVK, ANV, Turnip, and Dozen drivers. \n The post  Mesa 26.3.3 Open-Source Graphics Stack Released with RADV, NVK, and ANV Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/mesa-26-3-3-open-source-graphics-stack-released-with-radv-nvk-and-anv-fixes",
+    "date": "Tue, 22 Dec 2026 16:10:36 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "LibreOffice 26.8.4 Open-Source Office Suite Released with More Than 30 Bug Fixes",
+    "title_pt": "LibreOffice 26.8.4 Open-Source Office Suite Released with More Than 30 Bug Fixes",
+    "summary_en": "LibreOffice 26.8.4 open-source office suite is now available for download as the fourth point release to the latest LibreOffice 26.8 office suite series with more than 30 bug fixes. \n The post  LibreOffice 26.8.4 Open-Source Office Suite Released with More Than 30 Bug Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, ...",
+    "summary_pt": "LibreOffice 26.8.4 open-source office suite is now available for download as the fourth point release to the latest LibreOffice 26.8 office suite series with more than 30 bug fixes. \n The post  LibreOffice 26.8.4 Open-Source Office Suite Released with More Than 30 Bug Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, ...",
+    "link": "https://9to5linux.com/libreoffice-26-8-4-open-source-office-suite-released-with-more-than-30-bug-fixes",
+    "date": "Tue, 22 Dec 2026 13:47:58 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Zotero 11 released",
+    "title_pt": "Zotero 11 released",
+    "summary_en": "Version 11  of the  Zotero  open-source reference management tool\nhas been released. Notable changes in this release include the ability to open\nmultiple main windows and library tabs, ability to use advanced search syntax in\nthe quick search bar, extended date support, and performance improvements. \n \nIn our tests, a library of 20,000 items appears about 30% sooner after launch,\nand libraries ...",
+    "summary_pt": "Version 11  of the  Zotero  open-source reference management tool\nhas been released. Notable changes in this release include the ability to open\nmultiple main windows and library tabs, ability to use advanced search syntax in\nthe quick search bar, extended date support, and performance improvements. \n \nIn our tests, a library of 20,000 items appears about 30% sooner after launch,\nand libraries ...",
+    "link": "https://lwn.net/Articles/1115788/",
+    "date": "Tue, 22 Dec 2026 16:14:34 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "[$] Finding human contributors in the age of LLMs",
+    "title_pt": "[$] Finding human contributors in the age of LLMs",
+    "summary_en": "Yoshifumi Yamaguchi is a contributor to the  OpenTelemetry  project and a maintainer of\nthe locale team that manages Japanese translations for its documentation. At\nthe 2026  Open Source\nSummit Japan , he explained that the project has plenty of users, but has\nstruggled to get those users to make the leap to becoming contributors. He\ndiscussed the efforts to make translations the on-ramp to con...",
+    "summary_pt": "Yoshifumi Yamaguchi is a contributor to the  OpenTelemetry  project and a maintainer of\nthe locale team that manages Japanese translations for its documentation. At\nthe 2026  Open Source\nSummit Japan , he explained that the project has plenty of users, but has\nstruggled to get those users to make the leap to becoming contributors. He\ndiscussed the efforts to make translations the on-ramp to con...",
+    "link": "https://lwn.net/Articles/1114205/",
+    "date": "Tue, 22 Dec 2026 14:47:13 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "openSUSE governance referendum 2026 results",
+    "title_pt": "openSUSE governance referendum 2026 results",
+    "summary_en": "The openSUSE Project  recently held a referendum  on a  governance\nproposal  to adopt an elected Technical Steering Committee (TSC) and\nMarketing Committee (CMC) alongside the existing openSUSE Board. Voting ended on\nDecember 21, and the results have been  announced \nby Lubos Kocman on behalf of the  openSUSE election committee : \n \n The results are as follows: \n - Yes – Adopt the proposal: 161...",
+    "summary_pt": "The openSUSE Project  recently held a referendum  on a  governance\nproposal  to adopt an elected Technical Steering Committee (TSC) and\nMarketing Committee (CMC) alongside the existing openSUSE Board. Voting ended on\nDecember 21, and the results have been  announced \nby Lubos Kocman on behalf of the  openSUSE election committee : \n \n The results are as follows: \n - Yes – Adopt the proposal: 161...",
+    "link": "https://lwn.net/Articles/1115784/",
+    "date": "Tue, 22 Dec 2026 14:45:40 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Stenberg: curl 2026 unwrapped with graphs",
+    "title_pt": "Stenberg: curl 2026 unwrapped with graphs",
+    "summary_en": "Daniel Stenberg, creator of curl, has published a  blog\npost  with reflections on the project's 30th year. He looks at the number of\noperating systems curl runs on, the number of releases by year, commit activity,\nand everyone's favorite metric of 2026: vulnerabilities. \n \n What we and everyone else is curious about, is for how long this new trend of\nintense and high volume vulnerability findin...",
+    "summary_pt": "Daniel Stenberg, creator of curl, has published a  blog\npost  with reflections on the project's 30th year. He looks at the number of\noperating systems curl runs on, the number of releases by year, commit activity,\nand everyone's favorite metric of 2026: vulnerabilities. \n \n What we and everyone else is curious about, is for how long this new trend of\nintense and high volume vulnerability findin...",
+    "link": "https://lwn.net/Articles/1115783/",
+    "date": "Tue, 22 Dec 2026 14:20:24 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Tuesday",
+    "title_pt": "Security updates for Tuesday",
+    "summary_en": "Security updates have been issued by  AlmaLinux  (buildah, cockpit, container-tools:rhel8, criu, crun, evince, glibc, gstreamer1, httpd, httpd:2.4, kernel, libxml2, net-snmp, NetworkManager, nodejs26, nodejs:24, php, php8.4, php:8.2, php:8.4, podman, python3.12-urllib3, redis, samba, shadow-utils, speech-tools, sqlite, thunderbird, and tuned),  Debian  (libwebsockets, mediawiki, sudo, and webki...",
+    "summary_pt": "Security updates have been issued by  AlmaLinux  (buildah, cockpit, container-tools:rhel8, criu, crun, evince, glibc, gstreamer1, httpd, httpd:2.4, kernel, libxml2, net-snmp, NetworkManager, nodejs26, nodejs:24, php, php8.4, php:8.2, php:8.4, podman, python3.12-urllib3, redis, samba, shadow-utils, speech-tools, sqlite, thunderbird, and tuned),  Debian  (libwebsockets, mediawiki, sudo, and webki...",
+    "link": "https://lwn.net/Articles/1115782/",
+    "date": "Tue, 22 Dec 2026 14:06:39 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks",
+    "title_pt": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks",
+    "summary_en": "With the recent release of Gravity Linux for the Apple M4 was the first time seeing Linux support for the Apple M4 hardware (Aurora Silicon also joined the party today with its beta release) while Asahi Linux currently supports M3 and older. With my Gravity Linux testing of the Apple M4 Mac Mini I found the macOS vs. Linux performance on the Apple M4 to be quite competitive. But how is the Appl...",
+    "summary_pt": "With the recent release of Gravity Linux for the Apple M4 was the first time seeing Linux support for the Apple M4 hardware (Aurora Silicon also joined the party today with its beta release) while Asahi Linux currently supports M3 and older. With my Gravity Linux testing of the Apple M4 Mac Mini I found the macOS vs. Linux performance on the Apple M4 to be quite competitive. But how is the Appl...",
+    "link": "https://www.phoronix.com/review/apple-m4-amd-nvidia-linux",
+    "date": "Tue, 22 Dec 2026 10:55:27 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.3 Confirmed As This Year's LTS Kernel",
+    "title_pt": "Linux 7.3 Confirmed As This Year's LTS Kernel",
+    "summary_en": "While Linux 7.4 made it out ahead of the end of year, Linux 7.3 is now officially declared as the 2026 Long Term Support \"LTS\" kernel version...",
+    "summary_pt": "While Linux 7.4 made it out ahead of the end of year, Linux 7.3 is now officially declared as the 2026 Long Term Support \"LTS\" kernel version...",
+    "link": "https://www.phoronix.com/news/Linux-7.3-LTS-Confirmed",
+    "date": "Tue, 22 Dec 2026 09:44:02 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Aurora Silicon Beta Brings Linux To Apple M1 To M6 SoCs",
+    "title_pt": "Aurora Silicon Beta Brings Linux To Apple M1 To M6 SoCs",
+    "summary_en": "Aurora Silicon, one of the AI-driven Linux projects for Apple Silicon, is out today with its beta release. The Aurora Silicon Beta supports Apple M1 to M6 SoCs though the level of hardware support varies...",
+    "summary_pt": "Aurora Silicon, one of the AI-driven Linux projects for Apple Silicon, is out today with its beta release. The Aurora Silicon Beta supports Apple M1 to M6 SoCs though the level of hardware support varies...",
+    "link": "https://www.phoronix.com/news/Aurora-Silicon-Beta",
+    "date": "Tue, 22 Dec 2026 09:10:03 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Google VROOOM: New Vulkan Rust Driver In Development",
+    "title_pt": "Google VROOOM: New Vulkan Rust Driver In Development",
+    "summary_en": "This morning I was surprised when I saw a pull request created for introducing a new Vulkan driver ID of \"Google VROOOM\". It turns out Google has a newly-open-sourced Vulkan driver in development that is not based on Mesa...",
+    "summary_pt": "This morning I was surprised when I saw a pull request created for introducing a new Vulkan driver ID of \"Google VROOOM\". It turns out Google has a newly-open-sourced Vulkan driver in development that is not based on Mesa...",
+    "link": "https://www.phoronix.com/news/Google-VROOOM-Vulkan",
+    "date": "Tue, 22 Dec 2026 08:39:04 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Power Management Enables CPPC Boost By Default, OSPM Nominal Perf Reg",
+    "title_pt": "Linux 7.5 Power Management Enables CPPC Boost By Default, OSPM Nominal Perf Reg",
+    "summary_en": "The many power management related updates have been merged for the in-development Linux 7.5 kernel with new hardware support, ACPI CPPC driver seeing the boost most enabled by default, support for the OSPM Nominal Performance Register of the ACPI 6.6 spec, and other updates...",
+    "summary_pt": "The many power management related updates have been merged for the in-development Linux 7.5 kernel with new hardware support, ACPI CPPC driver seeing the boost most enabled by default, support for the OSPM Nominal Performance Register of the ACPI 6.6 spec, and other updates...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Power-Management",
+    "date": "Tue, 22 Dec 2026 08:24:55 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Arch Linux AUR Will Reopen \"When It's Ready\"",
+    "title_pt": "Arch Linux AUR Will Reopen \"When It's Ready\"",
+    "summary_en": "The Arch Linux team doesn't yet have a timetable for when the Arch User Repository \"AUR\" will be ready to re-open following the flood of malware they had to deal with this year...",
+    "summary_pt": "The Arch Linux team doesn't yet have a timetable for when the Arch User Repository \"AUR\" will be ready to re-open following the flood of malware they had to deal with this year...",
+    "link": "https://www.phoronix.com/news/Arch-Linux-AUR-When-Ready",
+    "date": "Tue, 22 Dec 2026 07:36:26 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Mesa 26.3.3 Released As One Of Their Largest Point Releases Ever",
+    "title_pt": "Mesa 26.3.3 Released As One Of Their Largest Point Releases Ever",
+    "summary_en": "As a Christmas gift to open-source Linux GPU driver users, Mesa 26.3.3 just released today for what is described as possibly the largest Mesa stable release ever...",
+    "summary_pt": "As a Christmas gift to open-source Linux GPU driver users, Mesa 26.3.3 just released today for what is described as possibly the largest Mesa stable release ever...",
+    "link": "https://www.phoronix.com/news/Mesa-26.3.3-Released",
+    "date": "Tue, 22 Dec 2026 06:17:28 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Kernel Will Be Compiling Faster With Latest Kbuild Optimizations",
+    "title_pt": "Linux 7.5 Kernel Will Be Compiling Faster With Latest Kbuild Optimizations",
+    "summary_en": "The Kbuild/Kconfig updates were merged yesterday for the holiday Linux 7.5 merge window.  Notable this cycle is continuing to land more of the Kbuild optimization patches for further speeding up kernel build times on modern systems...",
+    "summary_pt": "The Kbuild/Kconfig updates were merged yesterday for the holiday Linux 7.5 merge window.  Notable this cycle is continuing to land more of the Kbuild optimization patches for further speeding up kernel build times on modern systems...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Kbuild-Perf",
+    "date": "Tue, 22 Dec 2026 06:09:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "CachyOS Squeezing More Performance Out Of Its Linux 7.4 Kernel",
+    "title_pt": "CachyOS Squeezing More Performance Out Of Its Linux 7.4 Kernel",
+    "summary_en": "CachyOS is now shipping its newest distribution kernel built atop this weekend's stable release of Linux 7.4...",
+    "summary_pt": "CachyOS is now shipping its newest distribution kernel built atop this weekend's stable release of Linux 7.4...",
+    "link": "https://www.phoronix.com/news/CachyOS-More-LInux-7.4-Perf",
+    "date": "Tue, 22 Dec 2026 05:54:06 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Ready For New AMD CPUs With More EILVT Registers",
+    "title_pt": "Linux 7.5 Ready For New AMD CPUs With More EILVT Registers",
+    "summary_en": "The x86 APIC changes were merged on Monday for the Linux 7.5 merge window. With that merge the kernel is now ready for \"future AMD CPUs\" with a larger number of EILVT registers...",
+    "summary_pt": "The x86 APIC changes were merged on Monday for the Linux 7.5 merge window. With that merge the kernel is now ready for \"future AMD CPUs\" with a larger number of EILVT registers...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-More-AMD-EILVT",
+    "date": "Tue, 22 Dec 2026 05:38:19 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
     "title_pt": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
     "summary_en": "Shelly 3.4.4 graphical package manager for Arch Linux distributions is now available for download with a new look, clearer firmware upgrades, and other changes. \n The post  Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
@@ -8827,176 +8998,5 @@
     "summary_pt": "openSUSE releases the Agama 25 web-based installer for Tumbleweed, Slowroll, and MicroOS with a web-based terminal, enhanced bond port selection, and polishing of the OpenAPI specification. \n The post  openSUSE Releases Agama 25 Installer with Web-Based Terminal, Exit Option  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers,...",
     "link": "https://9to5linux.com/opensuse-releases-agama-25-installer-with-web-based-terminal-exit-option",
     "date": "Thu, 22 Oct 2026 16:52:44 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "PipeWire 1.6.10 Is Out to Improve JACK, Bluetooth, Pulse Server, and ALSA Plugin",
-    "title_pt": "PipeWire 1.6.10 Is Out to Improve JACK, Bluetooth, Pulse Server, and ALSA Plugin",
-    "summary_en": "PipeWire 1.6.10 audio/video server for Linux is now available for download with improvements to JACK, Bluetooth, GStreamer, and ALSA support. \n The post  PipeWire 1.6.10 Is Out to Improve JACK, Bluetooth, Pulse Server, and ALSA Plugin  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "PipeWire 1.6.10 audio/video server for Linux is now available for download with improvements to JACK, Bluetooth, GStreamer, and ALSA support. \n The post  PipeWire 1.6.10 Is Out to Improve JACK, Bluetooth, Pulse Server, and ALSA Plugin  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/pipewire-1-6-10-is-out-to-improve-jack-bluetooth-pulse-server-and-alsa-plugin",
-    "date": "Thu, 22 Oct 2026 16:22:36 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Linux Plumbers Conference: LPC 2026 – Kernel Testing MC",
-    "title_pt": "Linux Plumbers Conference: LPC 2026 – Kernel Testing MC",
-    "summary_en": "The  Kernel Testing & Dependability Micro-Conference  was back again at Plumbers this year, in Prague and with a wide variety of topics. In addition to the well-established frameworks such as KUnit and kselftest, some new frontiers are being explored with the spotlight on LLM-assisted tools. Developers are also getting special treats with new  kci-dev  features and expert insights into local bu...",
-    "summary_pt": "The  Kernel Testing & Dependability Micro-Conference  was back again at Plumbers this year, in Prague and with a wide variety of topics. In addition to the well-established frameworks such as KUnit and kselftest, some new frontiers are being explored with the spotlight on LLM-assisted tools. Developers are also getting special treats with new  kci-dev  features and expert insights into local bu...",
-    "link": "https://lpc.events/blog/current/index.php/2026/10/20/lpc-2026-kernel-testing-mc/",
-    "date": "Tue, 20 Oct 2026 19:06:41 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Linux Plumbers Conference: LPC 2026 Video recordings are available",
-    "title_pt": "Linux Plumbers Conference: LPC 2026 Video recordings are available",
-    "summary_en": "We are glad to announce that video recordings of the talks are available on our  YouTube channel . \n You can use the complete conference  playlist  or look for “video” links in each contribution in the  schedule",
-    "summary_pt": "We are glad to announce that video recordings of the talks are available on our  YouTube channel . \n You can use the complete conference  playlist  or look for “video” links in each contribution in the  schedule",
-    "link": "https://lpc.events/blog/current/index.php/2026/10/19/lpc-2026-video-recordings-are-available/",
-    "date": "Mon, 19 Oct 2026 15:39:49 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Dave Airlie (blogspot): jetlag diversions - llvmpipe 512-wide vector support",
-    "title_pt": "Dave Airlie (blogspot): jetlag diversions - llvmpipe 512-wide vector support",
-    "summary_en": "I was travelling last week, and got back to Mike rebasing the zink-video branch and using LLM powerups to fix the final bits of it. We had been locked in a death stare for a few years, and he flinched first. But it got me thinking about another stalled branch I started working on ages ago. Adding support for avx512 to llvmpipe. The basics have been there, but running LP_NATIVE_VECTOR_WIDTH=512 ...",
-    "summary_pt": "I was travelling last week, and got back to Mike rebasing the zink-video branch and using LLM powerups to fix the final bits of it. We had been locked in a death stare for a few years, and he flinched first. But it got me thinking about another stalled branch I started working on ages ago. Adding support for avx512 to llvmpipe. The basics have been there, but running LP_NATIVE_VECTOR_WIDTH=512 ...",
-    "link": "https://airlied.blogspot.com/2026/10/jetlag-diversions-llvmpipe-512-wide.html",
-    "date": "Fri, 16 Oct 2026 09:32:04 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Matthew Garrett: Epic's EAC2 v2 seems fairly easily bypassable",
-    "title_pt": "Matthew Garrett: Epic's EAC2 v2 seems fairly easily bypassable",
-    "summary_en": "Epic just  announced  the upcoming version 2 of their Linux implementation of Easy Anti-Cheat. It’s based on using the  Linux eBPF security module  to monitor what’s happening, and then a bunch of extra infrastructure to make sure this can’t be bypassed. The core part of this is requiring secure boot be enabled (ensuring that modified kernels can’t be used), using measured boot to verify that s...",
-    "summary_pt": "Epic just  announced  the upcoming version 2 of their Linux implementation of Easy Anti-Cheat. It’s based on using the  Linux eBPF security module  to monitor what’s happening, and then a bunch of extra infrastructure to make sure this can’t be bypassed. The core part of this is requiring secure boot be enabled (ensuring that modified kernels can’t be used), using measured boot to verify that s...",
-    "link": "https://codon.org.uk/~mjg59/blog/p/epics-eac2-v2-seems-fairly-easily-bypassable/",
-    "date": "Thu, 15 Oct 2026 20:23:59 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Matthew Garrett: Linux Lockdown and Hibernation (again)",
-    "title_pt": "Matthew Garrett: Linux Lockdown and Hibernation (again)",
-    "summary_en": "(This is an  updated version of an older post  - the introduction remains the same, the technical details are different) \n Linux draws a distinction between code running in kernel (kernel space) and applications running in userland (user space). This is enforced at the hardware level - in x86-speak 1 , kernel space code runs in ring 0 and user space code runs in ring 3 2 . If you’re running in ...",
-    "summary_pt": "(This is an  updated version of an older post  - the introduction remains the same, the technical details are different) \n Linux draws a distinction between code running in kernel (kernel space) and applications running in userland (user space). This is enforced at the hardware level - in x86-speak 1 , kernel space code runs in ring 0 and user space code runs in ring 3 2 . If you’re running in ...",
-    "link": "https://codon.org.uk/~mjg59/blog/p/linux-lockdown-and-hibernation-again/",
-    "date": "Tue, 13 Oct 2026 18:14:36 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Linux Plumbers Conference: Free Live Streaming and Matrix Chat available",
-    "title_pt": "Linux Plumbers Conference: Free Live Streaming and Matrix Chat available",
-    "summary_en": "To watch any of our live streams on youtube, go to the  schedule overview  and hover over the paperclip to see the ‘Live Stream’ link.  Live streams are only available for A/V assisted tracks (so not non-A/V BoFs).  If you want a two way conversation, you need to have a matrix account, join the  Linux Plumbers Space  and find the room corresponding to the track you’re watching.",
-    "summary_pt": "To watch any of our live streams on youtube, go to the  schedule overview  and hover over the paperclip to see the ‘Live Stream’ link.  Live streams are only available for A/V assisted tracks (so not non-A/V BoFs).  If you want a two way conversation, you need to have a matrix account, join the  Linux Plumbers Space  and find the room corresponding to the track you’re watching.",
-    "link": "https://lpc.events/blog/current/index.php/2026/10/06/free-live-streaming-and-matrix-chat-available/",
-    "date": "Tue, 06 Oct 2026 06:27:23 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] The first part of the 7.4 merge window",
-    "title_pt": "[$] The first part of the 7.4 merge window",
-    "summary_en": "Since the merge window for 7.4 opened, there have been 6,753 non-merge\nchangesets pulled into the mainline repository. Many more are expected,\nespecially given the possibility that this merge window will be extended to\nthree weeks. Still, even this initial set brought in a number of new features,\nin addition to the continued general cleanups and security fixes that the kernel\nhas seen recently.",
-    "summary_pt": "Since the merge window for 7.4 opened, there have been 6,753 non-merge\nchangesets pulled into the mainline repository. Many more are expected,\nespecially given the possibility that this merge window will be extended to\nthree weeks. Still, even this initial set brought in a number of new features,\nin addition to the continued general cleanups and security fixes that the kernel\nhas seen recently.",
-    "link": "https://lwn.net/Articles/1101211/",
-    "date": "Fri, 23 Oct 2026 18:54:33 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] Seeking smaller kernel stacks",
-    "title_pt": "[$] Seeking smaller kernel stacks",
-    "summary_en": "Memory has always been a scarce resource in computing systems, but the\nproblem seems to have worsened recently.  In particular, the worldwide\nshortage of memory chips has led to a renewed focus by systems developers\non reducing memory usage.  During the memory-management microconference at\nthe 2026  Linux Plumbers Conference , Will\nDeacon discussed one specific consumer of memory that is being\n...",
-    "summary_pt": "Memory has always been a scarce resource in computing systems, but the\nproblem seems to have worsened recently.  In particular, the worldwide\nshortage of memory chips has led to a renewed focus by systems developers\non reducing memory usage.  During the memory-management microconference at\nthe 2026  Linux Plumbers Conference , Will\nDeacon discussed one specific consumer of memory that is being\n...",
-    "link": "https://lwn.net/Articles/1100271/",
-    "date": "Fri, 23 Oct 2026 14:59:24 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Security updates for Friday",
-    "title_pt": "Security updates for Friday",
-    "summary_en": "Security updates have been issued by  AlmaLinux  (buildah, expat, grafana, grafana-pcp, httpd, iperf3, openssh, php, php8.4, php:7.4, php:8.2, and php:8.3),  Debian  (aide, chromium, clamav, erlang, linux-6.12, roundcube, unbound, and webkit2gtk),  Fedora  (bind9-next, ca-certificates, clevis-pin-trustee, golang-x-mobile, knot-resolver, maradns, ntpsec, php, socat, and vlc),  Mageia  (golang, j...",
-    "summary_pt": "Security updates have been issued by  AlmaLinux  (buildah, expat, grafana, grafana-pcp, httpd, iperf3, openssh, php, php8.4, php:7.4, php:8.2, and php:8.3),  Debian  (aide, chromium, clamav, erlang, linux-6.12, roundcube, unbound, and webkit2gtk),  Fedora  (bind9-next, ca-certificates, clevis-pin-trustee, golang-x-mobile, knot-resolver, maradns, ntpsec, php, socat, and vlc),  Mageia  (golang, j...",
-    "link": "https://lwn.net/Articles/1102546/",
-    "date": "Fri, 23 Oct 2026 13:02:03 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] The end of __get_user() and __put_user()",
-    "title_pt": "[$] The end of __get_user() and __put_user()",
-    "summary_en": "Linus Torvalds rarely writes significant amounts of kernel code these days, so\nthe  merging \nof a 48-part patch series from him is an unusual event.  This series,\ndestined for the 7.4 kernel release, performs some long-delayed kernel\ncleanup by removing a couple of the primitives used to access user-space memory\nfrom the kernel.  What was once a best practice has long been superseded,\nbut it ca...",
-    "summary_pt": "Linus Torvalds rarely writes significant amounts of kernel code these days, so\nthe  merging \nof a 48-part patch series from him is an unusual event.  This series,\ndestined for the 7.4 kernel release, performs some long-delayed kernel\ncleanup by removing a couple of the primitives used to access user-space memory\nfrom the kernel.  What was once a best practice has long been superseded,\nbut it ca...",
-    "link": "https://lwn.net/Articles/1102061/",
-    "date": "Thu, 22 Oct 2026 16:25:50 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "KeePassXC 2.8.0 released",
-    "title_pt": "KeePassXC 2.8.0 released",
-    "summary_en": "Version\n2.8.0  of the  KeePassXC  password-management application has been\nreleased. \n \nThe new release brings a lot of long-awaited new features, many bugfixes, and\nseveral security updates. Among the major features are the migration from Qt5 to\nQt6, Auto-Type on Wayland (Linux), configurable keyboard shortcuts, remote\ndatabase synchronization with external tools, quick unlock with password on...",
-    "summary_pt": "Version\n2.8.0  of the  KeePassXC  password-management application has been\nreleased. \n \nThe new release brings a lot of long-awaited new features, many bugfixes, and\nseveral security updates. Among the major features are the migration from Qt5 to\nQt6, Auto-Type on Wayland (Linux), configurable keyboard shortcuts, remote\ndatabase synchronization with external tools, quick unlock with password on...",
-    "link": "https://lwn.net/Articles/1102270/",
-    "date": "Thu, 22 Oct 2026 13:34:37 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] Rust features in the future",
-    "title_pt": "[$] Rust features in the future",
-    "summary_en": "There are several Rust features that kernel developers have been hoping to\nstabilize, but Josh Triplett wanted to describe all of the  other \nfeatures that the Rust project is currently working on. He spoke about the topic\nat Kangrejos 2026, leaving the assembled kernel developers with several ideas\nabout how to use these upcoming Rust features in the kernel.\nThe features included refinements t...",
-    "summary_pt": "There are several Rust features that kernel developers have been hoping to\nstabilize, but Josh Triplett wanted to describe all of the  other \nfeatures that the Rust project is currently working on. He spoke about the topic\nat Kangrejos 2026, leaving the assembled kernel developers with several ideas\nabout how to use these upcoming Rust features in the kernel.\nThe features included refinements t...",
-    "link": "https://lwn.net/Articles/1099606/",
-    "date": "Thu, 22 Oct 2026 13:19:56 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Security updates for Thursday",
-    "title_pt": "Security updates for Thursday",
-    "summary_en": "Security updates have been issued by  AlmaLinux  (.NET 10.0, .NET 8.0, .NET 9.0, cockpit-files, cockpit-machines, fetchmail, glycin-loaders, go-toolset:rhel8, golang, hostapd, jackson-core, kernel, kernel-rt, librsvg2, lrzsz, mariadb11.8, openexr, openssh, openssl, perl-DBI:1.641, python-urllib3, python3.12-urllib3, qt5-qtbase, rust-sequoia-sq, and xorg-x11-server-Xwayland),  Arch Linux  (php a...",
-    "summary_pt": "Security updates have been issued by  AlmaLinux  (.NET 10.0, .NET 8.0, .NET 9.0, cockpit-files, cockpit-machines, fetchmail, glycin-loaders, go-toolset:rhel8, golang, hostapd, jackson-core, kernel, kernel-rt, librsvg2, lrzsz, mariadb11.8, openexr, openssh, openssl, perl-DBI:1.641, python-urllib3, python3.12-urllib3, qt5-qtbase, rust-sequoia-sq, and xorg-x11-server-Xwayland),  Arch Linux  (php a...",
-    "link": "https://lwn.net/Articles/1102265/",
-    "date": "Thu, 22 Oct 2026 13:09:09 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] LWN.net Weekly Edition for October 22, 2026",
-    "title_pt": "[$] LWN.net Weekly Edition for October 22, 2026",
-    "summary_en": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : Android vendor hooks; Reproducible builds and kernel integrity; Rust data structures; NFS server changes; Setting no_new_privs for PID 1; Rust XArray; Rust cross-crate declarations; 7.3 statistics; Nix flakes.\n               Briefs : eMudhra CA compromise; PHP RCEs; Node.js and musl vulnerabilities; GNOME OS; OpenBSD 8.0; Ubuntu ...",
-    "summary_pt": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : Android vendor hooks; Reproducible builds and kernel integrity; Rust data structures; NFS server changes; Setting no_new_privs for PID 1; Rust XArray; Rust cross-crate declarations; 7.3 statistics; Nix flakes.\n               Briefs : eMudhra CA compromise; PHP RCEs; Node.js and musl vulnerabilities; GNOME OS; OpenBSD 8.0; Ubuntu ...",
-    "link": "https://lwn.net/Articles/1100612/",
-    "date": "Thu, 22 Oct 2026 00:29:22 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Today's PHP Security Release, and How We're Strengthening PHP Security (PHP Foundation)",
-    "title_pt": "Today's PHP Security Release, and How We're Strengthening PHP Security (PHP Foundation)",
-    "summary_en": "The PHP Foundation has put out  a\nblog entry  explaining how the vulnerabilities disclosed today came\nabout and why they took so long to fix.\n \n \n\tTo fix the OOM problem, the PHP security team developed several\n\tcompeting approaches, but each came with its own trade-offs:\n\tbackward compatibility breaks, new denial-of-service potential, or\n\trequiring changes to many third-party extensions which ...",
-    "summary_pt": "The PHP Foundation has put out  a\nblog entry  explaining how the vulnerabilities disclosed today came\nabout and why they took so long to fix.\n \n \n\tTo fix the OOM problem, the PHP security team developed several\n\tcompeting approaches, but each came with its own trade-offs:\n\tbackward compatibility breaks, new denial-of-service potential, or\n\trequiring changes to many third-party extensions which ...",
-    "link": "https://lwn.net/Articles/1102060/",
-    "date": "Wed, 21 Oct 2026 20:20:34 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "More vulnerabilities in widely deployed software",
-    "title_pt": "More vulnerabilities in widely deployed software",
-    "summary_en": "The Node.js project has\n released\na number of security updates  to fix, among other vulnerabilities, a\nremote-code-execution bug affecting programs that use Brotli compression. And,\nin case any programmers who use compiled languages thought they could relax, the\n musl libc project  has also announced a\nnew vulnerability: an\n out-of-bounds\nwrite  that could potentially lead to remote code execut...",
-    "summary_pt": "The Node.js project has\n released\na number of security updates  to fix, among other vulnerabilities, a\nremote-code-execution bug affecting programs that use Brotli compression. And,\nin case any programmers who use compiled languages thought they could relax, the\n musl libc project  has also announced a\nnew vulnerability: an\n out-of-bounds\nwrite  that could potentially lead to remote code execut...",
-    "link": "https://lwn.net/Articles/1102044/",
-    "date": "Wed, 21 Oct 2026 17:09:24 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] Hash-based module integrity for reproducible distributions",
-    "title_pt": "[$] Hash-based module integrity for reproducible distributions",
-    "summary_en": "We last looked in on  hash-based integrity\nchecking for kernel modules  just over a year and half ago.  Since that time,\nthe  patch\nset  has undergone multiple revisions.  At the 2026  Linux Plumbers Conference \n(LPC),  Thomas Weißschuh described the need for kernel-module integrity\nguarantees while still providing reproducible builds, how his patches implement that, and some ideas for possible...",
-    "summary_pt": "We last looked in on  hash-based integrity\nchecking for kernel modules  just over a year and half ago.  Since that time,\nthe  patch\nset  has undergone multiple revisions.  At the 2026  Linux Plumbers Conference \n(LPC),  Thomas Weißschuh described the need for kernel-module integrity\nguarantees while still providing reproducible builds, how his patches implement that, and some ideas for possible...",
-    "link": "https://lwn.net/Articles/1100026/",
-    "date": "Wed, 21 Oct 2026 16:14:55 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Upstreaming Tyr: Rust, DRM, and the Linux Kernel (Collabora)",
-    "title_pt": "Upstreaming Tyr: Rust, DRM, and the Linux Kernel (Collabora)",
-    "summary_en": "The Collabora blog  provides\nan update on Tyr , a driver for Arm Mali GPUs.\n \n \n\tOne of our biggest challenges has been developing Tyr while the\n\tRust kernel abstractions and driver interfaces are also being\n\tdeveloped. As the driver interfaces are naturally revised and\n\timproved, we have rewritten Tyr several times to adapt to the\n\tlarger Rust ecosystem. This not only makes progress much slowe...",
-    "summary_pt": "The Collabora blog  provides\nan update on Tyr , a driver for Arm Mali GPUs.\n \n \n\tOne of our biggest challenges has been developing Tyr while the\n\tRust kernel abstractions and driver interfaces are also being\n\tdeveloped. As the driver interfaces are naturally revised and\n\timproved, we have rewritten Tyr several times to adapt to the\n\tlarger Rust ecosystem. This not only makes progress much slowe...",
-    "link": "https://lwn.net/Articles/1102024/",
-    "date": "Wed, 21 Oct 2026 14:58:56 +0000"
   }
 ]
