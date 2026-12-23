@@ -1,5 +1,104 @@
 [
   {
+    "source": "Planet Kernel",
+    "title_en": "Linux Plumbers Conference: LPC 2026 – Kernel Testing MC",
+    "title_pt": "Linux Plumbers Conference: LPC 2026 – Kernel Testing MC",
+    "summary_en": "The  Kernel Testing & Dependability Micro-Conference  was back again at Plumbers this year, in Prague and with a wide variety of topics. In addition to the well-established frameworks such as KUnit and kselftest, some new frontiers are being explored with the spotlight on LLM-assisted tools. Developers are also getting special treats with new  kci-dev  features and expert insights into local bu...",
+    "summary_pt": "The  Kernel Testing & Dependability Micro-Conference  was back again at Plumbers this year, in Prague and with a wide variety of topics. In addition to the well-established frameworks such as KUnit and kselftest, some new frontiers are being explored with the spotlight on LLM-assisted tools. Developers are also getting special treats with new  kci-dev  features and expert insights into local bu...",
+    "link": "https://lpc.events/blog/current/index.php/2026/10/20/lpc-2026-kernel-testing-mc/",
+    "date": "Tue, 20 Oct 2026 19:06:41 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Linux Plumbers Conference: LPC 2026 Video recordings are available",
+    "title_pt": "Linux Plumbers Conference: LPC 2026 Video recordings are available",
+    "summary_en": "We are glad to announce that video recordings of the talks are available on our  YouTube channel . \n You can use the complete conference  playlist  or look for “video” links in each contribution in the  schedule",
+    "summary_pt": "We are glad to announce that video recordings of the talks are available on our  YouTube channel . \n You can use the complete conference  playlist  or look for “video” links in each contribution in the  schedule",
+    "link": "https://lpc.events/blog/current/index.php/2026/10/19/lpc-2026-video-recordings-are-available/",
+    "date": "Mon, 19 Oct 2026 15:39:49 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Dave Airlie (blogspot): jetlag diversions - llvmpipe 512-wide vector support",
+    "title_pt": "Dave Airlie (blogspot): jetlag diversions - llvmpipe 512-wide vector support",
+    "summary_en": "I was travelling last week, and got back to Mike rebasing the zink-video branch and using LLM powerups to fix the final bits of it. We had been locked in a death stare for a few years, and he flinched first. But it got me thinking about another stalled branch I started working on ages ago. Adding support for avx512 to llvmpipe. The basics have been there, but running LP_NATIVE_VECTOR_WIDTH=512 ...",
+    "summary_pt": "I was travelling last week, and got back to Mike rebasing the zink-video branch and using LLM powerups to fix the final bits of it. We had been locked in a death stare for a few years, and he flinched first. But it got me thinking about another stalled branch I started working on ages ago. Adding support for avx512 to llvmpipe. The basics have been there, but running LP_NATIVE_VECTOR_WIDTH=512 ...",
+    "link": "https://airlied.blogspot.com/2026/10/jetlag-diversions-llvmpipe-512-wide.html",
+    "date": "Fri, 16 Oct 2026 09:32:04 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Matthew Garrett: Epic's EAC2 v2 seems fairly easily bypassable",
+    "title_pt": "Matthew Garrett: Epic's EAC2 v2 seems fairly easily bypassable",
+    "summary_en": "Epic just  announced  the upcoming version 2 of their Linux implementation of Easy Anti-Cheat. It’s based on using the  Linux eBPF security module  to monitor what’s happening, and then a bunch of extra infrastructure to make sure this can’t be bypassed. The core part of this is requiring secure boot be enabled (ensuring that modified kernels can’t be used), using measured boot to verify that s...",
+    "summary_pt": "Epic just  announced  the upcoming version 2 of their Linux implementation of Easy Anti-Cheat. It’s based on using the  Linux eBPF security module  to monitor what’s happening, and then a bunch of extra infrastructure to make sure this can’t be bypassed. The core part of this is requiring secure boot be enabled (ensuring that modified kernels can’t be used), using measured boot to verify that s...",
+    "link": "https://codon.org.uk/~mjg59/blog/p/epics-eac2-v2-seems-fairly-easily-bypassable/",
+    "date": "Thu, 15 Oct 2026 20:23:59 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Matthew Garrett: Linux Lockdown and Hibernation (again)",
+    "title_pt": "Matthew Garrett: Linux Lockdown and Hibernation (again)",
+    "summary_en": "(This is an  updated version of an older post  - the introduction remains the same, the technical details are different) \n Linux draws a distinction between code running in kernel (kernel space) and applications running in userland (user space). This is enforced at the hardware level - in x86-speak 1 , kernel space code runs in ring 0 and user space code runs in ring 3 2 . If you’re running in ...",
+    "summary_pt": "(This is an  updated version of an older post  - the introduction remains the same, the technical details are different) \n Linux draws a distinction between code running in kernel (kernel space) and applications running in userland (user space). This is enforced at the hardware level - in x86-speak 1 , kernel space code runs in ring 0 and user space code runs in ring 3 2 . If you’re running in ...",
+    "link": "https://codon.org.uk/~mjg59/blog/p/linux-lockdown-and-hibernation-again/",
+    "date": "Tue, 13 Oct 2026 18:14:36 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Linux Plumbers Conference: Free Live Streaming and Matrix Chat available",
+    "title_pt": "Linux Plumbers Conference: Free Live Streaming and Matrix Chat available",
+    "summary_en": "To watch any of our live streams on youtube, go to the  schedule overview  and hover over the paperclip to see the ‘Live Stream’ link.  Live streams are only available for A/V assisted tracks (so not non-A/V BoFs).  If you want a two way conversation, you need to have a matrix account, join the  Linux Plumbers Space  and find the room corresponding to the track you’re watching.",
+    "summary_pt": "To watch any of our live streams on youtube, go to the  schedule overview  and hover over the paperclip to see the ‘Live Stream’ link.  Live streams are only available for A/V assisted tracks (so not non-A/V BoFs).  If you want a two way conversation, you need to have a matrix account, join the  Linux Plumbers Space  and find the room corresponding to the track you’re watching.",
+    "link": "https://lpc.events/blog/current/index.php/2026/10/06/free-live-streaming-and-matrix-chat-available/",
+    "date": "Tue, 06 Oct 2026 06:27:23 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Unpatched vulnerability affecting Forgejo instances",
+    "title_pt": "Unpatched vulnerability affecting Forgejo instances",
+    "summary_en": "The  Forgejo  code-collaboration project has\n reported  that\nthere is an unpatched vulnerability that can be exploited by logged-in users\nthrough its  Forgejo\nActions  continuous-integration system. There are not many details as of yet,\nbut the project recommends disabling Forgejo Actions until a fix is\navailable—it is unclear, however, when that will be.",
+    "summary_pt": "The  Forgejo  code-collaboration project has\n reported  that\nthere is an unpatched vulnerability that can be exploited by logged-in users\nthrough its  Forgejo\nActions  continuous-integration system. There are not many details as of yet,\nbut the project recommends disabling Forgejo Actions until a fix is\navailable—it is unclear, however, when that will be.",
+    "link": "https://lwn.net/Articles/1115798/",
+    "date": "Tue, 22 Dec 2026 21:55:36 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS",
+    "title_pt": "Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS",
+    "summary_en": "One of the interesting open-source announcements out of Microsoft at the beginning of this year was LiteBox as a Rust-based, sandboxing library OS. LiteBox makes use of Linux Virtualization Based Security and allows running unmodified Linux programs on Windows while also supporting confidential computing with the likes of AMD SEV-SNP. Now in ending out the year, a new version of LiteBox is now ...",
+    "summary_pt": "One of the interesting open-source announcements out of Microsoft at the beginning of this year was LiteBox as a Rust-based, sandboxing library OS. LiteBox makes use of Linux Virtualization Based Security and allows running unmodified Linux programs on Windows while also supporting confidential computing with the likes of AMD SEV-SNP. Now in ending out the year, a new version of LiteBox is now ...",
+    "link": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
+    "date": "Tue, 22 Dec 2026 17:53:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Makes Dynamic Debug Many Times Faster",
+    "title_pt": "Linux 7.5 Makes Dynamic Debug Many Times Faster",
+    "summary_en": "For those making use of Linux's Dynamic Debug \"dyndbg\" feature for dynamically enabling/disabling certain kernel code for additional debug information at run-time, the upcoming Linux 7.5 kernel is set to provide a significant speed boost...",
+    "summary_pt": "For those making use of Linux's Dynamic Debug \"dyndbg\" feature for dynamically enabling/disabling certain kernel code for additional debug information at run-time, the upcoming Linux 7.5 kernel is set to provide a significant speed boost...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
+    "date": "Tue, 22 Dec 2026 16:45:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "New Media Driver In Linux 7.5 Provides Two More Options For USB HD Video Capturing",
+    "title_pt": "New Media Driver In Linux 7.5 Provides Two More Options For USB HD Video Capturing",
+    "summary_en": "The media subsystem changes were merged today for the Linux 7.5 kernel. To the V4L2 core code they have finally added standard HDMI/DisplayPort audio controls. Plus there are new sensor drivers, a new HDMI receiver driver, and catching my attention from this media pull is a new USB capture driver...",
+    "summary_pt": "The media subsystem changes were merged today for the Linux 7.5 kernel. To the V4L2 core code they have finally added standard HDMI/DisplayPort audio controls. Plus there are new sensor drivers, a new HDMI receiver driver, and catching my attention from this media pull is a new USB capture driver...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Media",
+    "date": "Tue, 22 Dec 2026 15:35:51 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Platform Profile Handling Overhauled In Linux 7.5",
+    "title_pt": "Platform Profile Handling Overhauled In Linux 7.5",
+    "summary_en": "For several years now the Linux kernel has exposed an ACPI Platform Profile interface on capable laptops/desktops for letting the OS/user-space switch between firmware-managed power, thermal, and fan operating modes depending upon the hardware and whether the user wants to optimize their system for lowest energy use, cool operation, quiet operation, balanced mode, or concerned about maximum raw...",
+    "summary_pt": "For several years now the Linux kernel has exposed an ACPI Platform Profile interface on capable laptops/desktops for letting the OS/user-space switch between firmware-managed power, thermal, and fan operating modes depending upon the hardware and whether the user wants to optimize their system for lowest energy use, cool operation, quiet operation, balanced mode, or concerned about maximum raw...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Platform-Profile",
+    "date": "Tue, 22 Dec 2026 14:50:57 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS",
     "title_pt": "Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS",
@@ -8899,104 +8998,5 @@
     "summary_pt": "In development for a number of months now has been Kraid as a modern graphics compiler for recent Arm Mali GPUs. Kraid was merged for Mesa 26.2 back in June while in Mesa 27.0 due out in Q1 it will be switching to this new shader compiler by default...",
     "link": "https://www.phoronix.com/news/Mesa-27.0-Goes-Kraid",
     "date": "Mon, 26 Oct 2026 10:28:59 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Snapdragon X1 Elite / Acer Swift 14 AI Performance On The Ubuntu 26.10 X1E Concept",
-    "title_pt": "Snapdragon X1 Elite / Acer Swift 14 AI Performance On The Ubuntu 26.10 X1E Concept",
-    "summary_en": "For those curious about the Snapdragon X1 Elite performance on the recently released Ubuntu 26.10 Concept X1E ISO, here are some benchmarks showing the performance relative to Ubuntu 26.04 LTS X1E state on the same hardware.",
-    "summary_pt": "For those curious about the Snapdragon X1 Elite performance on the recently released Ubuntu 26.10 Concept X1E ISO, here are some benchmarks showing the performance relative to Ubuntu 26.04 LTS X1E state on the same hardware.",
-    "link": "https://www.phoronix.com/review/ubuntu-2610-snapdragon-x1e",
-    "date": "Mon, 26 Oct 2026 09:55:24 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Linux 7.4 EFI Brings Improvement For Helping Systemd When Kernel Booted Directly",
-    "title_pt": "Linux 7.4 EFI Brings Improvement For Helping Systemd When Kernel Booted Directly",
-    "summary_en": "The EFI updates have been merged for the Linux 7.4 kernel and include an improvement for when the system was booted directly into the kernel on EFI-based systems without using a bootloader like GRUB or systemd-boot...",
-    "summary_pt": "The EFI updates have been merged for the Linux 7.4 kernel and include an improvement for when the system was booted directly into the kernel on EFI-based systems without using a bootloader like GRUB or systemd-boot...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-EFI",
-    "date": "Mon, 26 Oct 2026 08:54:13 -0400"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Kali Linux 2026.3 Released with Linux 7.1, KDE Plasma 6.7, and New Tools",
-    "title_pt": "Kali Linux 2026.3 Released with Linux 7.1, KDE Plasma 6.7, and New Tools",
-    "summary_en": "Kali Linux 2026.3 ethical hacking and penetration testing distribution is now available for download with KDE Plasma 6.7, new tools, Kali NetHunter uUpdates, and more. \n The post  Kali Linux 2026.3 Released with Linux 7.1, KDE Plasma 6.7, and New Tools  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Kali Linux 2026.3 ethical hacking and penetration testing distribution is now available for download with KDE Plasma 6.7, new tools, Kali NetHunter uUpdates, and more. \n The post  Kali Linux 2026.3 Released with Linux 7.1, KDE Plasma 6.7, and New Tools  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/kali-linux-2026-3-released-with-linux-7-1-kde-plasma-6-7-and-new-tools",
-    "date": "Mon, 26 Oct 2026 08:48:05 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "9to5Linux Weekly Roundup: October 25th, 2026",
-    "title_pt": "9to5Linux Weekly Roundup: October 25th, 2026",
-    "summary_en": "9to5Linux Weekly Roundup for October 24th, 2026, brings news about Linux 7.3, GNU Linux-libre 7.3, SparkyOS, KDE Plasma 6.8.1, OpenSSL 4.1, siduction 2026.1, OBS Studio 33, COSMIC 1.11, KeePassXC 2.8, qBittorrent 5.3, MocaccinoOS 26.10, Audacious 4.6.2, DietPi 10.8, MKVToolNix 103, BleachBit 6.0.6, PipeWire 1.6.10, Shelly 3.1.9, Calibre 9.17, fwupd 2.1.9, Transmission 4.1.4, Agama 25, and more....",
-    "summary_pt": "9to5Linux Weekly Roundup for October 24th, 2026, brings news about Linux 7.3, GNU Linux-libre 7.3, SparkyOS, KDE Plasma 6.8.1, OpenSSL 4.1, siduction 2026.1, OBS Studio 33, COSMIC 1.11, KeePassXC 2.8, qBittorrent 5.3, MocaccinoOS 26.10, Audacious 4.6.2, DietPi 10.8, MKVToolNix 103, BleachBit 6.0.6, PipeWire 1.6.10, Shelly 3.1.9, Calibre 9.17, fwupd 2.1.9, Transmission 4.1.4, Agama 25, and more....",
-    "link": "https://9to5linux.com/9to5linux-weekly-roundup-october-25th-2026",
-    "date": "Sun, 25 Oct 2026 13:45:28 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Transmission 4.1.4 Open-Source BitTorrent Client Released with Various Fixes",
-    "title_pt": "Transmission 4.1.4 Open-Source BitTorrent Client Released with Various Fixes",
-    "summary_en": "Transmission 4.1.4 open-source BitTorrent client is now available for download with various bug fixes and improvements for the Qt client, GTK client, macOS Client, and Web client. \n The post  Transmission 4.1.4 Open-Source BitTorrent Client Released with Various Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not sc...",
-    "summary_pt": "Transmission 4.1.4 open-source BitTorrent client is now available for download with various bug fixes and improvements for the Qt client, GTK client, macOS Client, and Web client. \n The post  Transmission 4.1.4 Open-Source BitTorrent Client Released with Various Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not sc...",
-    "link": "https://9to5linux.com/transmission-4-1-4-open-source-bittorrent-client-released-with-various-fixes",
-    "date": "Sat, 24 Oct 2026 01:15:00 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "OBS Studio 33 Officially Released with Many New Features and Improvements",
-    "title_pt": "OBS Studio 33 Officially Released with Many New Features and Improvements",
-    "summary_en": "OBS Studio 33 open-source video recording and live streaming software is now available for download with support for newest NVIDIA Broadcast SDKs for NVIDIA Audio Effects and Video Effects. \n The post  OBS Studio 33 Officially Released with Many New Features and Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers,...",
-    "summary_pt": "OBS Studio 33 open-source video recording and live streaming software is now available for download with support for newest NVIDIA Broadcast SDKs for NVIDIA Audio Effects and Video Effects. \n The post  OBS Studio 33 Officially Released with Many New Features and Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers,...",
-    "link": "https://9to5linux.com/obs-studio-33-officially-released-with-many-new-features-and-improvements",
-    "date": "Fri, 23 Oct 2026 23:51:09 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Fwupd 2.1.9 Linux Firmware Updater Released with New Features",
-    "title_pt": "Fwupd 2.1.9 Linux Firmware Updater Released with New Features",
-    "summary_en": "Fwupd 2.1.9 Linux firmware updater is now available for download with support for Pixart PID 38CA, new features, and bug fixes. \n The post  Fwupd 2.1.9 Linux Firmware Updater Released with New Features  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Fwupd 2.1.9 Linux firmware updater is now available for download with support for Pixart PID 38CA, new features, and bug fixes. \n The post  Fwupd 2.1.9 Linux Firmware Updater Released with New Features  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/fwupd-2-1-9-linux-firmware-updater-released-with-new-features",
-    "date": "Fri, 23 Oct 2026 13:39:03 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "OpenSSL 4.1 Released with Support for DTLS 1.3, IKEV2 KDF, and GREASE",
-    "title_pt": "OpenSSL 4.1 Released with Support for DTLS 1.3, IKEV2 KDF, and GREASE",
-    "summary_en": "OpenSSL 4.1 is now available for download with an alpha version adding support for DTLS 1.3, IKEV2 KDF, and GREASE, as well as other improvements. \n The post  OpenSSL 4.1 Released with Support for DTLS 1.3, IKEV2 KDF, and GREASE  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "OpenSSL 4.1 is now available for download with an alpha version adding support for DTLS 1.3, IKEV2 KDF, and GREASE, as well as other improvements. \n The post  OpenSSL 4.1 Released with Support for DTLS 1.3, IKEV2 KDF, and GREASE  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/openssl-4-1-released-with-support-for-dtls-1-3-ikev2-kdf-and-grease",
-    "date": "Fri, 23 Oct 2026 12:33:57 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Calibre 9.17 E-Book Manager Adds JPEG XL Support and Performance Improvements",
-    "title_pt": "Calibre 9.17 E-Book Manager Adds JPEG XL Support and Performance Improvements",
-    "summary_en": "Calibre 9.17 open-source e-book manager is now available for download with support for JPEG XL images for e-book cover conversion, faster MOBI/AZW3/PDB conversion, and more. \n The post  Calibre 9.17 E-Book Manager Adds JPEG XL Support and Performance Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Calibre 9.17 open-source e-book manager is now available for download with support for JPEG XL images for e-book cover conversion, faster MOBI/AZW3/PDB conversion, and more. \n The post  Calibre 9.17 E-Book Manager Adds JPEG XL Support and Performance Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/calibre-9-17-e-book-manager-adds-jpeg-xl-support-and-performance-improvements",
-    "date": "Fri, 23 Oct 2026 04:35:26 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Shelly 3.1.9 GUI Package Manager for Arch Linux Improves AUR Support",
-    "title_pt": "Shelly 3.1.9 GUI Package Manager for Arch Linux Improves AUR Support",
-    "summary_en": "Shelly 3.1.9 graphical package manager for Arch Linux distributions is now available for download with file migration support to RLPM, more reliable AUR builds, and other changes. \n The post  Shelly 3.1.9 GUI Package Manager for Arch Linux Improves AUR Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Shelly 3.1.9 graphical package manager for Arch Linux distributions is now available for download with file migration support to RLPM, more reliable AUR builds, and other changes. \n The post  Shelly 3.1.9 GUI Package Manager for Arch Linux Improves AUR Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/shelly-3-1-9-gui-package-manager-for-arch-linux-improves-aur-support",
-    "date": "Fri, 23 Oct 2026 01:59:23 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "openSUSE Releases Agama 25 Installer with Web-Based Terminal, Exit Option",
-    "title_pt": "openSUSE Releases Agama 25 Installer with Web-Based Terminal, Exit Option",
-    "summary_en": "openSUSE releases the Agama 25 web-based installer for Tumbleweed, Slowroll, and MicroOS with a web-based terminal, enhanced bond port selection, and polishing of the OpenAPI specification. \n The post  openSUSE Releases Agama 25 Installer with Web-Based Terminal, Exit Option  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers,...",
-    "summary_pt": "openSUSE releases the Agama 25 web-based installer for Tumbleweed, Slowroll, and MicroOS with a web-based terminal, enhanced bond port selection, and polishing of the OpenAPI specification. \n The post  openSUSE Releases Agama 25 Installer with Web-Based Terminal, Exit Option  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers,...",
-    "link": "https://9to5linux.com/opensuse-releases-agama-25-installer-with-web-based-terminal-exit-option",
-    "date": "Thu, 22 Oct 2026 16:52:44 +0000"
   }
 ]
