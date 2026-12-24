@@ -1,5 +1,23 @@
 [
   {
+    "source": "LWN",
+    "title_en": "[$] LWN.net Weekly Edition for December 24, 2026",
+    "title_pt": "[$] LWN.net Weekly Edition for December 24, 2026",
+    "summary_en": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's iterables and iterators.\n               Briefs : Forgejo security; CVE timezones; OpenWrt vulnerability; Linux Mint 27; openSUSE governance; curl 2026 development; Darktable 5.8.0; Git 2.98.0; BlueZ news; systemd v263; X.Org ...",
+    "summary_pt": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's iterables and iterators.\n               Briefs : Forgejo security; CVE timezones; OpenWrt vulnerability; Linux Mint 27; openSUSE governance; curl 2026 development; Darktable 5.8.0; Git 2.98.0; BlueZ news; systemd v263; X.Org ...",
+    "link": "https://lwn.net/Articles/1114481/",
+    "date": "Thu, 24 Dec 2026 02:04:13 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
+    "title_pt": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
+    "summary_en": "Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...",
+    "summary_pt": "Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-SoC",
+    "date": "Wed, 23 Dec 2026 20:43:22 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
     "title_pt": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
@@ -8980,23 +8998,5 @@
     "summary_pt": "Alexandre Courbot spends most of his time working on the kernel doing code\nreviews. Recently, he's been wondering about what the standards should be for\nwhen Rust code is allowed to panic, and how it should do error handling more\ngenerally. Unlike many of the other talks at Kangrejos 2026, his talk was not\npresenting some existing work, but rather hoping to solicit opinions on the\ntopic from th...",
     "link": "https://lwn.net/Articles/1100873/",
     "date": "Tue, 27 Oct 2026 13:56:24 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Security updates for Tuesday",
-    "title_pt": "Security updates for Tuesday",
-    "summary_en": "Security updates have been issued by  AlmaLinux  (bind, bind9.18, brotli, buildah, container-tools:4.0, container-tools:rhel8, firefox, flatpak, freeipmi, gcc, golang, grafana, httpd, kernel, kernel-rt, libreswan, libX11, lrzsz, nodejs:14, nodejs:18, oci-seccomp-bpf-hook, podman, python-urllib3, python3.9, python38:3.8 and python38-devel:3.8, skopeo, thunderbird, xorg-x11-server, and xz),  Debi...",
-    "summary_pt": "Security updates have been issued by  AlmaLinux  (bind, bind9.18, brotli, buildah, container-tools:4.0, container-tools:rhel8, firefox, flatpak, freeipmi, gcc, golang, grafana, httpd, kernel, kernel-rt, libreswan, libX11, lrzsz, nodejs:14, nodejs:18, oci-seccomp-bpf-hook, podman, python-urllib3, python3.9, python38:3.8 and python38-devel:3.8, skopeo, thunderbird, xorg-x11-server, and xz),  Debi...",
-    "link": "https://lwn.net/Articles/1103188/",
-    "date": "Tue, 27 Oct 2026 13:37:48 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Pavee OS: Ikey Doherty's New Daily-Driver Desktop Distro Being Built Atop Barney",
-    "title_pt": "Pavee OS: Ikey Doherty's New Daily-Driver Desktop Distro Being Built Atop Barney",
-    "summary_en": "Back in September Ikey Doherty of Solus Linux and Serpent OS notoriety as well as being a former Intel Clear Linux developer announced  Barney as his planned showcase for how to \"properly\" build a modern Linux distribution in 2026+. Today he's provided an update on this Barney distro tooling effort as well as announcing Pavee OS as his planned daily-driver desktop distribution built atop it...",
-    "summary_pt": "Back in September Ikey Doherty of Solus Linux and Serpent OS notoriety as well as being a former Intel Clear Linux developer announced  Barney as his planned showcase for how to \"properly\" build a modern Linux distribution in 2026+. Today he's provided an update on this Barney distro tooling effort as well as announcing Pavee OS as his planned daily-driver desktop distribution built atop it...",
-    "link": "https://www.phoronix.com/news/Pavee-OS",
-    "date": "Tue, 27 Oct 2026 09:11:30 -0400"
   }
 ]
