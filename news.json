@@ -1,5 +1,32 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
+    "title_pt": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
+    "summary_en": "GNU Coreutils 9.13 is out today as a nice Christmas gift for those using this set of common core utilities to Linux systems and other platforms. With GNU Coreutils 9.13 there are some nice performance improvements making this release worthwhile...",
+    "summary_pt": "GNU Coreutils 9.13 is out today as a nice Christmas gift for those using this set of common core utilities to Linux systems and other platforms. With GNU Coreutils 9.13 there are some nice performance improvements making this release worthwhile...",
+    "link": "https://www.phoronix.com/news/GNU-Coreutils-9.13",
+    "date": "Wed, 23 Dec 2026 18:40:08 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option",
+    "title_pt": "Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option",
+    "summary_en": "The non-MM changes were merged this week for the Linux 7.5 kernel and it brought a new CONFIG_KALLSYMS_LINEINFO option for making kernel stack traces more straight-away useful with being able to easily include the source file and line number in them, in a low overhead manner and without any extra steps involved by the user reporting kernel bugs...",
+    "summary_pt": "The non-MM changes were merged this week for the Linux 7.5 kernel and it brought a new CONFIG_KALLSYMS_LINEINFO option for making kernel stack traces more straight-away useful with being able to easily include the source file and line number in them, in a low overhead manner and without any extra steps involved by the user reporting kernel bugs...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Non-MM",
+    "date": "Wed, 23 Dec 2026 17:02:48 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful",
+    "title_pt": "Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful",
+    "summary_en": "Well, consider me surprised and impressed. The Apple M6 Mac Mini that just released in September is now up and running on Linux just three months later! The Aurora Silicon effort has exceeded my expectations with this latest-generation Apple M6 SoC now working on their downstream Linux codebase. Considering it was just in September that Asahi Linux rolled out its official M3 support (and remain...",
+    "summary_pt": "Well, consider me surprised and impressed. The Apple M6 Mac Mini that just released in September is now up and running on Linux just three months later! The Aurora Silicon effort has exceeded my expectations with this latest-generation Apple M6 SoC now working on their downstream Linux codebase. Considering it was just in September that Asahi Linux rolled out its official M3 support (and remain...",
+    "link": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
+    "date": "Wed, 23 Dec 2026 14:12:07 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "Giada 1.6.1 Hardcore Loop Machine Released with Faster and More Stable Audio",
     "title_pt": "Giada 1.6.1 Hardcore Loop Machine Released with Faster and More Stable Audio",
@@ -8971,32 +8998,5 @@
     "summary_pt": "Back in September Ikey Doherty of Solus Linux and Serpent OS notoriety as well as being a former Intel Clear Linux developer announced  Barney as his planned showcase for how to \"properly\" build a modern Linux distribution in 2026+. Today he's provided an update on this Barney distro tooling effort as well as announcing Pavee OS as his planned daily-driver desktop distribution built atop it...",
     "link": "https://www.phoronix.com/news/Pavee-OS",
     "date": "Tue, 27 Oct 2026 09:11:30 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "KDE Plasma 6.8.2 Released With Dozens Of Additional Bug Fixes",
-    "title_pt": "KDE Plasma 6.8.2 Released With Dozens Of Additional Bug Fixes",
-    "summary_en": "Debuting two weeks ago on the 30th anniversary of the KDE project was the Plasma 6.8 desktop with many exciting improvements. Last week it was succeeded by Plasma 6.8.1 with dozens of bug fixes and this week now brings Plasma 6.8.2 with yet more bug fixing...",
-    "summary_pt": "Debuting two weeks ago on the 30th anniversary of the KDE project was the Plasma 6.8 desktop with many exciting improvements. Last week it was succeeded by Plasma 6.8.1 with dozens of bug fixes and this week now brings Plasma 6.8.2 with yet more bug fixing...",
-    "link": "https://www.phoronix.com/news/KDE-Plasma-6.8.2",
-    "date": "Tue, 27 Oct 2026 09:02:10 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "AMD EPYC Zen 6 PML Support, ARM64 On s390 Merged For Linux 7.4 KVM",
-    "title_pt": "AMD EPYC Zen 6 PML Support, ARM64 On s390 Merged For Linux 7.4 KVM",
-    "summary_en": "The many Kernel-based Virtual Machine (KVM) improvements have been merged for Linux 7.4 to deliver a number of new features for different server processors...",
-    "summary_pt": "The many Kernel-based Virtual Machine (KVM) improvements have been merged for Linux 7.4 to deliver a number of new features for different server processors...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-KVM",
-    "date": "Tue, 27 Oct 2026 08:00:00 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Accelerating HTTP Web Servers With In-Kernel eBPF Deliver Up To 4.5x Throughput",
-    "title_pt": "Accelerating HTTP Web Servers With In-Kernel eBPF Deliver Up To 4.5x Throughput",
-    "summary_en": "An interesting new open-source project born out of university research is Beeper to provide application-layer parsing within the in-kernel eBPF. With an HTTP parser implemented by Beeper in eBPF and providing an in-kernel HTTP cache, the throughput for web servers could be improved by 3x at high rates...",
-    "summary_pt": "An interesting new open-source project born out of university research is Beeper to provide application-layer parsing within the in-kernel eBPF. With an HTTP parser implemented by Beeper in eBPF and providing an in-kernel HTTP cache, the throughput for web servers could be improved by 3x at high rates...",
-    "link": "https://www.phoronix.com/news/Beeper-In-Kernel-Parsing-eBPF",
-    "date": "Tue, 27 Oct 2026 06:26:22 -0400"
   }
 ]
