@@ -1,6 +1,51 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs",
+    "title_pt": "DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs",
+    "summary_en": "DietPi 10.10 distribution for single-board computers is now available for download with improvements for various SBCs, support for new software, and other changes. \n The post  DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "DietPi 10.10 distribution for single-board computers is now available for download with improvements for various SBCs, support for new software, and other changes. \n The post  DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/dietpi-10-10-improves-support-for-orange-pi-5-rock-pi-s-and-radxa-zero-3-sbcs",
+    "date": "Fri, 25 Dec 2026 07:44:54 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Matthew Garrett: Anacron was backdoored, what now",
+    "title_pt": "Matthew Garrett: Anacron was backdoored, what now",
+    "summary_en": "Anacron got\nbackdoored  and\nnobody noticed for about a year. In this case the effective upstream for\nAnacron is also the Debian maintainer, but also the backdoor was embedded\nsufficiently weirdly that maintainer review wouldn’t obviously have flagged\nit. There’s no evidence of the sort of social coercion campaign associated\nwith the xz attack. This backdoor didn’t have the runtime performance i...",
+    "summary_pt": "Anacron got\nbackdoored  and\nnobody noticed for about a year. In this case the effective upstream for\nAnacron is also the Debian maintainer, but also the backdoor was embedded\nsufficiently weirdly that maintainer review wouldn’t obviously have flagged\nit. There’s no evidence of the sort of social coercion campaign associated\nwith the xz attack. This backdoor didn’t have the runtime performance i...",
+    "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+    "date": "Thu, 24 Dec 2026 23:33:45 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "SVT-AV2 v0.1 Tagged As First Official Release",
+    "title_pt": "SVT-AV2 v0.1 Tagged As First Official Release",
+    "summary_en": "Following the recent open-source availability of SVT-AV2 as a performance-focused, CPU-based encoder for the new AV2 video format, SVT-AV2 v0.1 is now available as the first official version...",
+    "summary_pt": "Following the recent open-source availability of SVT-AV2 as a performance-focused, CPU-based encoder for the new AV2 video format, SVT-AV2 v0.1 is now available as the first official version...",
+    "link": "https://www.phoronix.com/news/SVT-AV2-0.1",
+    "date": "Fri, 25 Dec 2026 02:00:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Happy Holidays 2026",
+    "title_pt": "Happy Holidays 2026",
+    "summary_en": "Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...",
+    "summary_pt": "Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...",
+    "link": "https://www.phoronix.com/news/Happy-Holidays-2026",
+    "date": "Fri, 25 Dec 2026 00:00:01 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Distrobox 2.0 Released Following Rewrite In Go",
+    "title_pt": "Distrobox 2.0 Released Following Rewrite In Go",
+    "summary_en": "It's been a while since having any news to report on Distrobox for this software that makes it easy to \"use any Linux distribution inside your terminal\" but in time for Christmas is the Distrobox 2.0 release. With Distrobox 2.0 is a rewrite of the software in the Go programming language...",
+    "summary_pt": "It's been a while since having any news to report on Distrobox for this software that makes it easy to \"use any Linux distribution inside your terminal\" but in time for Christmas is the Distrobox 2.0 release. With Distrobox 2.0 is a rewrite of the software in the Go programming language...",
+    "link": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+    "date": "Fri, 25 Dec 2026 00:00:00 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool",
     "title_pt": "Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool",
     "summary_en": "Distrobox 2.0 open-source software for running any Linux distribution inside a terminal is now available for download completely rewritten in Go. Here's what's new! \n The post  Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
@@ -8953,50 +8998,5 @@
     "summary_pt": "NetBSD-current has added a new command line text editor to its base set of packages for helping out new users as an alternative to their vi and xedit editors currently included...",
     "link": "https://www.phoronix.com/news/NetBSD-New-Text-Editor",
     "date": "Wed, 28 Oct 2026 09:48:00 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "X.Org XCB Co-Creator Praises Wayland's Protocol Design",
-    "title_pt": "X.Org XCB Co-Creator Praises Wayland's Protocol Design",
-    "summary_en": "Open-source developer Jamey Sharp who is a longtime X.Org developer and co-creator of the X protocol C-language Binding (XCB) finally had the need to write a Wayland client and ended up praising its design...",
-    "summary_pt": "Open-source developer Jamey Sharp who is a longtime X.Org developer and co-creator of the X protocol C-language Binding (XCB) finally had the need to write a Wayland client and ended up praising its design...",
-    "link": "https://www.phoronix.com/news/Jamey-Sharp-Praises-Wayland",
-    "date": "Wed, 28 Oct 2026 08:54:28 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Provenance Time Proposed As A New Timestamp For Linux",
-    "title_pt": "Provenance Time Proposed As A New Timestamp For Linux",
-    "summary_en": "While the Linux kernel and various file-system drivers already support the notion of the birth time for tracking a file/directory's birth/creation time, a slightly different provenance time \"ptime\" is now being proposed for the Linux kernel...",
-    "summary_pt": "While the Linux kernel and various file-system drivers already support the notion of the birth time for tracking a file/directory's birth/creation time, a slightly different provenance time \"ptime\" is now being proposed for the Linux kernel...",
-    "link": "https://www.phoronix.com/news/Linux-Provenance-Time-PTIME",
-    "date": "Wed, 28 Oct 2026 08:23:10 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Hyprland 0.57 Released With Compiz Inspired Wobbly Windows",
-    "title_pt": "Hyprland 0.57 Released With Compiz Inspired Wobbly Windows",
-    "summary_en": "For those that want to reminisce  over the days long ago of Compiz and Beryl on the Linux desktop, the Hyprland 0.57 Wayland compositor released today and has added Compiz-inspired wobbly windows support...",
-    "summary_pt": "For those that want to reminisce  over the days long ago of Compiz and Beryl on the Linux desktop, the Hyprland 0.57 Wayland compositor released today and has added Compiz-inspired wobbly windows support...",
-    "link": "https://www.phoronix.com/news/Hyprland-0.57",
-    "date": "Wed, 28 Oct 2026 07:45:33 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "VKD3D-Proton 3.1 Released With New Features Ahead Of Big v3.2 Release",
-    "title_pt": "VKD3D-Proton 3.1 Released With New Features Ahead Of Big v3.2 Release",
-    "summary_en": "Hans-Kristian Arntzen of Valve's Linux team just tagged the VKD3D-Proton 3.1 release. This version comes with a number of new features and performance optimizations while being the stable point ahead of VKD3D-Proton beginning to see a lot of new feature code for what will then become VKD3D-Proton 3.2...",
-    "summary_pt": "Hans-Kristian Arntzen of Valve's Linux team just tagged the VKD3D-Proton 3.1 release. This version comes with a number of new features and performance optimizations while being the stable point ahead of VKD3D-Proton beginning to see a lot of new feature code for what will then become VKD3D-Proton 3.2...",
-    "link": "https://www.phoronix.com/news/VKD3D-Proton-3.1",
-    "date": "Wed, 28 Oct 2026 06:27:21 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "GhostBSD 26.2 Released As FreeBSD 15.1 Powered OS With New Installer",
-    "title_pt": "GhostBSD 26.2 Released As FreeBSD 15.1 Powered OS With New Installer",
-    "summary_en": "GhostBSD 26.2 is out as the latest feature release of this FreeBSD-powered desktop operating system...",
-    "summary_pt": "GhostBSD 26.2 is out as the latest feature release of this FreeBSD-powered desktop operating system...",
-    "link": "https://www.phoronix.com/news/GhostBSD-26.2",
-    "date": "Wed, 28 Oct 2026 06:11:54 -0400"
   }
 ]
