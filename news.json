@@ -1,5 +1,68 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool",
+    "title_pt": "Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool",
+    "summary_en": "Distrobox 2.0 open-source software for running any Linux distribution inside a terminal is now available for download completely rewritten in Go. Here's what's new! \n The post  Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Distrobox 2.0 open-source software for running any Linux distribution inside a terminal is now available for download completely rewritten in Go. Here's what's new! \n The post  Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/distrobox-2-0-released-with-a-complete-rewrite-in-go-and-a-new-migration-tool",
+    "date": "Fri, 25 Dec 2026 01:06:52 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "qBittorrent 5.3.2 Open-Source BitTorrent Client Brings Various Bug Fixes",
+    "title_pt": "qBittorrent 5.3.2 Open-Source BitTorrent Client Brings Various Bug Fixes",
+    "summary_en": "qBittorrent 5.3.2 open-source BitTorrent client is now available for download addressing a number of bugs across the application, Web UI, and plugins. \n The post  qBittorrent 5.3.2 Open-Source BitTorrent Client Brings Various Bug Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "qBittorrent 5.3.2 open-source BitTorrent client is now available for download addressing a number of bugs across the application, Web UI, and plugins. \n The post  qBittorrent 5.3.2 Open-Source BitTorrent Client Brings Various Bug Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/qbittorrent-5-3-2-open-source-bittorrent-client-brings-various-bug-fixes",
+    "date": "Thu, 24 Dec 2026 20:37:48 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
+    "title_pt": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
+    "summary_en": "Kali Linux 2026.4 ethical hacking and penetration testing distribution is now available for download with Linux kernel 7.2, new tools, Kali NetHunter updates, and more. \n The post  Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Kali Linux 2026.4 ethical hacking and penetration testing distribution is now available for download with Linux kernel 7.2, new tools, Kali NetHunter updates, and more. \n The post  Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/kali-linux-2026-4-is-out-with-linux-kernel-7-2-gnome-51-and-new-tools",
+    "date": "Thu, 24 Dec 2026 19:12:11 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
+    "title_pt": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
+    "summary_en": "Less than two months after the big LZ4 1.11 release, LZ4 1.12 is now available for this widely-used data compression code. There are also many big performance improvements out of this new release, but many of the changes are AI generated. The release notes outline all this AI/LLM activity are leading to some exciting near-term improvements but with long-term concerns...",
+    "summary_pt": "Less than two months after the big LZ4 1.11 release, LZ4 1.12 is now available for this widely-used data compression code. There are also many big performance improvements out of this new release, but many of the changes are AI generated. The release notes outline all this AI/LLM activity are leading to some exciting near-term improvements but with long-term concerns...",
+    "link": "https://www.phoronix.com/news/LZ4-1.12-Released",
+    "date": "Thu, 24 Dec 2026 19:27:39 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older",
+    "title_pt": "67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older",
+    "summary_en": "There are only a few patches from the x86/mm Git branch that were submitted for the ongoing Linux 7.5 but there is one that stands out for performance reasons...",
+    "summary_pt": "There are only a few patches from the x86/mm Git branch that were submitted for the ongoing Linux 7.5 but there is one that stands out for performance reasons...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
+    "date": "Thu, 24 Dec 2026 17:36:25 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
+    "title_pt": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
+    "summary_en": "KDE developer and visual designer Niccolò Vé has been working on a completely new visual style for KDE Plasma and the KDE applications. This new complete visual style is called Tokamak. The Italian KDE developer has put a lot of effort into this new design style, including a test ISO, and will be interesting to see how it evolves and ultimately what uptake Tokamak will see in the KDE community...",
+    "summary_pt": "KDE developer and visual designer Niccolò Vé has been working on a completely new visual style for KDE Plasma and the KDE applications. This new complete visual style is called Tokamak. The Italian KDE developer has put a lot of effort into this new design style, including a test ISO, and will be interesting to see how it evolves and ultimately what uptake Tokamak will see in the KDE community...",
+    "link": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+    "date": "Thu, 24 Dec 2026 15:50:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards",
+    "title_pt": "Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards",
+    "summary_en": "As a wonderful Christmas gift for open-source firmware fans, Coreboot 26.12 shipped today with a variety of enhancements to this open-source system firmware code as well as updated rules around AI/LLM usage...",
+    "summary_pt": "As a wonderful Christmas gift for open-source firmware fans, Coreboot 26.12 shipped today with a variety of enhancements to this open-source system firmware code as well as updated rules around AI/LLM usage...",
+    "link": "https://www.phoronix.com/news/Coreboot-26.12-Released",
+    "date": "Thu, 24 Dec 2026 15:35:27 -0500"
+  },
+  {
     "source": "LWN",
     "title_en": "Rust version 1.101.0 released",
     "title_pt": "Rust version 1.101.0 released",
@@ -8935,68 +8998,5 @@
     "summary_pt": "GhostBSD 26.2 is out as the latest feature release of this FreeBSD-powered desktop operating system...",
     "link": "https://www.phoronix.com/news/GhostBSD-26.2",
     "date": "Wed, 28 Oct 2026 06:11:54 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "NTFS3 Hardened In Linux 7.4 Against Corrupted Or Maliciously-Crafted NTFS Volumes",
-    "title_pt": "NTFS3 Hardened In Linux 7.4 Against Corrupted Or Maliciously-Crafted NTFS Volumes",
-    "summary_en": "Paragon Software's Konstantin Komarov sent out the latest NTFS3 driver updates for this in-kernel NTFS read/write driver. With Linux 7.4, the NTFS3 driver is focused on being hardened against corrupted or maliciously-crafted NTFS volumes...",
-    "summary_pt": "Paragon Software's Konstantin Komarov sent out the latest NTFS3 driver updates for this in-kernel NTFS read/write driver. With Linux 7.4, the NTFS3 driver is focused on being hardened against corrupted or maliciously-crafted NTFS volumes...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-NTFS3",
-    "date": "Wed, 28 Oct 2026 06:02:34 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Retiring BSD-Compress Proposed For Linux PPP Network Code",
-    "title_pt": "Retiring BSD-Compress Proposed For Linux PPP Network Code",
-    "summary_en": "A patch has been proposed to remove the BSD-Compress support from the Linux kernel for the Linux networking point-to-point protocol (PPP) due to being unmaintained and having fundamental issues with the code that can lead to a fatal error...",
-    "summary_pt": "A patch has been proposed to remove the BSD-Compress support from the Linux kernel for the Linux networking point-to-point protocol (PPP) due to being unmaintained and having fundamental issues with the code that can lead to a fatal error...",
-    "link": "https://www.phoronix.com/news/Linux-May-Retire-PPP-BSD-Comp",
-    "date": "Wed, 28 Oct 2026 05:50:55 -0400"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Scribus 1.6.7 Open-Source Desktop Publishing App Released with Improvements",
-    "title_pt": "Scribus 1.6.7 Open-Source Desktop Publishing App Released with Improvements",
-    "summary_en": "Scribus 1.6.7 free and open-source desktop publishing software is now available for download with various improvements, as well as bug and security fixes. \n The post  Scribus 1.6.7 Open-Source Desktop Publishing App Released with Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Scribus 1.6.7 free and open-source desktop publishing software is now available for download with various improvements, as well as bug and security fixes. \n The post  Scribus 1.6.7 Open-Source Desktop Publishing App Released with Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/scribus-1-6-7-open-source-desktop-publishing-app-released-with-improvements?utm_source=rss",
-    "date": "Wed, 28 Oct 2026 00:35:43 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Wine Merges Support For MESA_map_buffer_client_pointer To Improve WoW64 32-bit OpenGL",
-    "title_pt": "Wine Merges Support For MESA_map_buffer_client_pointer To Improve WoW64 32-bit OpenGL",
-    "summary_en": "An initiative led by CodeWeavers this year has come to fruition for improving OpenGL support with WoW64 for bettering Windows 32-bit application/game support while using 64-bit system libraries...",
-    "summary_pt": "An initiative led by CodeWeavers this year has come to fruition for improving OpenGL support with WoW64 for bettering Windows 32-bit application/game support while using 64-bit system libraries...",
-    "link": "https://www.phoronix.com/news/Wine-Mesa-Map-Buffer-Client-Ptr",
-    "date": "Tue, 27 Oct 2026 20:33:36 -0400"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Mozilla Thunderbird 159 Email Client Improves Tray Icon Support on Linux",
-    "title_pt": "Mozilla Thunderbird 159 Email Client Improves Tray Icon Support on Linux",
-    "summary_en": "Mozilla Thunderbird 159 open-source email client is now available for download with updated tray icons on Linux to indicate unread mail and show the message count in the tooltip. \n The post  Mozilla Thunderbird 159 Email Client Improves Tray Icon Support on Linux  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Mozilla Thunderbird 159 open-source email client is now available for download with updated tray icons on Linux to indicate unread mail and show the message count in the tooltip. \n The post  Mozilla Thunderbird 159 Email Client Improves Tray Icon Support on Linux  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/mozilla-thunderbird-159-email-client-improves-tray-icon-support-on-linux?utm_source=rss",
-    "date": "Tue, 27 Oct 2026 18:07:42 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "KDE Plasma 6.8.2 Desktop Environment Released with Numerous Bug Fixes",
-    "title_pt": "KDE Plasma 6.8.2 Desktop Environment Released with Numerous Bug Fixes",
-    "summary_en": "KDE Plasma 6.8.2 is now available as the second maintenance update to the latest KDE Plasma 6.8 desktop environment series with various bug fixes and improvements. \n The post  KDE Plasma 6.8.2 Desktop Environment Released with Numerous Bug Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "KDE Plasma 6.8.2 is now available as the second maintenance update to the latest KDE Plasma 6.8 desktop environment series with various bug fixes and improvements. \n The post  KDE Plasma 6.8.2 Desktop Environment Released with Numerous Bug Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/kde-plasma-6-8-2-desktop-environment-released-with-numerous-bug-fixes?utm_source=rss",
-    "date": "Tue, 27 Oct 2026 14:13:20 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Mozilla Firefox 159 Is Now Available for Download, Here’s What’s New",
-    "title_pt": "Mozilla Firefox 159 Is Now Available for Download, Here’s What’s New",
-    "summary_en": "Mozilla Firefox 159 open-source web browser is now available for download with better memory management on Linux systems with AMD GPUs, better Wayland support, and new developer features. \n The post  Mozilla Firefox 159 Is Now Available for Download, Here’s What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not sc...",
-    "summary_pt": "Mozilla Firefox 159 open-source web browser is now available for download with better memory management on Linux systems with AMD GPUs, better Wayland support, and new developer features. \n The post  Mozilla Firefox 159 Is Now Available for Download, Here’s What’s New  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not sc...",
-    "link": "https://9to5linux.com/mozilla-firefox-159-is-now-available-for-download-heres-whats-new?utm_source=rss",
-    "date": "Tue, 27 Oct 2026 01:44:15 +0000"
   }
 ]
