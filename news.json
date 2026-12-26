@@ -1,5 +1,14 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
+    "title_pt": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
+    "summary_en": "A Christmas Day merge to Mesa 27.0 dropped GFXSTREAM. GFXSTREAM is an open-source Vulkan virtualization driver implementation in Mesa that was developed by Google and upstreamed two years ago into Mesa. GFXSTREAM serializes and forwards the graphics API calls from a guest to the host. But now over lack of maintenance and there being the Venus alternative as well in Mesa, it's been removed for t...",
+    "summary_pt": "A Christmas Day merge to Mesa 27.0 dropped GFXSTREAM. GFXSTREAM is an open-source Vulkan virtualization driver implementation in Mesa that was developed by Google and upstreamed two years ago into Mesa. GFXSTREAM serializes and forwards the graphics API calls from a guest to the host. But now over lack of maintenance and there being the Venus alternative as well in Mesa, it's been removed for t...",
+    "link": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
+    "date": "Fri, 25 Dec 2026 15:45:15 -0500"
+  },
+  {
     "source": "LWN",
     "title_en": "Ruby 4.1 released",
     "title_pt": "Ruby 4.1 released",
@@ -8989,14 +8998,5 @@
     "summary_pt": "Mesa 26.2.6 is is now available for download as a bug fix update to the Mesa 26.2 series, focusing on driver-specific corrections across AMD, Intel, Qualcomm, ARM, and software rendering backends. \n The post  Mesa 26.2.6 Released with Fixes for RADV, ANV, Zink, RadeonSI, and Freedreno  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended fo...",
     "link": "https://9to5linux.com/mesa-26-2-6-released-with-fixes-for-radv-anv-zink-radeonsi-and-freedreno?utm_source=rss",
     "date": "Wed, 28 Oct 2026 16:24:21 +0000"
-  },
-  {
-    "source": "Planet Kernel",
-    "title_en": "Linux Plumbers Conference: The sched_exit Microconference",
-    "title_pt": "Linux Plumbers Conference: The sched_exit Microconference",
-    "summary_en": "The  sched_ext Microconference  was very active this year at Linux Plumbers in Prague. It featured \nsix talks, preceded by an opening discussion on the future direction of sched_ext. \n(Written by Andrea Righi) \n Three main topics dominated the discussions \n \n Priority inversion and how to handle it in sched_ext : lock holder and \n  lock waiter preemption, time slice extension, and making proxy ...",
-    "summary_pt": "The  sched_ext Microconference  was very active this year at Linux Plumbers in Prague. It featured \nsix talks, preceded by an opening discussion on the future direction of sched_ext. \n(Written by Andrea Righi) \n Three main topics dominated the discussions \n \n Priority inversion and how to handle it in sched_ext : lock holder and \n  lock waiter preemption, time slice extension, and making proxy ...",
-    "link": "https://lpc.events/blog/current/index.php/2026/10/28/the-sched_exit-microconference/",
-    "date": "Wed, 28 Oct 2026 14:57:14 +0000"
   }
 ]
