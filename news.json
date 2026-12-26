@@ -1,6 +1,15 @@
 [
   {
     "source": "Phoronix",
+    "title_en": "NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5",
+    "title_pt": "NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5",
+    "summary_en": "The modern NTFS file-system driver for Linux picked up O_TMPFILE support with the in-development Linux 7.5 kernel while also landing a number of bug fixes...",
+    "summary_pt": "The modern NTFS file-system driver for Linux picked up O_TMPFILE support with the in-development Linux 7.5 kernel while also landing a number of bug fixes...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-NTFS",
+    "date": "Sat, 26 Dec 2026 14:55:00 -0500"
+  },
+  {
+    "source": "Phoronix",
     "title_en": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
     "title_pt": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
     "summary_en": "One of the annoyances of installing Ubuntu Linux or other distributions on most of the current Qualcomm Snapdragon X laptops is the need to maintain the Microsoft Windows 11 ARM partition of the device in order to then be able to install and run the qcom-firmware-extract utility post-install in order to extract the necessary firmware for the device in order to enable functionality like WiFi, gr...",
@@ -8989,14 +8998,5 @@
     "summary_pt": "Since last week drm-misc-next pull requests have already been sent out to DRM-Next to begin staging new feature code for what's intended for the Linux 7.5 kernel cycle kicking off at the end of the year...",
     "link": "https://www.phoronix.com/news/Linux-7.5-drm-misc-next",
     "date": "Thu, 29 Oct 2026 05:48:22 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "KSMBD Adds New  Options With Linux 7.4",
-    "title_pt": "KSMBD Adds New  Options With Linux 7.4",
-    "summary_en": "A number of improvements to KSMBD, the in-kernel SMB3 file server, were merged for the Linux 7.4 kernel...",
-    "summary_pt": "A number of improvements to KSMBD, the in-kernel SMB3 file server, were merged for the Linux 7.4 kernel...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-KSMBD",
-    "date": "Thu, 29 Oct 2026 05:33:13 -0400"
   }
 ]
