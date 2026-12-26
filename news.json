@@ -1,5 +1,23 @@
 [
   {
+    "source": "Planet Kernel",
+    "title_en": "Linux Plumbers Conference: The sched_ext Microconference",
+    "title_pt": "Linux Plumbers Conference: The sched_ext Microconference",
+    "summary_en": "The  sched_ext Microconference  was very active this year at Linux Plumbers in Prague. It featured \nsix talks, preceded by an opening discussion on the future direction of sched_ext. \n(Written by Andrea Righi) \n Three main topics dominated the discussions \n \n Priority inversion and how to handle it in sched_ext : lock holder and \n  lock waiter preemption, time slice extension, and making proxy ...",
+    "summary_pt": "The  sched_ext Microconference  was very active this year at Linux Plumbers in Prague. It featured \nsix talks, preceded by an opening discussion on the future direction of sched_ext. \n(Written by Andrea Righi) \n Three main topics dominated the discussions \n \n Priority inversion and how to handle it in sched_ext : lock holder and \n  lock waiter preemption, time slice extension, and making proxy ...",
+    "link": "https://lpc.events/blog/current/index.php/2026/10/28/the-sched_exit-microconference/",
+    "date": "Wed, 28 Oct 2026 14:57:14 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
+    "title_pt": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
+    "summary_en": "The Linux sound subsystem changes were merged this week for the ongoing v7.5 kernel. As with recent kernel versions, the sound subsystem continues seeing a lot of code churn as a result of 2026's AI/LLM activity...",
+    "summary_pt": "The Linux sound subsystem changes were merged this week for the ongoing v7.5 kernel. As with recent kernel versions, the sound subsystem continues seeing a lot of code churn as a result of 2026's AI/LLM activity...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Sound",
+    "date": "Fri, 25 Dec 2026 20:38:36 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
     "title_pt": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
@@ -8980,23 +8998,5 @@
     "summary_pt": "Ubuntu maker Canonical is bringing Ubuntu Core Desktop back from the dead, and this time, they mean business. \n The post  Canonical Plans to Revive Its Immutable Ubuntu Core Desktop Flavor  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
     "link": "https://9to5linux.com/canonical-plans-to-revive-its-immutable-ubuntu-core-desktop-flavor?utm_source=rss",
     "date": "Wed, 28 Oct 2026 18:22:59 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "System76 Teases Thelio Prime AMD Mini Linux PC Running Pop!_OS with COSMIC",
-    "title_pt": "System76 Teases Thelio Prime AMD Mini Linux PC Running Pop!_OS with COSMIC",
-    "summary_en": "System76 unveils Thelio Prime as a Linux-powered mini PC running the Pop!_OS 24.04 LTS distribution with the COSMIC desktop environment. \n The post  System76 Teases Thelio Prime AMD Mini Linux PC Running Pop!_OS with COSMIC  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "System76 unveils Thelio Prime as a Linux-powered mini PC running the Pop!_OS 24.04 LTS distribution with the COSMIC desktop environment. \n The post  System76 Teases Thelio Prime AMD Mini Linux PC Running Pop!_OS with COSMIC  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/system76-teases-thelio-prime-amd-mini-linux-pc-running-pop_os-with-cosmic?utm_source=rss",
-    "date": "Wed, 28 Oct 2026 17:01:56 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Mesa 26.2.6 Released with Fixes for RADV, ANV, Zink, RadeonSI, and Freedreno",
-    "title_pt": "Mesa 26.2.6 Released with Fixes for RADV, ANV, Zink, RadeonSI, and Freedreno",
-    "summary_en": "Mesa 26.2.6 is is now available for download as a bug fix update to the Mesa 26.2 series, focusing on driver-specific corrections across AMD, Intel, Qualcomm, ARM, and software rendering backends. \n The post  Mesa 26.2.6 Released with Fixes for RADV, ANV, Zink, RadeonSI, and Freedreno  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended fo...",
-    "summary_pt": "Mesa 26.2.6 is is now available for download as a bug fix update to the Mesa 26.2 series, focusing on driver-specific corrections across AMD, Intel, Qualcomm, ARM, and software rendering backends. \n The post  Mesa 26.2.6 Released with Fixes for RADV, ANV, Zink, RadeonSI, and Freedreno  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended fo...",
-    "link": "https://9to5linux.com/mesa-26-2-6-released-with-fixes-for-radv-anv-zink-radeonsi-and-freedreno?utm_source=rss",
-    "date": "Wed, 28 Oct 2026 16:24:21 +0000"
   }
 ]
