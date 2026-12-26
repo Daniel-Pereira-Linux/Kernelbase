@@ -1,5 +1,50 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
+    "title_pt": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
+    "summary_en": "One of the annoyances of installing Ubuntu Linux or other distributions on most of the current Qualcomm Snapdragon X laptops is the need to maintain the Microsoft Windows 11 ARM partition of the device in order to then be able to install and run the qcom-firmware-extract utility post-install in order to extract the necessary firmware for the device in order to enable functionality like WiFi, gr...",
+    "summary_pt": "One of the annoyances of installing Ubuntu Linux or other distributions on most of the current Qualcomm Snapdragon X laptops is the need to maintain the Microsoft Windows 11 ARM partition of the device in order to then be able to install and run the qcom-firmware-extract utility post-install in order to extract the necessary firmware for the device in order to enable functionality like WiFi, gr...",
+    "link": "https://www.phoronix.com/review/omarchy-snapdragon-x2",
+    "date": "Sat, 26 Dec 2026 09:39:09 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Crypto Improvements For Modern Intel & AMD CPUs",
+    "title_pt": "Linux 7.5 Crypto Improvements For Modern Intel & AMD CPUs",
+    "summary_en": "The cryptographic subsystem updates and libcrypto code bring some nice performance improvements in Linux 7.5 for modern Intel and AMD CPUs with the latest ISA capabilities...",
+    "summary_pt": "The cryptographic subsystem updates and libcrypto code bring some nice performance improvements in Linux 7.5 for modern Intel and AMD CPUs with the latest ISA capabilities...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Crypto",
+    "date": "Sat, 26 Dec 2026 08:16:51 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Mesa's ACO Compiler Begins Seeing AMD GFX13 / RDNA5 Enablement",
+    "title_pt": "Mesa's ACO Compiler Begins Seeing AMD GFX13 / RDNA5 Enablement",
+    "summary_en": "ACO, the shader compiler originally started by Valve's developers as a speedier alternative to the AMDGPU LLVM back-end and now used by default for the RADV and RadeonSI drivers, is the latest component seeing GFX13 enablement for next-generation RDNA5 graphics processors...",
+    "summary_pt": "ACO, the shader compiler originally started by Valve's developers as a speedier alternative to the AMDGPU LLVM back-end and now used by default for the RADV and RadeonSI drivers, is the latest component seeing GFX13 enablement for next-generation RDNA5 graphics processors...",
+    "link": "https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement",
+    "date": "Sat, 26 Dec 2026 06:28:09 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Introduces New Drivers For Logitech & HP HyperX Headsets",
+    "title_pt": "Linux 7.5 Introduces New Drivers For Logitech & HP HyperX Headsets",
+    "summary_en": "The HID subsystem changes were merged this week for Linux 7.5 and bring keyboard fixes, new drawing tablet support, and also more driver work around wireless headsets to provide for battery reporting and connection status under Linux...",
+    "summary_pt": "The HID subsystem changes were merged this week for Linux 7.5 and bring keyboard fixes, new drawing tablet support, and also more driver work around wireless headsets to provide for battery reporting and connection status under Linux...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-HID",
+    "date": "Sat, 26 Dec 2026 06:15:55 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Merges Driver Override Restrictions, Torvalds: \"I'm Just A Monkey On Crack\"",
+    "title_pt": "Linux 7.5 Merges Driver Override Restrictions, Torvalds: \"I'm Just A Monkey On Crack\"",
+    "summary_en": "Merged this week for Linux 7.5 were new restrictions on using the \"driver_override\" functionality to make it opt-in per driver following an earlier attempt of tainting the kernel when using the driver_override functionality. This functionality allows using sysfs bind/unbind functionality to attach drivers to arbitrary devices at run-time. But in the AI-fueled world has led to a lot of bogus bug...",
+    "summary_pt": "Merged this week for Linux 7.5 were new restrictions on using the \"driver_override\" functionality to make it opt-in per driver following an earlier attempt of tainting the kernel when using the driver_override functionality. This functionality allows using sysfs bind/unbind functionality to attach drivers to arbitrary devices at run-time. But in the AI-fueled world has led to a lot of bogus bug...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Driver-Core",
+    "date": "Sat, 26 Dec 2026 06:00:51 -0500"
+  },
+  {
     "source": "Planet Kernel",
     "title_en": "Linux Plumbers Conference: The sched_ext Microconference",
     "title_pt": "Linux Plumbers Conference: The sched_ext Microconference",
@@ -8953,50 +8998,5 @@
     "summary_pt": "A number of improvements to KSMBD, the in-kernel SMB3 file server, were merged for the Linux 7.4 kernel...",
     "link": "https://www.phoronix.com/news/Linux-7.4-KSMBD",
     "date": "Thu, 29 Oct 2026 05:33:13 -0400"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] LWN.net Weekly Edition for October 29, 2026",
-    "title_pt": "[$] LWN.net Weekly Edition for October 29, 2026",
-    "summary_en": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : Python JIT; Kernel clean up; Rust panics; Future Rust features; Northstar browser; 7.4 merge window; Smaller kernel stacks.\n               Briefs : KeePassXC 2.8.0; Redox ring buffers; Rust in systemd; Quotes; ...\n               Announcements : Newsletters, conferences, security updates, patches, and more.",
-    "summary_pt": "Inside this week's LWN.net Weekly Edition:\n         \n \n   Front : Python JIT; Kernel clean up; Rust panics; Future Rust features; Northstar browser; 7.4 merge window; Smaller kernel stacks.\n               Briefs : KeePassXC 2.8.0; Redox ring buffers; Rust in systemd; Quotes; ...\n               Announcements : Newsletters, conferences, security updates, patches, and more.",
-    "link": "https://lwn.net/Articles/1102136/",
-    "date": "Thu, 29 Oct 2026 00:19:08 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "A report from the LPC sched_ext microconference",
-    "title_pt": "A report from the LPC sched_ext microconference",
-    "summary_en": "The Linux Plumbers Conference blog has  a\nreport  from the sched_ext microconference held in Prague.\n \n \n\tThree main topics dominated the discussions\n\t \n   Priority inversion and how to handle it in sched_ext : lock holder and\n  \t     lock waiter preemption, time slice extension, and making proxy execution\n  \t     work together with BPF schedulers. \n   Paravirtualized scheduling : letting the h...",
-    "summary_pt": "The Linux Plumbers Conference blog has  a\nreport  from the sched_ext microconference held in Prague.\n \n \n\tThree main topics dominated the discussions\n\t \n   Priority inversion and how to handle it in sched_ext : lock holder and\n  \t     lock waiter preemption, time slice extension, and making proxy execution\n  \t     work together with BPF schedulers. \n   Paravirtualized scheduling : letting the h...",
-    "link": "https://lwn.net/Articles/1103426/",
-    "date": "Wed, 28 Oct 2026 22:11:43 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "GXVK: 3Dfx Glide API Implemented Atop Vulkan For Modern Usage",
-    "title_pt": "GXVK: 3Dfx Glide API Implemented Atop Vulkan For Modern Usage",
-    "summary_en": "The open-source D7VK project that implements the Direct3D 7 / 6 / 5 / 3 APIs atop the Vulkan API for faster, modern performance is out with a new release. This new D7VK 2.4 release came as a bit of a surprise since it was just last month D7VK announced its maturity status and more or less in maintenance mode. But brought up in today's D7VK 2.4 announcement is an even bigger surprise: there's no...",
-    "summary_pt": "The open-source D7VK project that implements the Direct3D 7 / 6 / 5 / 3 APIs atop the Vulkan API for faster, modern performance is out with a new release. This new D7VK 2.4 release came as a bit of a surprise since it was just last month D7VK announced its maturity status and more or less in maintenance mode. But brought up in today's D7VK 2.4 announcement is an even bigger surprise: there's no...",
-    "link": "https://www.phoronix.com/news/GXVK-3Dfx-Glide-Vulkan",
-    "date": "Wed, 28 Oct 2026 20:44:56 -0400"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Armbian Imager 2.5 Released with First-Boot Profiles, Revamped Settings Page",
-    "title_pt": "Armbian Imager 2.5 Released with First-Boot Profiles, Revamped Settings Page",
-    "summary_en": "Armbian Imager 2.5 open-source utility for flashing Armbian Linux on single-board computers is now available for download with new features and many improvements. \n The post  Armbian Imager 2.5 Released with First-Boot Profiles, Revamped Settings Page  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Armbian Imager 2.5 open-source utility for flashing Armbian Linux on single-board computers is now available for download with new features and many improvements. \n The post  Armbian Imager 2.5 Released with First-Boot Profiles, Revamped Settings Page  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/armbian-imager-2-5-released-with-first-boot-profiles-revamped-settings-page?utm_source=rss",
-    "date": "Wed, 28 Oct 2026 19:01:10 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Canonical Plans to Revive Its Immutable Ubuntu Core Desktop Flavor",
-    "title_pt": "Canonical Plans to Revive Its Immutable Ubuntu Core Desktop Flavor",
-    "summary_en": "Ubuntu maker Canonical is bringing Ubuntu Core Desktop back from the dead, and this time, they mean business. \n The post  Canonical Plans to Revive Its Immutable Ubuntu Core Desktop Flavor  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Ubuntu maker Canonical is bringing Ubuntu Core Desktop back from the dead, and this time, they mean business. \n The post  Canonical Plans to Revive Its Immutable Ubuntu Core Desktop Flavor  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/canonical-plans-to-revive-its-immutable-ubuntu-core-desktop-flavor?utm_source=rss",
-    "date": "Wed, 28 Oct 2026 18:22:59 +0000"
   }
 ]
