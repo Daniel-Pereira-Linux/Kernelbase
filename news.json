@@ -1,6 +1,24 @@
 [
   {
     "source": "Phoronix",
+    "title_en": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
+    "title_pt": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
+    "summary_en": "Following the recent OpenShot 4.3 video editor release with a full Vulkan video pipeline, fellow open-source video editor Shotcut is introducing a new experimental Vulkan video pipeline. Shotcut 27.1 Alpha is out today with this feature and more...",
+    "summary_pt": "Following the recent OpenShot 4.3 video editor release with a full Vulkan video pipeline, fellow open-source video editor Shotcut is introducing a new experimental Vulkan video pipeline. Shotcut 27.1 Alpha is out today with this feature and more...",
+    "link": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
+    "date": "Sat, 26 Dec 2026 20:28:20 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
+    "title_pt": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
+    "summary_en": "Thank Microsoft for the latest micro-optimization to the Linux kernel's boot process when booting many-core servers or VMs...",
+    "summary_pt": "Thank Microsoft for the latest micro-optimization to the Linux kernel's boot process when booting many-core servers or VMs...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
+    "date": "Sat, 26 Dec 2026 18:11:06 -0500"
+  },
+  {
+    "source": "Phoronix",
     "title_en": "NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5",
     "title_pt": "NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5",
     "summary_en": "The modern NTFS file-system driver for Linux picked up O_TMPFILE support with the in-development Linux 7.5 kernel while also landing a number of bug fixes...",
@@ -8980,23 +8998,5 @@
     "summary_pt": "Scribus 1.6.7 free and open-source desktop publishing software is now available for download with various improvements, as well as bug and security fixes. \n The post  Scribus 1.6.7 Open-Source Desktop Publishing App Released with Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
     "link": "https://9to5linux.com/scribus-1-6-7-open-source-desktop-publishing-app-released-with-improvements",
     "date": "Wed, 28 Oct 2026 00:35:43 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Mozilla Thunderbird 159 Email Client Improves Tray Icon Support on Linux",
-    "title_pt": "Mozilla Thunderbird 159 Email Client Improves Tray Icon Support on Linux",
-    "summary_en": "Mozilla Thunderbird 159 open-source email client is now available for download with updated tray icons on Linux to indicate unread mail and show the message count in the tooltip. \n The post  Mozilla Thunderbird 159 Email Client Improves Tray Icon Support on Linux  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Mozilla Thunderbird 159 open-source email client is now available for download with updated tray icons on Linux to indicate unread mail and show the message count in the tooltip. \n The post  Mozilla Thunderbird 159 Email Client Improves Tray Icon Support on Linux  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/mozilla-thunderbird-159-email-client-improves-tray-icon-support-on-linux",
-    "date": "Tue, 27 Oct 2026 18:07:42 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Graphics/NPU Driver Changes Already Begin Queuing Up For What Will Be Linux 7.5",
-    "title_pt": "Graphics/NPU Driver Changes Already Begin Queuing Up For What Will Be Linux 7.5",
-    "summary_en": "Since last week drm-misc-next pull requests have already been sent out to DRM-Next to begin staging new feature code for what's intended for the Linux 7.5 kernel cycle kicking off at the end of the year...",
-    "summary_pt": "Since last week drm-misc-next pull requests have already been sent out to DRM-Next to begin staging new feature code for what's intended for the Linux 7.5 kernel cycle kicking off at the end of the year...",
-    "link": "https://www.phoronix.com/news/Linux-7.5-drm-misc-next",
-    "date": "Thu, 29 Oct 2026 05:48:22 -0400"
   }
 ]
