@@ -1,6 +1,51 @@
 [
   {
     "source": "Phoronix",
+    "title_en": "GCC LLM Skills To Help Open-Source Compiler Developers",
+    "title_pt": "GCC LLM Skills To Help Open-Source Compiler Developers",
+    "summary_en": "While the current GCC AI policy blocks any \"legally significant\" code contributions having LLM-generated content to the GNU Compiler Collection, it doesn't stop GCC developers from making use of AI/LLMs in their own personal workflows for enhancing their development experience. Posted this week were some unofficial new GCC LLM skills for helping developers...",
+    "summary_pt": "While the current GCC AI policy blocks any \"legally significant\" code contributions having LLM-generated content to the GNU Compiler Collection, it doesn't stop GCC developers from making use of AI/LLMs in their own personal workflows for enhancing their development experience. Posted this week were some unofficial new GCC LLM skills for helping developers...",
+    "link": "https://www.phoronix.com/news/GCC-LLM-Skills",
+    "date": "Sun, 27 Dec 2026 08:17:55 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
+    "title_pt": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
+    "summary_en": "While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series...",
+    "summary_pt": "While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
+    "date": "Sun, 27 Dec 2026 06:37:41 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Dav1d 1.6 Released With Much Greater Scalability For Today's High Core Count CPUs",
+    "title_pt": "Dav1d 1.6 Released With Much Greater Scalability For Today's High Core Count CPUs",
+    "summary_en": "As a lovely holiday treat, VideoLAN lead developer Jean-Baptiste Kempf announced the release of the Dav1d 1.6 CPU-based AV1 video decoder. The dav1d 1.6 update is delivering significantly higher performance with today's high core count processors...",
+    "summary_pt": "As a lovely holiday treat, VideoLAN lead developer Jean-Baptiste Kempf announced the release of the Dav1d 1.6 CPU-based AV1 video decoder. The dav1d 1.6 update is delivering significantly higher performance with today's high core count processors...",
+    "link": "https://www.phoronix.com/news/dav1d-1.6-Released",
+    "date": "Sun, 27 Dec 2026 06:18:30 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids & Nova Lake",
+    "title_pt": "Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids & Nova Lake",
+    "summary_en": "All of the tooling updates for Linux's perf subsystem were merged this week for Linux 7.5 from new CPU reporting capabilities to lowering the per-symbol memory overhead...",
+    "summary_pt": "All of the tooling updates for Linux's perf subsystem were merged this week for Linux 7.5 from new CPU reporting capabilities to lowering the per-symbol memory overhead...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Perf-Tools",
+    "date": "Sun, 27 Dec 2026 06:11:27 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3",
+    "title_pt": "Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3",
+    "summary_en": "Asahi Linux is marking the end of 2026 with a fresh progress report on their Apple Silicon efforts and highlighting their accomplishments of the year...",
+    "summary_pt": "Asahi Linux is marking the end of 2026 with a fresh progress report on their Apple Silicon efforts and highlighting their accomplishments of the year...",
+    "link": "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
+    "date": "Sun, 27 Dec 2026 06:00:46 -0500"
+  },
+  {
+    "source": "Phoronix",
     "title_en": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
     "title_pt": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
     "summary_en": "Following the recent OpenShot 4.3 video editor release with a full Vulkan video pipeline, fellow open-source video editor Shotcut is introducing a new experimental Vulkan video pipeline. Shotcut 27.1 Alpha is out today with this feature and more...",
@@ -8953,50 +8998,5 @@
     "summary_pt": "A change merged for Linux 7.4 is showing some mighty big speed-ups for the FAT32 file-system...",
     "link": "https://www.phoronix.com/news/Linux-7.4-Faster-FAT32",
     "date": "Thu, 29 Oct 2026 06:06:09 -0400"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Armbian Imager 2.5 Released with First-Boot Profiles, Revamped Settings Page",
-    "title_pt": "Armbian Imager 2.5 Released with First-Boot Profiles, Revamped Settings Page",
-    "summary_en": "Armbian Imager 2.5 open-source utility for flashing Armbian Linux on single-board computers is now available for download with new features and many improvements. \n The post  Armbian Imager 2.5 Released with First-Boot Profiles, Revamped Settings Page  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Armbian Imager 2.5 open-source utility for flashing Armbian Linux on single-board computers is now available for download with new features and many improvements. \n The post  Armbian Imager 2.5 Released with First-Boot Profiles, Revamped Settings Page  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/armbian-imager-2-5-released-with-first-boot-profiles-revamped-settings-page",
-    "date": "Wed, 28 Oct 2026 19:01:10 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Canonical Plans to Revive Its Immutable Ubuntu Core Desktop Flavor",
-    "title_pt": "Canonical Plans to Revive Its Immutable Ubuntu Core Desktop Flavor",
-    "summary_en": "Ubuntu maker Canonical is bringing Ubuntu Core Desktop back from the dead, and this time, they mean business. \n The post  Canonical Plans to Revive Its Immutable Ubuntu Core Desktop Flavor  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Ubuntu maker Canonical is bringing Ubuntu Core Desktop back from the dead, and this time, they mean business. \n The post  Canonical Plans to Revive Its Immutable Ubuntu Core Desktop Flavor  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/canonical-plans-to-revive-its-immutable-ubuntu-core-desktop-flavor",
-    "date": "Wed, 28 Oct 2026 18:22:59 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "System76 Teases Thelio Prime AMD Mini Linux PC Running Pop!_OS with COSMIC",
-    "title_pt": "System76 Teases Thelio Prime AMD Mini Linux PC Running Pop!_OS with COSMIC",
-    "summary_en": "System76 unveils Thelio Prime as a Linux-powered mini PC running the Pop!_OS 24.04 LTS distribution with the COSMIC desktop environment. \n The post  System76 Teases Thelio Prime AMD Mini Linux PC Running Pop!_OS with COSMIC  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "System76 unveils Thelio Prime as a Linux-powered mini PC running the Pop!_OS 24.04 LTS distribution with the COSMIC desktop environment. \n The post  System76 Teases Thelio Prime AMD Mini Linux PC Running Pop!_OS with COSMIC  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/system76-teases-thelio-prime-amd-mini-linux-pc-running-pop_os-with-cosmic",
-    "date": "Wed, 28 Oct 2026 17:01:56 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Mesa 26.2.6 Released with Fixes for RADV, ANV, Zink, RadeonSI, and Freedreno",
-    "title_pt": "Mesa 26.2.6 Released with Fixes for RADV, ANV, Zink, RadeonSI, and Freedreno",
-    "summary_en": "Mesa 26.2.6 is is now available for download as a bug fix update to the Mesa 26.2 series, focusing on driver-specific corrections across AMD, Intel, Qualcomm, ARM, and software rendering backends. \n The post  Mesa 26.2.6 Released with Fixes for RADV, ANV, Zink, RadeonSI, and Freedreno  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended fo...",
-    "summary_pt": "Mesa 26.2.6 is is now available for download as a bug fix update to the Mesa 26.2 series, focusing on driver-specific corrections across AMD, Intel, Qualcomm, ARM, and software rendering backends. \n The post  Mesa 26.2.6 Released with Fixes for RADV, ANV, Zink, RadeonSI, and Freedreno  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended fo...",
-    "link": "https://9to5linux.com/mesa-26-2-6-released-with-fixes-for-radv-anv-zink-radeonsi-and-freedreno",
-    "date": "Wed, 28 Oct 2026 16:24:21 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Scribus 1.6.7 Open-Source Desktop Publishing App Released with Improvements",
-    "title_pt": "Scribus 1.6.7 Open-Source Desktop Publishing App Released with Improvements",
-    "summary_en": "Scribus 1.6.7 free and open-source desktop publishing software is now available for download with various improvements, as well as bug and security fixes. \n The post  Scribus 1.6.7 Open-Source Desktop Publishing App Released with Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Scribus 1.6.7 free and open-source desktop publishing software is now available for download with various improvements, as well as bug and security fixes. \n The post  Scribus 1.6.7 Open-Source Desktop Publishing App Released with Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/scribus-1-6-7-open-source-desktop-publishing-app-released-with-improvements",
-    "date": "Wed, 28 Oct 2026 00:35:43 +0000"
   }
 ]
