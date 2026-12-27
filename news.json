@@ -1,5 +1,23 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "9to5Linux Weekly Roundup: December 27th, 2026",
+    "title_pt": "9to5Linux Weekly Roundup: December 27th, 2026",
+    "summary_en": "9to5Linux Weekly Roundup for December 27th 2026, brings news about Linux 7.4, MX Linux 25.4, HandBrake 1.12, PorteuX 3.0, Darktable 5.8, SparkyLinux 8.5, GNU Linux-libre 7.4, Finnix 252, Mixxx 2.6, Kali Linux 2026.4, Mesa 26.3.3, Distrobox 2.0, DietPi 10.10, LibreOffice 26.8.4, qBittorrent 5.3.2, and more. \n The post  9to5Linux Weekly Roundup: December 27th, 2026  appeared first on  9to5Linux  ...",
+    "summary_pt": "9to5Linux Weekly Roundup for December 27th 2026, brings news about Linux 7.4, MX Linux 25.4, HandBrake 1.12, PorteuX 3.0, Darktable 5.8, SparkyLinux 8.5, GNU Linux-libre 7.4, Finnix 252, Mixxx 2.6, Kali Linux 2026.4, Mesa 26.3.3, Distrobox 2.0, DietPi 10.10, LibreOffice 26.8.4, qBittorrent 5.3.2, and more. \n The post  9to5Linux Weekly Roundup: December 27th, 2026  appeared first on  9to5Linux  ...",
+    "link": "https://9to5linux.com/9to5linux-weekly-roundup-december-27th-2026",
+    "date": "Sun, 27 Dec 2026 15:37:48 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls",
+    "title_pt": "APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls",
+    "summary_en": "One of the open-source tools that has been useful for Mesa graphics driver developers and those profiling/fixing game engine issues and other 3D driver bugs on Linux over the years has been APITrace for tracing OpenGL and Direct3D API calls in an effective manner. Out today is APITrace 15.0 with more enhancements to this long-used open-source tool...",
+    "summary_pt": "One of the open-source tools that has been useful for Mesa graphics driver developers and those profiling/fixing game engine issues and other 3D driver bugs on Linux over the years has been APITrace for tracing OpenGL and Direct3D API calls in an effective manner. Out today is APITrace 15.0 with more enhancements to this long-used open-source tool...",
+    "link": "https://www.phoronix.com/news/APITrace-15.0-Released",
+    "date": "Sun, 27 Dec 2026 08:27:10 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "GCC LLM Skills To Help Open-Source Compiler Developers",
     "title_pt": "GCC LLM Skills To Help Open-Source Compiler Developers",
@@ -8980,23 +8998,5 @@
     "summary_pt": "The many Linux wired and wireless networking driver improvements were merged this week for the ongoing Linux 7.4 merge window....",
     "link": "https://www.phoronix.com/news/Linux-7.4-Networking",
     "date": "Thu, 29 Oct 2026 08:55:00 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "AMD's ROCm HRX Loom v0.1 Released For Targeting AMD CPUs, GPUs & NPUs",
-    "title_pt": "AMD's ROCm HRX Loom v0.1 Released For Targeting AMD CPUs, GPUs & NPUs",
-    "summary_en": "At this year's AMD Advancing AI event Hyperloom was announced among the ROCm improvements to expect. Hyperloom aims for agentic  workload optimizations and more with quote powerful abilities if everything works out right. As part of the latest round of ROCm advancements, the Loom SDK v0.1 release was released today...",
-    "summary_pt": "At this year's AMD Advancing AI event Hyperloom was announced among the ROCm improvements to expect. Hyperloom aims for agentic  workload optimizations and more with quote powerful abilities if everything works out right. As part of the latest round of ROCm advancements, the Loom SDK v0.1 release was released today...",
-    "link": "https://www.phoronix.com/news/AMD-ROCm-HRX-Loom-0.1",
-    "date": "Thu, 29 Oct 2026 06:22:15 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "FAT32 File-System Seeing As Much As 265x Improvement With Linux 7.4",
-    "title_pt": "FAT32 File-System Seeing As Much As 265x Improvement With Linux 7.4",
-    "summary_en": "A change merged for Linux 7.4 is showing some mighty big speed-ups for the FAT32 file-system...",
-    "summary_pt": "A change merged for Linux 7.4 is showing some mighty big speed-ups for the FAT32 file-system...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Faster-FAT32",
-    "date": "Thu, 29 Oct 2026 06:06:09 -0400"
   }
 ]
