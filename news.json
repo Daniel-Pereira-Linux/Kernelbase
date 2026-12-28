@@ -1,5 +1,14 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
+    "title_pt": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
+    "summary_en": "Intel's Jay shader compiler within Mesa has come together quite nicely this year as a replacement to their older \"BRW\" shader compiler code. With this quarter's Mesa 26.3 release, newer Xe2 and Xe3 graphics are benefiting from it by default to help provide better Intel Linux graphics performance as we move into the new year.",
+    "summary_pt": "Intel's Jay shader compiler within Mesa has come together quite nicely this year as a replacement to their older \"BRW\" shader compiler code. With this quarter's Mesa 26.3 release, newer Xe2 and Xe3 graphics are benefiting from it by default to help provide better Intel Linux graphics performance as we move into the new year.",
+    "link": "https://www.phoronix.com/review/intel-jay-linux",
+    "date": "Sun, 27 Dec 2026 15:09:00 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "9to5Linux Weekly Roundup: December 27th, 2026",
     "title_pt": "9to5Linux Weekly Roundup: December 27th, 2026",
@@ -8989,14 +8998,5 @@
     "summary_pt": "For those curious how NVIDIA Vera is scaling between single and dual socket deployments, here are some benchmarks I carried out a while back exploring the power and performance from one to two Vera CPUs.",
     "link": "https://www.phoronix.com/review/nvidia-vera-1p-2p",
     "date": "Thu, 29 Oct 2026 09:36:24 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Linux 7.4 Networking Brings Hardware Pacing Offload, New Drivers & More Performance",
-    "title_pt": "Linux 7.4 Networking Brings Hardware Pacing Offload, New Drivers & More Performance",
-    "summary_en": "The many Linux wired and wireless networking driver improvements were merged this week for the ongoing Linux 7.4 merge window....",
-    "summary_pt": "The many Linux wired and wireless networking driver improvements were merged this week for the ongoing Linux 7.4 merge window....",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Networking",
-    "date": "Thu, 29 Oct 2026 08:55:00 -0400"
   }
 ]
