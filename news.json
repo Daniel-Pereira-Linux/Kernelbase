@@ -1,6 +1,33 @@
 [
   {
     "source": "Phoronix",
+    "title_en": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+    "title_pt": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+    "summary_en": "It will still be a while before seeing native AV2 GPU-accelerated video decoding with the AV2 v1.0 specification having just been finalized earlier this year, but there is now an open-source project working on AV2 decoding using Vulkan compute shaders...",
+    "summary_pt": "It will still be a while before seeing native AV2 GPU-accelerated video decoding with the AV2 v1.0 specification having just been finalized earlier this year, but there is now an open-source project working on AV2 decoding using Vulkan compute shaders...",
+    "link": "https://www.phoronix.com/news/AV2-Vulkan",
+    "date": "Mon, 28 Dec 2026 06:22:35 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
+    "title_pt": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
+    "summary_en": "China's LoongArch CPU architecture support continues being improved upon within the mainline Linux kernel. One of my Linux hardware testing highlights this year was finally being able to try out LoongArch CPUs in the form of the Loongson 3B6000 and that worked out fairly well. Since then the Linux LoongArch support continues to improve and will re-visit those benchmarks soon...",
+    "summary_pt": "China's LoongArch CPU architecture support continues being improved upon within the mainline Linux kernel. One of my Linux hardware testing highlights this year was finally being able to try out LoongArch CPUs in the form of the Loongson 3B6000 and that worked out fairly well. Since then the Linux LoongArch support continues to improve and will re-visit those benchmarks soon...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
+    "date": "Mon, 28 Dec 2026 06:09:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5",
+    "title_pt": "F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5",
+    "summary_en": "The Flash-Friendly file-System (F2FS) updates have been submitted for the Linux 7.5 kernel...",
+    "summary_pt": "The Flash-Friendly file-System (F2FS) updates have been submitted for the Linux 7.5 kernel...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-F2FS",
+    "date": "Mon, 28 Dec 2026 05:56:30 -0500"
+  },
+  {
+    "source": "Phoronix",
     "title_en": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
     "title_pt": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
     "summary_en": "Intel's Jay shader compiler within Mesa has come together quite nicely this year as a replacement to their older \"BRW\" shader compiler code. With this quarter's Mesa 26.3 release, newer Xe2 and Xe3 graphics are benefiting from it by default to help provide better Intel Linux graphics performance as we move into the new year.",
@@ -8971,32 +8998,5 @@
     "summary_pt": "The foundation of the design for containers in the kernel is that there\nisn't one; there is no container abstraction that the kernel recognizes.\nInstead, the kernel provides a long list of components — namespaces,\ncontrol groups, sandboxing mechanisms, and more — along with a note that\nsays, in effect, \"some assembly required\".  There have been  attempts  ( repeatedly ) over the years to turn c...",
     "link": "https://lwn.net/Articles/1102593/",
     "date": "Thu, 29 Oct 2026 14:02:30 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Security updates for Thursday",
-    "title_pt": "Security updates for Thursday",
-    "summary_en": "Security updates have been issued by  AlmaLinux  (cjose, emacs, expat, gcc-toolset-15-gcc, java-17-openjdk, java-25-openjdk, kernel, kernel-rt, libX11, libXi, libXrender, libXtst, mod_auth_openidc:2.3, pki-deps:10.6, thunderbird, webkit2gtk3, and yggdrasil),  Debian  (chromium, firefox-esr, and openjdk-25),  Fedora  (firefox, librabbitmq, libreswan, python-pillow, and unbound),  Mageia  (fio an...",
-    "summary_pt": "Security updates have been issued by  AlmaLinux  (cjose, emacs, expat, gcc-toolset-15-gcc, java-17-openjdk, java-25-openjdk, kernel, kernel-rt, libX11, libXi, libXrender, libXtst, mod_auth_openidc:2.3, pki-deps:10.6, thunderbird, webkit2gtk3, and yggdrasil),  Debian  (chromium, firefox-esr, and openjdk-25),  Fedora  (firefox, librabbitmq, libreswan, python-pillow, and unbound),  Mageia  (fio an...",
-    "link": "https://lwn.net/Articles/1103666/",
-    "date": "Thu, 29 Oct 2026 13:18:42 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "F2FS Adds Opt-In Multi-Grain Timestamps With Linux 7.4, Other Improvements",
-    "title_pt": "F2FS Adds Opt-In Multi-Grain Timestamps With Linux 7.4, Other Improvements",
-    "summary_en": "The F2FS (Flash Friendly File-System) improvements have been merged for Linux 7.4 to further enhance this flash-optimized solution...",
-    "summary_pt": "The F2FS (Flash Friendly File-System) improvements have been merged for Linux 7.4 to further enhance this flash-optimized solution...",
-    "link": "https://www.phoronix.com/news/F2FS-Linux-7.4",
-    "date": "Thu, 29 Oct 2026 12:52:52 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "NVIDIA Vera Single vs. Dual Socket CPU Performance",
-    "title_pt": "NVIDIA Vera Single vs. Dual Socket CPU Performance",
-    "summary_en": "For those curious how NVIDIA Vera is scaling between single and dual socket deployments, here are some benchmarks I carried out a while back exploring the power and performance from one to two Vera CPUs.",
-    "summary_pt": "For those curious how NVIDIA Vera is scaling between single and dual socket deployments, here are some benchmarks I carried out a while back exploring the power and performance from one to two Vera CPUs.",
-    "link": "https://www.phoronix.com/review/nvidia-vera-1p-2p",
-    "date": "Thu, 29 Oct 2026 09:36:24 -0400"
   }
 ]
