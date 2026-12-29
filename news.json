@@ -1,5 +1,14 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+    "title_pt": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+    "summary_en": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...",
+    "summary_pt": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-USB",
+    "date": "Mon, 28 Dec 2026 20:47:58 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "Slackware-Based Salix 2026.12 Released with Linux Kernel 6.18 LTS, Xfce 4.20",
     "title_pt": "Slackware-Based Salix 2026.12 Released with Linux Kernel 6.18 LTS, Xfce 4.20",
@@ -8989,14 +8998,5 @@
     "summary_pt": "With today's AI/LLM capabilities, there is almost a new operating system heard about each week \"coded from scratch\" predominantly via AI agents. This week was no exception with another project hitting our email inbox. Though most of them are open-source, this one is closed-source in the name of security...",
     "link": "https://www.phoronix.com/news/NULLos",
     "date": "Fri, 30 Oct 2026 08:23:06 -0400"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "AMD PerfOpt Makes it Into Linux 7.4 As A Nice Performance Boost For AMD iGPUs",
-    "title_pt": "AMD PerfOpt Makes it Into Linux 7.4 As A Nice Performance Boost For AMD iGPUs",
-    "summary_en": "As anticipated, the AMD PerfOpt feature was picked up for the Linux 7.4 kernel. As shown already in multiple Phoronix benchmarks, AMD PerfOpt makes for a nice performance boost for AMD integrated graphics, especially for AI workloads...",
-    "summary_pt": "As anticipated, the AMD PerfOpt feature was picked up for the Linux 7.4 kernel. As shown already in multiple Phoronix benchmarks, AMD PerfOpt makes for a nice performance boost for AMD integrated graphics, especially for AI workloads...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-IOMMU",
-    "date": "Fri, 30 Oct 2026 06:21:54 -0400"
   }
 ]
