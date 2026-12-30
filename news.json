@@ -1,6 +1,51 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29",
+    "title_pt": "LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29",
+    "summary_en": "LinuxConsole 2026 independent distribution is now available for download powered by Linux kernel 6.18 LTS and featuring the latest MATE 1.29 desktop environment by default. \n The post  LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "LinuxConsole 2026 independent distribution is now available for download powered by Linux kernel 6.18 LTS and featuring the latest MATE 1.29 desktop environment by default. \n The post  LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/linuxconsole-2026-is-out-with-flatpak-support-opkg-manager-and-mate-1-29",
+    "date": "Wed, 30 Dec 2026 20:16:27 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "EndeavourOS Triton Rolls Out with Linux 7.3 LTS, KDE Plasma 6.8, and More",
+    "title_pt": "EndeavourOS Triton Rolls Out with Linux 7.3 LTS, KDE Plasma 6.8, and More",
+    "summary_en": "EndeavourOS Triton distribution is now available for download with Linux kernel 7.3 LTS, KDE Plasma 6.8, and other changes. Here’s what’s new! \n The post  EndeavourOS Triton Rolls Out with Linux 7.3 LTS, KDE Plasma 6.8, and More  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "EndeavourOS Triton distribution is now available for download with Linux kernel 7.3 LTS, KDE Plasma 6.8, and other changes. Here’s what’s new! \n The post  EndeavourOS Triton Rolls Out with Linux 7.3 LTS, KDE Plasma 6.8, and More  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/endeavouros-triton-rolls-out-with-linux-7-3-lts-kde-plasma-6-8-and-more",
+    "date": "Wed, 30 Dec 2026 18:43:23 +0000"
+  },
+  {
+    "source": "Planet Kernel",
+    "title_en": "Matthew Garrett: Getting Google Cast on my Soundbar",
+    "title_pt": "Matthew Garrett: Getting Google Cast on my Soundbar",
+    "summary_en": "I have a Samsung Q800A soundbar. It ships with built-in support for the Apple Airplay protocol, but I’m not really an Apple kind of guy so that’s never been particularly helpful for me. So, instead, I have a Chromecast Audio plugged into it via TOSLINK, and that works fine - except for the fact that there’s no way to explicitly pick TOSLINK as the audio input. Instead, there’s a “Digital In” op...",
+    "summary_pt": "I have a Samsung Q800A soundbar. It ships with built-in support for the Apple Airplay protocol, but I’m not really an Apple kind of guy so that’s never been particularly helpful for me. So, instead, I have a Chromecast Audio plugged into it via TOSLINK, and that works fine - except for the fact that there’s no way to explicitly pick TOSLINK as the audio input. Instead, there’s a “Digital In” op...",
+    "link": "https://codon.org.uk/~mjg59/blog/p/getting-google-cast-on-my-soundbar/",
+    "date": "Fri, 30 Oct 2026 18:03:47 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
+    "title_pt": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
+    "summary_en": "Before closing out the year, EndeavourOS is out with its new \"Triton\" release that brings a variety of improvements to this Arch Linux based distribution...",
+    "summary_pt": "Before closing out the year, EndeavourOS is out with its new \"Triton\" release that brings a variety of improvements to this Arch Linux based distribution...",
+    "link": "https://www.phoronix.com/news/EndeavourOS-Triton",
+    "date": "Wed, 30 Dec 2026 16:08:16 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026",
+    "title_pt": "Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026",
+    "summary_en": "As part of my year-end benchmarking rituals tend to be a fresh look at open-source Nouveau graphics driver stack compared to the official NVIDIA Linux driver stack. Here is the 2026 edition at how the latest Nouveau and Mesa NVK driver performance is looking relative to the NVIDIA R620 driver both on RTX 50 Blackwell and RTX 40 Ada graphics cards.",
+    "summary_pt": "As part of my year-end benchmarking rituals tend to be a fresh look at open-source Nouveau graphics driver stack compared to the official NVIDIA Linux driver stack. Here is the 2026 edition at how the latest Nouveau and Mesa NVK driver performance is looking relative to the NVIDIA R620 driver both on RTX 50 Blackwell and RTX 40 Ada graphics cards.",
+    "link": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+    "date": "Wed, 30 Dec 2026 13:45:55 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Armbian Imager 2.6 Released with Profile Editing and Faster Flashing",
     "title_pt": "Armbian Imager 2.6 Released with Profile Editing and Faster Flashing",
     "summary_en": "Armbian Imager 2.6 open-source utility for flashing Armbian Linux on single-board computers is now available for download with new features, improvements, and bug fixes. \n The post  Armbian Imager 2.6 Released with Profile Editing and Faster Flashing  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
@@ -8953,50 +8998,5 @@
     "summary_pt": "OpenShot 4.1 open-source video editor is now available for download with native text editing, native Linux ARM64 builds, CLI automation, and more. \n The post  OpenShot 4.1 Video Editor Is Out with Native ARM64 Linux Builds and Text Editing  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
     "link": "https://9to5linux.com/openshot-4-1-video-editor-is-out-with-native-arm64-linux-builds-and-text-editing",
     "date": "Sat, 31 Oct 2026 21:45:56 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "A massive pile of security updates for Saturday",
-    "title_pt": "A massive pile of security updates for Saturday",
-    "summary_en": "Security updates have been issued by  AlmaLinux  (.NET 10.0, .NET 11.0, .NET 8.0, .NET 9.0, aspell, bind, bind9.18, container-tools:1.0, container-tools:rhel8, curl, dogtag-pki, ignition, java-21-openjdk, python-pillow, tomcat, and virt:rhel, virt-devel:rhel),  Debian  (antiword, cyrus-sasl2, dovecot, dpdk, nss, python-git, and thunderbird),  Fedora  (7zip, aegisub, aom, apptainer, arm-none-eab...",
-    "summary_pt": "Security updates have been issued by  AlmaLinux  (.NET 10.0, .NET 11.0, .NET 8.0, .NET 9.0, aspell, bind, bind9.18, container-tools:1.0, container-tools:rhel8, curl, dogtag-pki, ignition, java-21-openjdk, python-pillow, tomcat, and virt:rhel, virt-devel:rhel),  Debian  (antiword, cyrus-sasl2, dovecot, dpdk, nss, python-git, and thunderbird),  Fedora  (7zip, aegisub, aom, apptainer, arm-none-eab...",
-    "link": "https://lwn.net/Articles/1104612/",
-    "date": "Sat, 31 Oct 2026 22:34:30 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "OpenShot 4.1 Released With Auto-Optimize, CLI Automation & ARM64 Linux Builds",
-    "title_pt": "OpenShot 4.1 Released With Auto-Optimize, CLI Automation & ARM64 Linux Builds",
-    "summary_en": "OpenShot is closing out the month of October by releasing OpenShot 4.1 as the latest major feature release for this useful open-source video editing solution...",
-    "summary_pt": "OpenShot is closing out the month of October by releasing OpenShot 4.1 as the latest major feature release for this useful open-source video editing solution...",
-    "link": "https://www.phoronix.com/news/OpenShot-4.1-Released",
-    "date": "Sat, 31 Oct 2026 19:28:50 -0400"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Linux Mint Devs Introduce New System Monitor and Terminal Emulator Apps",
-    "title_pt": "Linux Mint Devs Introduce New System Monitor and Terminal Emulator Apps",
-    "summary_en": "Linux Mint devs unveil new system monitor, archive manager, and terminal emulator apps for Linux Mint, along with a preview pane for Nemo and hibernation support. \n The post  Linux Mint Devs Introduce New System Monitor and Terminal Emulator Apps  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Linux Mint devs unveil new system monitor, archive manager, and terminal emulator apps for Linux Mint, along with a preview pane for Nemo and hibernation support. \n The post  Linux Mint Devs Introduce New System Monitor and Terminal Emulator Apps  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/linux-mint-devs-introduce-new-system-monitor-and-terminal-emulator-apps",
-    "date": "Sat, 31 Oct 2026 15:47:42 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Enlightenment 0.28 Desktop Adds PipeWire Support, NetworkManager Module",
-    "title_pt": "Enlightenment 0.28 Desktop Adds PipeWire Support, NetworkManager Module",
-    "summary_en": "Enlightenment 0.28 desktop environment arrives with PipeWire support, a NetworkManager module, initial NetBSD support, mixer actions, an integrated clipboard history module, and more. \n The post  Enlightenment 0.28 Desktop Adds PipeWire Support, NetworkManager Module  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scr...",
-    "summary_pt": "Enlightenment 0.28 desktop environment arrives with PipeWire support, a NetworkManager module, initial NetBSD support, mixer actions, an integrated clipboard history module, and more. \n The post  Enlightenment 0.28 Desktop Adds PipeWire Support, NetworkManager Module  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scr...",
-    "link": "https://9to5linux.com/enlightenment-0-28-desktop-adds-pipewire-support-networkmanager-module",
-    "date": "Sat, 31 Oct 2026 15:05:02 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Linux Lite 8.2 Released with Linux Kernel 7.3, Based on Ubuntu 26.04 LTS",
-    "title_pt": "Linux Lite 8.2 Released with Linux Kernel 7.3, Based on Ubuntu 26.04 LTS",
-    "summary_en": "Linux Lite 8.2 distribution is now available for download based on Ubuntu 26.04 LTS (Resolute Raccoon) and powered by the Linux 7.3 kernel series, featuring the Xfce desktop environment. \n The post  Linux Lite 8.2 Released with Linux Kernel 7.3, Based on Ubuntu 26.04 LTS  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not...",
-    "summary_pt": "Linux Lite 8.2 distribution is now available for download based on Ubuntu 26.04 LTS (Resolute Raccoon) and powered by the Linux 7.3 kernel series, featuring the Xfce desktop environment. \n The post  Linux Lite 8.2 Released with Linux Kernel 7.3, Based on Ubuntu 26.04 LTS  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not...",
-    "link": "https://9to5linux.com/linux-lite-8-2-released-with-linux-kernel-7-3-based-on-ubuntu-26-04-lts",
-    "date": "Sat, 31 Oct 2026 14:03:21 +0000"
   }
 ]
