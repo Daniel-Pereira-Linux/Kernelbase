@@ -1,6 +1,24 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "OBS Studio 33.1 Released with Support for VST3 Filters on Audio Sources",
+    "title_pt": "OBS Studio 33.1 Released with Support for VST3 Filters on Audio Sources",
+    "summary_en": "OBS Studio 33.1 open-source video recording and live streaming software is now available for download with support for VST3 filters on audio sources and support for ASIO devices. \n The post  OBS Studio 33.1 Released with Support for VST3 Filters on Audio Sources  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "OBS Studio 33.1 open-source video recording and live streaming software is now available for download with support for VST3 filters on audio sources and support for ASIO devices. \n The post  OBS Studio 33.1 Released with Support for VST3 Filters on Audio Sources  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/obs-studio-33-1-released-with-support-for-vst3-filters-on-audio-sources",
+    "date": "Tue, 29 Dec 2026 23:43:59 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware & Driver Fixes",
+    "title_pt": "ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware & Driver Fixes",
+    "summary_en": "The ReactOS project for providing an open-source operating system with Windows software/driver binary compatibility had a pretty successful 2026. This year ReactOS saw SMP progress, initial USB 3.0 support, install and usage on its NTFS driver, a big update to its DirectX stack, and onto running more games and applications like Half-Life 2. In one of the final big merges of 2026, ReactOS saw so...",
+    "summary_pt": "The ReactOS project for providing an open-source operating system with Windows software/driver binary compatibility had a pretty successful 2026. This year ReactOS saw SMP progress, initial USB 3.0 support, install and usage on its NTFS driver, a big update to its DirectX stack, and onto running more games and applications like Half-Life 2. In one of the final big merges of 2026, ReactOS saw so...",
+    "link": "https://www.phoronix.com/news/ReactOS-2026-Arbiter",
+    "date": "Tue, 29 Dec 2026 19:45:43 -0500"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Labwc 0.20.4 Wayland Compositor Released with New Options and Bug Fixes",
     "title_pt": "Labwc 0.20.4 Wayland Compositor Released with New Options and Bug Fixes",
     "summary_en": "Labwc 0.20.4 wlroots-based window-stacking compositor for Waylan is now available for download with new abilities and several bug fixes. \n The post  Labwc 0.20.4 Wayland Compositor Released with New Options and Bug Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
@@ -8980,23 +8998,5 @@
     "summary_pt": "I have a Samsung Q800A soundbar. It ships with built-in support for the Apple Airplay protocol, but I’m not really an Apple kind of guy so that’s never been particularly helpful for me. So, instead, I have a Chromecast Audio plugged into it via TOSLINK, and that works fine - except for the fact that there’s no way to explicitly pick TOSLINK as the audio input. Instead, there’s a “Digital In” op...",
     "link": "https://codon.org.uk/~mjg59/blog/p/getting-google-cast-on-my-soundbar/",
     "date": "Fri, 30 Oct 2026 18:03:47 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "PostgreSQL 19 Running Behind Schedule Due To AI/LLM Burden",
-    "title_pt": "PostgreSQL 19 Running Behind Schedule Due To AI/LLM Burden",
-    "summary_en": "The PostgreSQL database server typically sees its annual feature release every September~October, but it's not coming until at least November if not longer this year. Due to the increased developer burden due to increased bug reporting and patches via AI/LLM activity, the PostgreSQL developers have been overwhelmed...",
-    "summary_pt": "The PostgreSQL database server typically sees its annual feature release every September~October, but it's not coming until at least November if not longer this year. Due to the increased developer burden due to increased bug reporting and patches via AI/LLM activity, the PostgreSQL developers have been overwhelmed...",
-    "link": "https://www.phoronix.com/news/PostgreSQL-19-Late",
-    "date": "Fri, 30 Oct 2026 14:06:06 -0400"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Shelly 3.1.10 Brings More Reliable AUR Builds and a New “Shell” Progress Bar",
-    "title_pt": "Shelly 3.1.10 Brings More Reliable AUR Builds and a New “Shell” Progress Bar",
-    "summary_en": "Shelly 3.1.10graphical package manager for Arch Linux distributions is now available for download with a new “Shell” progress bar for the command-line interface, AUR build improvements, and more. \n The post  Shelly 3.1.10 Brings More Reliable AUR Builds and a New “Shell” Progress Bar  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for...",
-    "summary_pt": "Shelly 3.1.10graphical package manager for Arch Linux distributions is now available for download with a new “Shell” progress bar for the command-line interface, AUR build improvements, and more. \n The post  Shelly 3.1.10 Brings More Reliable AUR Builds and a New “Shell” Progress Bar  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for...",
-    "link": "https://9to5linux.com/shelly-3-1-10-brings-more-reliable-aur-builds-and-a-new-shell-progress-bar",
-    "date": "Fri, 30 Oct 2026 16:40:25 +0000"
   }
 ]
