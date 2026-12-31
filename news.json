@@ -1,6 +1,15 @@
 [
   {
     "source": "9to5Linux",
+    "title_en": "Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8",
+    "title_pt": "Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8",
+    "summary_en": "Neptune 9.2 distribution is now available for download based on Debian 13 “Trixie” and featuring the long-term supported Linux 6.12.123 LTS kernel. \n The post  Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Neptune 9.2 distribution is now available for download based on Debian 13 “Trixie” and featuring the long-term supported Linux 6.12.123 LTS kernel. \n The post  Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/neptune-9-2-distro-is-now-available-for-download-based-on-debian-13-8",
+    "date": "Thu, 31 Dec 2026 22:59:07 +0000"
+  },
+  {
+    "source": "9to5Linux",
     "title_en": "Enlightenment 0.28.1 Released with Networking, Audio, and Bluetooth Fixes",
     "title_pt": "Enlightenment 0.28.1 Released with Networking, Audio, and Bluetooth Fixes",
     "summary_en": "Enlightenment 0.28.1 desktop environment is now available for download with various fixes and improvements to networking, audio, Bluetooth, display configuration, power management, and desktop stability. \n The post  Enlightenment 0.28.1 Released with Networking, Audio, and Bluetooth Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intende...",
@@ -8989,14 +8998,5 @@
     "summary_pt": "Budgie 10.10.4 is now available as the fourth maintenance update to the Wayland-only Budgie 10.10 desktop environment series with various improvements and bug fixes. \n The post  Budgie 10.10.4 Desktop Environment Released with More Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
     "link": "https://9to5linux.com/budgie-10-10-4-desktop-environment-released-with-more-improvements",
     "date": "Sun, 01 Nov 2026 16:58:53 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Trinity Desktop Environment R14.1.7 Is Out with Support for Ubuntu 26.10",
-    "title_pt": "Trinity Desktop Environment R14.1.7 Is Out with Support for Ubuntu 26.10",
-    "summary_en": "Trinity Desktop Environment (TDE) R14.1.7 desktop environment is now available with support for new distributions, new features, and various enhancements for nostalgic KDE 3.5 fans. \n The post  Trinity Desktop Environment R14.1.7 Is Out with Support for Ubuntu 26.10  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scra...",
-    "summary_pt": "Trinity Desktop Environment (TDE) R14.1.7 desktop environment is now available with support for new distributions, new features, and various enhancements for nostalgic KDE 3.5 fans. \n The post  Trinity Desktop Environment R14.1.7 Is Out with Support for Ubuntu 26.10  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scra...",
-    "link": "https://9to5linux.com/trinity-desktop-environment-r14-1-7-is-out-with-support-for-ubuntu-26-10",
-    "date": "Sun, 01 Nov 2026 16:27:38 +0000"
   }
 ]
