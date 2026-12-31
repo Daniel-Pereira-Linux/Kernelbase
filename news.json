@@ -1,5 +1,95 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "Enlightenment 0.28.1 Released with Networking, Audio, and Bluetooth Fixes",
+    "title_pt": "Enlightenment 0.28.1 Released with Networking, Audio, and Bluetooth Fixes",
+    "summary_en": "Enlightenment 0.28.1 desktop environment is now available for download with various fixes and improvements to networking, audio, Bluetooth, display configuration, power management, and desktop stability. \n The post  Enlightenment 0.28.1 Released with Networking, Audio, and Bluetooth Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intende...",
+    "summary_pt": "Enlightenment 0.28.1 desktop environment is now available for download with various fixes and improvements to networking, audio, Bluetooth, display configuration, power management, and desktop stability. \n The post  Enlightenment 0.28.1 Released with Networking, Audio, and Bluetooth Fixes  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intende...",
+    "link": "https://9to5linux.com/enlightenment-0-28-1-released-with-networking-audio-and-bluetooth-fixes",
+    "date": "Thu, 31 Dec 2026 13:46:27 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Niri 26.12 released",
+    "title_pt": "Niri 26.12 released",
+    "summary_en": "Version\n26.12  of the  niri \nscrollable-tiling Wayland compositor has been released. Some of the notable\nchanges in this release include new keybinding features for creating shortcuts,\naddition of remote access features, enhancements for ultra-wide monitors, and\nmany other improvements. LWN  covered  niri in July 2025.",
+    "summary_pt": "Version\n26.12  of the  niri \nscrollable-tiling Wayland compositor has been released. Some of the notable\nchanges in this release include new keybinding features for creating shortcuts,\naddition of remote access features, enhancements for ultra-wide monitors, and\nmany other improvements. LWN  covered  niri in July 2025.",
+    "link": "https://lwn.net/Articles/1117144/",
+    "date": "Thu, 31 Dec 2026 14:17:58 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Thursday",
+    "title_pt": "Security updates for Thursday",
+    "summary_en": "Security updates have been issued by  Debian  (activemq, ark, collectd, imagemagick, kernel, and wpa),  Fedora  (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython, mod_security, nginx-mod-modsecurity, perl-Email-MIME-ContentType, perl-Email-Simple, podman-tui, and vyper),  Gentoo  (Portage),  Mageia  (inih, jxrlib, kernel, and openvpn),  Slackware  (libvncs...",
+    "summary_pt": "Security updates have been issued by  Debian  (activemq, ark, collectd, imagemagick, kernel, and wpa),  Fedora  (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython, mod_security, nginx-mod-modsecurity, perl-Email-MIME-ContentType, perl-Email-Simple, podman-tui, and vyper),  Gentoo  (Portage),  Mageia  (inih, jxrlib, kernel, and openvpn),  Slackware  (libvncs...",
+    "link": "https://lwn.net/Articles/1117143/",
+    "date": "Thu, 31 Dec 2026 14:03:58 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
+    "title_pt": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
+    "summary_en": "Motivated by the recent, impressive performance gains for Intel's Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel Arc B-Series Battlemage performance has evolved on Linux over the past year. In this year-end article is showing how the Intel Arc B580 Linux gaming and graphics performance has evolved since late 2025 with Ubuntu 25.10.",
+    "summary_pt": "Motivated by the recent, impressive performance gains for Intel's Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel Arc B-Series Battlemage performance has evolved on Linux over the past year. In this year-end article is showing how the Intel Arc B580 Linux gaming and graphics performance has evolved since late 2025 with Ubuntu 25.10.",
+    "link": "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026",
+    "date": "Thu, 31 Dec 2026 10:23:33 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
+    "title_pt": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
+    "summary_en": "With 3,505 original news articles published so far this year on Phoronix, here is a look back at the most popular open-source and Linux news for the year. This year was dominated by AI-driven security vulnerabilities, debates over AI usage and vibe coding in the open-source world, Arch Linux malware, and other Linux kernel happenings...",
+    "summary_pt": "With 3,505 original news articles published so far this year on Phoronix, here is a look back at the most popular open-source and Linux news for the year. This year was dominated by AI-driven security vulnerabilities, debates over AI usage and vibe coding in the open-source world, Arch Linux malware, and other Linux kernel happenings...",
+    "link": "https://www.phoronix.com/news/Top-Linux-News-2026",
+    "date": "Thu, 31 Dec 2026 09:35:38 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Experimental Project Gets Debian User-Space Running On Google's Fuchsia",
+    "title_pt": "Experimental Project Gets Debian User-Space Running On Google's Fuchsia",
+    "summary_en": "In addition to Debian GNU/Linux, over the years we have seen interesting Debian adaptations like Debian GNU/kFreeBSD for the FreeBSD kernel with the Debian user-space and Debian GNU/Hurd. Another new, experimental effort for swapping out the Linux kernel while keeping the Debian user-space is Debian-On-Fuchsia...",
+    "summary_pt": "In addition to Debian GNU/Linux, over the years we have seen interesting Debian adaptations like Debian GNU/kFreeBSD for the FreeBSD kernel with the Debian user-space and Debian GNU/Hurd. Another new, experimental effort for swapping out the Linux kernel while keeping the Debian user-space is Debian-On-Fuchsia...",
+    "link": "https://www.phoronix.com/news/Debian-On-Fuchsia",
+    "date": "Thu, 31 Dec 2026 09:27:51 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life",
+    "title_pt": "Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life",
+    "summary_en": "While the Linux kernel has been dropping a lot of old hardware support this year due to falling into disrepair without active maintenance and being functionally obsolete while just leading to LLM noise, one area of Linux vintage hardware support that remains active is around the Motorola 68000 \"m68k\" hardware support. Thanks to AI/LLMs, the Sun-3 UNIX workstations from the late 1980s have now b...",
+    "summary_pt": "While the Linux kernel has been dropping a lot of old hardware support this year due to falling into disrepair without active maintenance and being functionally obsolete while just leading to LLM noise, one area of Linux vintage hardware support that remains active is around the Motorola 68000 \"m68k\" hardware support. Thanks to AI/LLMs, the Sun-3 UNIX workstations from the late 1980s have now b...",
+    "link": "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
+    "date": "Thu, 31 Dec 2026 06:59:23 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "ReactOS Now Has Better Support For Layered Windows, Aero Glass Effect Finally Working",
+    "title_pt": "ReactOS Now Has Better Support For Layered Windows, Aero Glass Effect Finally Working",
+    "summary_en": "Following the recent celebrations of ReactOS improving its modern hardware support and driver fixes, they have another celebration to mark on New Year's Eve: improved support for layered windows following various fixes having been merged. In turn this fixes graphics issues affecting a number of Windows applications on ReactOS and also now allows for the likes of the Windows Aero Glass effect to...",
+    "summary_pt": "Following the recent celebrations of ReactOS improving its modern hardware support and driver fixes, they have another celebration to mark on New Year's Eve: improved support for layered windows following various fixes having been merged. In turn this fixes graphics issues affecting a number of Windows applications on ReactOS and also now allows for the likes of the Windows Aero Glass effect to...",
+    "link": "https://www.phoronix.com/news/ReactOS-Layered-Windows",
+    "date": "Thu, 31 Dec 2026 06:38:01 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "NVIDIA VA-API Driver \"Ultra Direct Edition\" Brings Zero-Copy Decoding, No CUDA",
+    "title_pt": "NVIDIA VA-API Driver \"Ultra Direct Edition\" Brings Zero-Copy Decoding, No CUDA",
+    "summary_en": "While NVIDIA developed an open-source VA-API driver built atop Vulkan Video, coincidentally there is a major update to the open-source/third-party NVIDIA VA-API driver that originally provided VA-API support atop the NVIDIA NVDEC CUDA interfaces. With this independent driver, there is now the \"Ultra Direct Edition\" where they are foregoing NVIDIA's video accelerated CUDA APIs and instead interf...",
+    "summary_pt": "While NVIDIA developed an open-source VA-API driver built atop Vulkan Video, coincidentally there is a major update to the open-source/third-party NVIDIA VA-API driver that originally provided VA-API support atop the NVIDIA NVDEC CUDA interfaces. With this independent driver, there is now the \"Ultra Direct Edition\" where they are foregoing NVIDIA's video accelerated CUDA APIs and instead interf...",
+    "link": "https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct",
+    "date": "Thu, 31 Dec 2026 06:30:19 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Introduces New Driver For RGB LEDs ON ASUS NVMe Enclosures",
+    "title_pt": "Linux 7.5 Introduces New Driver For RGB LEDs ON ASUS NVMe Enclosures",
+    "summary_en": "If you happen to have an ASUS ROG NVMe external enclosure like the ROG STRIX Arion, the \"asus-aura-scsi\" driver was merged for Linux 7.5 to allow controlling the RGB LED lighting with the device...",
+    "summary_pt": "If you happen to have an ASUS ROG NVMe external enclosure like the ROG STRIX Arion, the \"asus-aura-scsi\" driver was merged for Linux 7.5 to allow controlling the RGB LED lighting with the device...",
+    "link": "https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5",
+    "date": "Thu, 31 Dec 2026 06:15:50 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
     "title_pt": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
@@ -8908,95 +8998,5 @@
     "summary_pt": "Trinity Desktop Environment (TDE) R14.1.7 desktop environment is now available with support for new distributions, new features, and various enhancements for nostalgic KDE 3.5 fans. \n The post  Trinity Desktop Environment R14.1.7 Is Out with Support for Ubuntu 26.10  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scra...",
     "link": "https://9to5linux.com/trinity-desktop-environment-r14-1-7-is-out-with-support-for-ubuntu-26-10",
     "date": "Sun, 01 Nov 2026 16:27:38 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "9to5Linux Weekly Roundup: November 1st, 2026",
-    "title_pt": "9to5Linux Weekly Roundup: November 1st, 2026",
-    "summary_en": "9to5Linux Weekly Roundup for November 1st, 2026, brings news about Kali Linux 2026.3, Firefox 159, KDE Plasma 6.8.2, Thunderbird 159, Scribus 1.6.7, Mesa 26.2.6, Armbian Imager 2.5, PipeWire 1.6.11, LibreOffice 26.8.2, Tor Browser 16.0, Shelly 3.1.10, Linux Lite 8.2, Enlightenment 0.28, OpenShot 4.1, PorteuX 2.9, and more. \n The post  9to5Linux Weekly Roundup: November 1st, 2026  appeared first...",
-    "summary_pt": "9to5Linux Weekly Roundup for November 1st, 2026, brings news about Kali Linux 2026.3, Firefox 159, KDE Plasma 6.8.2, Thunderbird 159, Scribus 1.6.7, Mesa 26.2.6, Armbian Imager 2.5, PipeWire 1.6.11, LibreOffice 26.8.2, Tor Browser 16.0, Shelly 3.1.10, Linux Lite 8.2, Enlightenment 0.28, OpenShot 4.1, PorteuX 2.9, and more. \n The post  9to5Linux Weekly Roundup: November 1st, 2026  appeared first...",
-    "link": "https://9to5linux.com/9to5linux-weekly-roundup-november-1st-2026",
-    "date": "Sun, 01 Nov 2026 16:04:28 +0000"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Linux Kernel 7.2 Reaches End of Life, It’s Time to Upgrade to Linux Kernel 7.3",
-    "title_pt": "Linux Kernel 7.2 Reaches End of Life, It’s Time to Upgrade to Linux Kernel 7.3",
-    "summary_en": "Linux kernel 7.2 reached end of life and all users are now recommended to upgrade their systems to the latest Linux 7.3 kernel series as soon as possible. \n The post  Linux Kernel 7.2 Reaches End of Life, It’s Time to Upgrade to Linux Kernel 7.3  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Linux kernel 7.2 reached end of life and all users are now recommended to upgrade their systems to the latest Linux 7.3 kernel series as soon as possible. \n The post  Linux Kernel 7.2 Reaches End of Life, It’s Time to Upgrade to Linux Kernel 7.3  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/linux-kernel-7-2-reaches-end-of-life-its-time-to-upgrade-to-linux-kernel-7-3",
-    "date": "Sun, 01 Nov 2026 13:31:11 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Final release for the 7.2 stable series",
-    "title_pt": "Final release for the 7.2 stable series",
-    "summary_en": "Greg Kroah-Hartman has announced the release of the \n 7.2.15  kernel, with a handful of updates. \n \n Note, this is the LAST 7.2.y kernel release.  After this one the 7.2.y kernel\ntree is end-of-life.  Please move to 7.3.y at this time. \n And yes, you aren't imagining things, this one went \"end-of-life\" a bit sooner\nthan normal.  But based on the release cycle at the moment, and the number of\npe...",
-    "summary_pt": "Greg Kroah-Hartman has announced the release of the \n 7.2.15  kernel, with a handful of updates. \n \n Note, this is the LAST 7.2.y kernel release.  After this one the 7.2.y kernel\ntree is end-of-life.  Please move to 7.3.y at this time. \n And yes, you aren't imagining things, this one went \"end-of-life\" a bit sooner\nthan normal.  But based on the release cycle at the moment, and the number of\npe...",
-    "link": "https://lwn.net/Articles/1104629/",
-    "date": "Sun, 01 Nov 2026 15:03:40 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Kwi Being Developed As New KDE Terminal Emulator With 3x To 35x Performance",
-    "title_pt": "Kwi Being Developed As New KDE Terminal Emulator With 3x To 35x Performance",
-    "summary_en": "A new KDE terminal emulator is in development as a modern alternative to Konsole. Kwi is this new terminal app being built atop the Ghostty library...",
-    "summary_pt": "A new KDE terminal emulator is in development as a modern alternative to Konsole. Kwi is this new terminal app being built atop the Ghostty library...",
-    "link": "https://www.phoronix.com/news/KDE-Kwi-Terminal-Emulator",
-    "date": "Sun, 01 Nov 2026 08:41:39 -0500"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "PorteuX 2.9 Released with Linux 7.3, KDE Plasma 6.8, GNOME 51, and COSMIC 1.11",
-    "title_pt": "PorteuX 2.9 Released with Linux 7.3, KDE Plasma 6.8, GNOME 51, and COSMIC 1.11",
-    "summary_en": "PorteuX 2.9 Linux distribution based on Slackware is now available for download with Linux kernel 7.3, KDE Plasma 6.8, GNOME 51, COSMIC 1.11, and various improvements. \n The post  PorteuX 2.9 Released with Linux 7.3, KDE Plasma 6.8, GNOME 51, and COSMIC 1.11  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "PorteuX 2.9 Linux distribution based on Slackware is now available for download with Linux kernel 7.3, KDE Plasma 6.8, GNOME 51, COSMIC 1.11, and various improvements. \n The post  PorteuX 2.9 Released with Linux 7.3, KDE Plasma 6.8, GNOME 51, and COSMIC 1.11  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/porteux-2-9-released-with-linux-7-3-kde-plasma-6-8-gnome-51-and-cosmic-1-11",
-    "date": "Sun, 01 Nov 2026 12:55:41 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "The Linux 7.4 Merge Window Is Easily The Largest In Kernel History",
-    "title_pt": "The Linux 7.4 Merge Window Is Easily The Largest In Kernel History",
-    "summary_en": "After writing this morning with some stats about the size of the Linux 7.4 merge window and the kernel's source tree approaching 42 million lines, I was curious to run some numbers for putting the size of the merge window into perspective against the major kernel releases of the past 15 years. This shows the definite recent uptick due to AI/LLM activity...",
-    "summary_pt": "After writing this morning with some stats about the size of the Linux 7.4 merge window and the kernel's source tree approaching 42 million lines, I was curious to run some numbers for putting the size of the merge window into perspective against the major kernel releases of the past 15 years. This shows the definite recent uptick due to AI/LLM activity...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Massive-Window",
-    "date": "Sun, 01 Nov 2026 07:00:11 -0500"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "OverlayFS Sees Many Fixes Thanks To AI Code Review",
-    "title_pt": "OverlayFS Sees Many Fixes Thanks To AI Code Review",
-    "summary_en": "Merged this weekend for Linux 7.4 and also marked for back-porting to current stable kernel versions are a number of fixes to the OverlayFS union mount file-system...",
-    "summary_pt": "Merged this weekend for Linux 7.4 and also marked for back-porting to current stable kernel versions are a number of fixes to the OverlayFS union mount file-system...",
-    "link": "https://www.phoronix.com/news/OverlayFS-Many-Fixes",
-    "date": "Sun, 01 Nov 2026 06:37:07 -0500"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "AI Use In The Linux Kernel, Microsoft Defender On Linux & Other October Highlights",
-    "title_pt": "AI Use In The Linux Kernel, Microsoft Defender On Linux & Other October Highlights",
-    "summary_en": "October brought the releases of Linux 7.3, Ubuntu 26.10, the KDE Plasma 6.8 desktop, and a wealth of other open-source software releases. The expanding use of AI/LLMs within Linux kernel development also made for interesting discussions in October. Microsoft bringing their Defender software to the Linux desktop was perhaps the biggest surprise out of October. Here is a look back at the past mon...",
-    "summary_pt": "October brought the releases of Linux 7.3, Ubuntu 26.10, the KDE Plasma 6.8 desktop, and a wealth of other open-source software releases. The expanding use of AI/LLMs within Linux kernel development also made for interesting discussions in October. Microsoft bringing their Defender software to the Linux desktop was perhaps the biggest surprise out of October. Here is a look back at the past mon...",
-    "link": "https://www.phoronix.com/news/October-2026-Highlights",
-    "date": "Sun, 01 Nov 2026 05:54:04 -0500"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Linux's Perf Python Scripts More Robust & Faster With Linux 7.4",
-    "title_pt": "Linux's Perf Python Scripts More Robust & Faster With Linux 7.4",
-    "summary_en": "Merged this weekend to Linux 7.4 Git were all of the perf subsystem tooling updates. Most notable to these tooling updates for dealing with performance counters and more on Linux is an overhaul to the Python code...",
-    "summary_pt": "Merged this weekend to Linux 7.4 Git were all of the perf subsystem tooling updates. Most notable to these tooling updates for dealing with performance counters and more on Linux is an overhaul to the Python code...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Perf-Tools",
-    "date": "Sun, 01 Nov 2026 05:38:55 -0500"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Linux 7.4 Merge Window Saw Nearly 20k Commits, Source Tree Approaching 42 Million Lines",
-    "title_pt": "Linux 7.4 Merge Window Saw Nearly 20k Commits, Source Tree Approaching 42 Million Lines",
-    "summary_en": "Linux 7.3 started out just under 41 million lines in total in the kernel source tree. In the end the Linux v7.3 tag came in at 41,019,555 lines as measured by cloc while now with Linux 7.4 we are inching ever closer to 42 million lines. On a Git commit basis, the Linux 7.4 merge window has been the busiest on record...",
-    "summary_pt": "Linux 7.3 started out just under 41 million lines in total in the kernel source tree. In the end the Linux v7.3 tag came in at 41,019,555 lines as measured by cloc while now with Linux 7.4 we are inching ever closer to 42 million lines. On a Git commit basis, the Linux 7.4 merge window has been the busiest on record...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Merge-Window",
-    "date": "Sun, 01 Nov 2026 05:28:22 -0500"
   }
 ]
