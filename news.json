@@ -1,5 +1,32 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
+    "title_pt": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
+    "summary_en": "While it was only earlier today that the GNU Hurd Q3-2026 status report was published, hours later the Q4-2026 status report was publishes ahead of New Year's Eve. The major milestone this quarter is GNU Hurd finally booting on UEFI and also achieving a successful boot from an NVMe SSD although the overall hardware support remains poor...",
+    "summary_pt": "While it was only earlier today that the GNU Hurd Q3-2026 status report was published, hours later the Q4-2026 status report was publishes ahead of New Year's Eve. The major milestone this quarter is GNU Hurd finally booting on UEFI and also achieving a successful boot from an NVMe SSD although the overall hardware support remains poor...",
+    "link": "https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI",
+    "date": "Wed, 30 Dec 2026 21:36:00 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans",
+    "title_pt": "Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans",
+    "summary_en": "So far this year on Phoronix were 229 original Linux hardware reviews / multi-page featured benchmark articles (a 230th still should be out tomorrow...) with a wide range of CPU, GPU, and other hardware testing plus kernel performance benchmarks, Linux distribution performance tests, and more. Here is what attracted the most reader interest in 2026...",
+    "summary_pt": "So far this year on Phoronix were 229 original Linux hardware reviews / multi-page featured benchmark articles (a 230th still should be out tomorrow...) with a wide range of CPU, GPU, and other hardware testing plus kernel performance benchmarks, Linux distribution performance tests, and more. Here is what attracted the most reader interest in 2026...",
+    "link": "https://www.phoronix.com/news/Top-Phoronix-Articles-2026",
+    "date": "Wed, 30 Dec 2026 20:46:46 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling",
+    "title_pt": "Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling",
+    "summary_en": "Box64 is out with a year-end release for this user-space x86_64 emulator that works across ARM64, RISC-V 64-bit, and LoongArch Linux systems. Box64 is one of the leading options for those wanting to run x86_64 binaries likes games on ARM64 Linux platforms...",
+    "summary_pt": "Box64 is out with a year-end release for this user-space x86_64 emulator that works across ARM64, RISC-V 64-bit, and LoongArch Linux systems. Box64 is one of the leading options for those wanting to run x86_64 binaries likes games on ARM64 Linux platforms...",
+    "link": "https://www.phoronix.com/news/Box64-0.4.6-Released",
+    "date": "Wed, 30 Dec 2026 19:05:06 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29",
     "title_pt": "LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29",
@@ -8971,32 +8998,5 @@
     "summary_pt": "Linux 7.3 started out just under 41 million lines in total in the kernel source tree. In the end the Linux v7.3 tag came in at 41,019,555 lines as measured by cloc while now with Linux 7.4 we are inching ever closer to 42 million lines. On a Git commit basis, the Linux 7.4 merge window has been the busiest on record...",
     "link": "https://www.phoronix.com/news/Linux-7.4-Merge-Window",
     "date": "Sun, 01 Nov 2026 05:28:22 -0500"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Kwi Is a New Ghostty-Based GPU-Accelerated Terminal Emulator for KDE Plasma",
-    "title_pt": "Kwi Is a New Ghostty-Based GPU-Accelerated Terminal Emulator for KDE Plasma",
-    "summary_en": "Meet Kwi, a new Ghostty-based GPU-accelerated terminal emulator app for the KDE Plasma desktop environment that promises up to 35x faster performance, a more modern UI, and better protocol support. \n The post  Kwi Is a New Ghostty-Based GPU-Accelerated Terminal Emulator for KDE Plasma  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended fo...",
-    "summary_pt": "Meet Kwi, a new Ghostty-based GPU-accelerated terminal emulator app for the KDE Plasma desktop environment that promises up to 35x faster performance, a more modern UI, and better protocol support. \n The post  Kwi Is a New Ghostty-Based GPU-Accelerated Terminal Emulator for KDE Plasma  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended fo...",
-    "link": "https://9to5linux.com/kwi-is-a-new-ghostty-based-gpu-accelerated-terminal-emulator-for-kde-plasma",
-    "date": "Sun, 01 Nov 2026 05:47:09 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Brief Server Downtime Expected Tonight",
-    "title_pt": "Brief Server Downtime Expected Tonight",
-    "summary_en": "Just a friendly heads up that Phoronix.com and associated sites will be down briefly at around midnight PST / 3AM EST on 1 November for a failed drive in the NVMe SSD RAID array...",
-    "summary_pt": "Just a friendly heads up that Phoronix.com and associated sites will be down briefly at around midnight PST / 3AM EST on 1 November for a failed drive in the NVMe SSD RAID array...",
-    "link": "https://www.phoronix.com/news/RAID-Drive-Replacement-Tonight",
-    "date": "Sat, 31 Oct 2026 20:32:00 -0400"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "OpenShot 4.1 Video Editor Is Out with Native ARM64 Linux Builds and Text Editing",
-    "title_pt": "OpenShot 4.1 Video Editor Is Out with Native ARM64 Linux Builds and Text Editing",
-    "summary_en": "OpenShot 4.1 open-source video editor is now available for download with native text editing, native Linux ARM64 builds, CLI automation, and more. \n The post  OpenShot 4.1 Video Editor Is Out with Native ARM64 Linux Builds and Text Editing  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "OpenShot 4.1 open-source video editor is now available for download with native text editing, native Linux ARM64 builds, CLI automation, and more. \n The post  OpenShot 4.1 Video Editor Is Out with Native ARM64 Linux Builds and Text Editing  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/openshot-4-1-video-editor-is-out-with-native-arm64-linux-builds-and-text-editing",
-    "date": "Sat, 31 Oct 2026 21:45:56 +0000"
   }
 ]
