@@ -1,5 +1,14 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
+    "title_pt": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
+    "summary_en": "While Intel has been supporting High Dynamic Range (HDR) with their newer generations of iGPUs/dGPUs, a limitation not widely published was that it hasn't worked for older Intel laptops with pre-Icelake hardware. But should you have one of those early eDP laptop panels with HDR capabilities prior to Icelake, Linux 7.5 should hopefully now provide HDR support...",
+    "summary_pt": "While Intel has been supporting High Dynamic Range (HDR) with their newer generations of iGPUs/dGPUs, a limitation not widely published was that it hasn't worked for older Intel laptops with pre-Icelake hardware. But should you have one of those early eDP laptop panels with HDR capabilities prior to Icelake, Linux 7.5 should hopefully now provide HDR support...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
+    "date": "Thu, 31 Dec 2026 19:48:02 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8",
     "title_pt": "Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8",
@@ -8989,14 +8998,5 @@
     "summary_pt": "Even with Linus Torvalds having been on holiday, Linux 7.4-rc1 is out today on-schedule for capping off the Linux 7.4 merge window...",
     "link": "https://www.phoronix.com/news/Linux-7.4-rc1",
     "date": "Sun, 01 Nov 2026 16:51:34 -0500"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Budgie 10.10.4 Desktop Environment Released with More Improvements",
-    "title_pt": "Budgie 10.10.4 Desktop Environment Released with More Improvements",
-    "summary_en": "Budgie 10.10.4 is now available as the fourth maintenance update to the Wayland-only Budgie 10.10 desktop environment series with various improvements and bug fixes. \n The post  Budgie 10.10.4 Desktop Environment Released with More Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Budgie 10.10.4 is now available as the fourth maintenance update to the Wayland-only Budgie 10.10 desktop environment series with various improvements and bug fixes. \n The post  Budgie 10.10.4 Desktop Environment Released with More Improvements  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/budgie-10-10-4-desktop-environment-released-with-more-improvements",
-    "date": "Sun, 01 Nov 2026 16:58:53 +0000"
   }
 ]
