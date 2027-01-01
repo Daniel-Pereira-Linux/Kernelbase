@@ -1,5 +1,68 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "Calibre 9.22 Open-Source E-Book Manager Adds Support for Vivlio Light E-Reader",
+    "title_pt": "Calibre 9.22 Open-Source E-Book Manager Adds Support for Vivlio Light E-Reader",
+    "summary_en": "Calibre 9.22 open-source e-book manager is now available for download with various new features, improvements, and numerous bug fixes. Here's what's new! \n The post  Calibre 9.22 Open-Source E-Book Manager Adds Support for Vivlio Light E-Reader  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "Calibre 9.22 open-source e-book manager is now available for download with various new features, improvements, and numerous bug fixes. Here's what's new! \n The post  Calibre 9.22 Open-Source E-Book Manager Adds Support for Vivlio Light E-Reader  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/calibre-9-22-open-source-e-book-manager-adds-support-for-vivlio-light-e-reader",
+    "date": "Fri, 01 Jan 2027 07:01:40 +0000"
+  },
+  {
+    "source": "LWN",
+    "title_en": "Security updates for Friday",
+    "title_pt": "Security updates for Friday",
+    "summary_en": "Security updates have been issued by  Debian  (kernel, python-django, and srt),  Fedora  (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmware, mcstrans, pdns, perl-Clone, pipx, policycoreutils, python-discovery, python-mysqlclient, python-pytest-env, python-python-sbom, python-python-sbom-backend, python-semver, secilc, and webkitgtk),  SUSE ...",
+    "summary_pt": "Security updates have been issued by  Debian  (kernel, python-django, and srt),  Fedora  (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmware, mcstrans, pdns, perl-Clone, pipx, policycoreutils, python-discovery, python-mysqlclient, python-pytest-env, python-python-sbom, python-python-sbom-backend, python-semver, secilc, and webkitgtk),  SUSE ...",
+    "link": "https://lwn.net/Articles/1117214/",
+    "date": "Fri, 01 Jan 2027 14:09:11 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Linux 7.5 Continues Hardening The Network Code Against Malicious APs",
+    "title_pt": "Linux 7.5 Continues Hardening The Network Code Against Malicious APs",
+    "summary_en": "Fueled on by AI/LLMs, in recent months the Linux networking subsystem and the various WiFi drivers have seen various fixes to protect against malicious access points. That work has continued with Linux 7.5 seeing more hardening against malicious WiFi APs...",
+    "summary_pt": "Fueled on by AI/LLMs, in recent months the Linux networking subsystem and the various WiFi drivers have seen various fixes to protect against malicious access points. That work has continued with Linux 7.5 seeing more hardening against malicious WiFi APs...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-More-Networking",
+    "date": "Fri, 01 Jan 2027 09:58:27 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Igalia Continues Improving AMDGPU HDR Linux Support",
+    "title_pt": "Igalia Continues Improving AMDGPU HDR Linux Support",
+    "summary_en": "Igalia engineer Melissa Wen has been working on improving high dynamic range (HDR) support for AMD graphics on Linux in cooperation with Valve and AMD. In a New Year's Eve blog post, she outlined the latest happenings in this area focused on fixing different issues around the HDR support...",
+    "summary_pt": "Igalia engineer Melissa Wen has been working on improving high dynamic range (HDR) support for AMD graphics on Linux in cooperation with Valve and AMD. In a New Year's Eve blog post, she outlined the latest happenings in this area focused on fixing different issues around the HDR support...",
+    "link": "https://www.phoronix.com/news/AMDGPU-HDR-Better-2027",
+    "date": "Fri, 01 Jan 2027 09:30:34 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "systemd's Security Model Documented With What Constitutes A Security Vulnerability",
+    "title_pt": "systemd's Security Model Documented With What Constitutes A Security Vulnerability",
+    "summary_en": "Lennart Poettering has kicked off the New Year with some new documentation for systemd...",
+    "summary_pt": "Lennart Poettering has kicked off the New Year with some new documentation for systemd...",
+    "link": "https://www.phoronix.com/news/systemd-Security-Model",
+    "date": "Fri, 01 Jan 2027 06:58:05 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Felix86 Emulator For x86_64 Games/Apps On RISC-V Up To 83% The Native Performance",
+    "title_pt": "Felix86 Emulator For x86_64 Games/Apps On RISC-V Up To 83% The Native Performance",
+    "summary_en": "Felix86 as the open-source user-space emulator for enabling x86/x86_64 applications and games to run on RISC-V hardware is out with a new release. This JIT-based translation of x86 instructions to RISC-V is now benchmarking up to 83% of the native performance...",
+    "summary_pt": "Felix86 as the open-source user-space emulator for enabling x86/x86_64 applications and games to run on RISC-V hardware is out with a new release. This JIT-based translation of x86 instructions to RISC-V is now benchmarking up to 83% of the native performance...",
+    "link": "https://www.phoronix.com/news/Felix86-83p-Native-Performance",
+    "date": "Fri, 01 Jan 2027 06:48:33 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "exFAT Driver Sees Several Fixes For Linux 7.5",
+    "title_pt": "exFAT Driver Sees Several Fixes For Linux 7.5",
+    "summary_en": "In addition to working on the modern NTFS driver for Linux as maintainer, Namjae Jeon also continues maintaining the exFAT file-system driver for the Linux kernel. For this week's Linux 7.5 merge, exFAT saw mostly an assortment of bug fixes...",
+    "summary_pt": "In addition to working on the modern NTFS driver for Linux as maintainer, Namjae Jeon also continues maintaining the exFAT file-system driver for the Linux kernel. For this week's Linux 7.5 merge, exFAT saw mostly an assortment of bug fixes...",
+    "link": "https://www.phoronix.com/news/Linux-7.5-exFAT",
+    "date": "Fri, 01 Jan 2027 06:36:32 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
     "title_pt": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
@@ -8935,68 +8998,5 @@
     "summary_pt": "Audacity 4.0.2 open-source audio editor is now available for download with automatic saving during recording, trim, clear selection, and zoom shortcuts, improved playback latency, and more. \n The post  Audacity 4.0.2 Audio Editor Restores Automatic Saving During Recording  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, no...",
     "link": "https://9to5linux.com/audacity-4-0-2-audio-editor-restores-automatic-saving-during-recording",
     "date": "Mon, 02 Nov 2026 10:27:24 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "FreeRDP 3.33 Released With WebAssembly Support, Huge Influx Of Activity Due To AI",
-    "title_pt": "FreeRDP 3.33 Released With WebAssembly Support, Huge Influx Of Activity Due To AI",
-    "summary_en": "The FreeRDP 3.33 software released today as the newest version of this open-source Microsoft Remote Desktop Protocol (RDP) implementation...",
-    "summary_pt": "The FreeRDP 3.33 software released today as the newest version of this open-source Microsoft Remote Desktop Protocol (RDP) implementation...",
-    "link": "https://www.phoronix.com/news/FreeRDP-3.33",
-    "date": "Mon, 02 Nov 2026 06:07:14 -0500"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "KDE Linux Nearing Its Beta Milestone, Now Ships With NTSYNC By Default",
-    "title_pt": "KDE Linux Nearing Its Beta Milestone, Now Ships With NTSYNC By Default",
-    "summary_en": "KDE developer Nate Graham published his monthly blog post on Sunday to outline the current state of KDE Linux and some of the changes made to this in-house Linux distribution over the course of October. Additionally, KDE Linux is nearing its beta milestone after beinbg in development for over one year as a reference Linux distribution for KDE...",
-    "summary_pt": "KDE developer Nate Graham published his monthly blog post on Sunday to outline the current state of KDE Linux and some of the changes made to this in-house Linux distribution over the course of October. Additionally, KDE Linux is nearing its beta milestone after beinbg in development for over one year as a reference Linux distribution for KDE...",
-    "link": "https://www.phoronix.com/news/KDE-Linux-October-2026",
-    "date": "Mon, 02 Nov 2026 05:39:21 -0500"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Raspberry Pi 5 16GB Price Rises To $385 USD",
-    "title_pt": "Raspberry Pi 5 16GB Price Rises To $385 USD",
-    "summary_en": "Raspberry Pi announced their latest round of price hikes as a result of the RAM shortages and increased pricing continuing to affect the industry...",
-    "summary_pt": "Raspberry Pi announced their latest round of price hikes as a result of the RAM shortages and increased pricing continuing to affect the industry...",
-    "link": "https://www.phoronix.com/news/Raspberry-Pi-5-16GB-385",
-    "date": "Mon, 02 Nov 2026 05:27:17 -0500"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Steam On Linux Just Under 4% For October 2026",
-    "title_pt": "Steam On Linux Just Under 4% For October 2026",
-    "summary_en": "Valve just published their Steam Survey results for October and point to a small uptick in Linux gaming use on a relative basis...",
-    "summary_pt": "Valve just published their Steam Survey results for October and point to a small uptick in Linux gaming use on a relative basis...",
-    "link": "https://www.phoronix.com/news/Steam-Survey-October-2026",
-    "date": "Sun, 01 Nov 2026 20:47:46 -0500"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Linus Torvalds Announces First Linux Kernel 7.4 Release Candidate",
-    "title_pt": "Linus Torvalds Announces First Linux Kernel 7.4 Release Candidate",
-    "summary_en": "Linus Torvalds announced today the general availability of the first Release Candidate (RC) of the upcoming Linux 7.4 kernel series for public testing and early adopters. \n The post  Linus Torvalds Announces First Linux Kernel 7.4 Release Candidate  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "summary_pt": "Linus Torvalds announced today the general availability of the first Release Candidate (RC) of the upcoming Linux 7.4 kernel series for public testing and early adopters. \n The post  Linus Torvalds Announces First Linux Kernel 7.4 Release Candidate  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
-    "link": "https://9to5linux.com/linus-torvalds-announces-first-linux-kernel-7-4-release-candidate",
-    "date": "Sun, 01 Nov 2026 21:45:10 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Kernel prepatch 7.4-rc1",
-    "title_pt": "Kernel prepatch 7.4-rc1",
-    "summary_en": "The  7.4-rc1  kernel prepatch is out, and\nthe merge window is closed for this development cycle.\n \n \n\tThis is a *BIG* merge window. I think the reason is the by now\n\tobvious one, but I'm actually taking it as a good sign: I'm *much*\n\thappier with the flood of AI triggered work going into the merge\n\twindow than it showing up mainly as extra fixes during the -rc\n\tperiod. So I'm hoping that this m...",
-    "summary_pt": "The  7.4-rc1  kernel prepatch is out, and\nthe merge window is closed for this development cycle.\n \n \n\tThis is a *BIG* merge window. I think the reason is the by now\n\tobvious one, but I'm actually taking it as a good sign: I'm *much*\n\thappier with the flood of AI triggered work going into the merge\n\twindow than it showing up mainly as extra fixes during the -rc\n\tperiod. So I'm hoping that this m...",
-    "link": "https://lwn.net/Articles/1104654/",
-    "date": "Mon, 02 Nov 2026 00:17:08 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Linux 7.4-rc1 Released With Nice Performance Improvements, AMD Ryzen Zen 6 Preparations & AMDGPU HDMI 2.1 Default",
-    "title_pt": "Linux 7.4-rc1 Released With Nice Performance Improvements, AMD Ryzen Zen 6 Preparations & AMDGPU HDMI 2.1 Default",
-    "summary_en": "Even with Linus Torvalds having been on holiday, Linux 7.4-rc1 is out today on-schedule for capping off the Linux 7.4 merge window...",
-    "summary_pt": "Even with Linus Torvalds having been on holiday, Linux 7.4-rc1 is out today on-schedule for capping off the Linux 7.4 merge window...",
-    "link": "https://www.phoronix.com/news/Linux-7.4-rc1",
-    "date": "Sun, 01 Nov 2026 16:51:34 -0500"
   }
 ]
