@@ -1,5 +1,14 @@
 [
   {
+    "source": "Phoronix",
+    "title_en": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
+    "title_pt": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
+    "summary_en": "Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers. In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been nearly tripled...",
+    "summary_pt": "Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers. In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been nearly tripled...",
+    "link": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
+    "date": "Fri, 01 Jan 2027 15:48:16 -0500"
+  },
+  {
     "source": "9to5Linux",
     "title_en": "Calibre 9.22 Open-Source E-Book Manager Adds Support for Vivlio Light E-Reader",
     "title_pt": "Calibre 9.22 Open-Source E-Book Manager Adds Support for Vivlio Light E-Reader",
@@ -8989,14 +8998,5 @@
     "summary_pt": "The Mesa RADV driver that provides Vulkan API support for AMD Radeon GPUs on Linux has adopted its own policy around AI / large language models (LLMs) for code contributions...",
     "link": "https://www.phoronix.com/news/RADV-Adopts-LLM-Policy",
     "date": "Mon, 02 Nov 2026 06:16:22 -0500"
-  },
-  {
-    "source": "9to5Linux",
-    "title_en": "Audacity 4.0.2 Audio Editor Restores Automatic Saving During Recording",
-    "title_pt": "Audacity 4.0.2 Audio Editor Restores Automatic Saving During Recording",
-    "summary_en": "Audacity 4.0.2 open-source audio editor is now available for download with automatic saving during recording, trim, clear selection, and zoom shortcuts, improved playback latency, and more. \n The post  Audacity 4.0.2 Audio Editor Restores Automatic Saving During Recording  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, no...",
-    "summary_pt": "Audacity 4.0.2 open-source audio editor is now available for download with automatic saving during recording, trim, clear selection, and zoom shortcuts, improved playback latency, and more. \n The post  Audacity 4.0.2 Audio Editor Restores Automatic Saving During Recording  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, no...",
-    "link": "https://9to5linux.com/audacity-4-0-2-audio-editor-restores-automatic-saving-during-recording",
-    "date": "Mon, 02 Nov 2026 10:27:24 +0000"
   }
 ]
