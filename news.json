@@ -1,6 +1,15 @@
 [
   {
     "source": "Phoronix",
+    "title_en": "Steam On Linux Ends 2026 With 4.4% Marketshare",
+    "title_pt": "Steam On Linux Ends 2026 With 4.4% Marketshare",
+    "summary_en": "Valve today updated the Steam Survey with the results for December 2026. Steam on Linux ended the year with a nice bump to its userbase...",
+    "summary_pt": "Valve today updated the Steam Survey with the results for December 2026. Steam on Linux ended the year with a nice bump to its userbase...",
+    "link": "https://www.phoronix.com/news/Steam-Survey-December-2026",
+    "date": "Fri, 01 Jan 2027 19:25:26 -0500"
+  },
+  {
+    "source": "Phoronix",
     "title_en": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
     "title_pt": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
     "summary_en": "Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers. In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been nearly tripled...",
@@ -8989,14 +8998,5 @@
     "summary_pt": "Security updates have been issued by  AlmaLinux  (firefox, java-17-openjdk, kernel, kernel-rt, mariadb:10.5, podman, python-jwt, python27:2.7, python38:3.8 and python38-devel:3.8, python39:3.9 and python39-devel:3.9, ruby:2.5, ruby:2.7, thunderbird, util-linux, and virt:rhel and virt-devel:rhel),  Debian  (chromium, eog, imagemagick, python-aiohttp, thunderbird, and vim),  Fedora  (asciinema, a...",
     "link": "https://lwn.net/Articles/1104844/",
     "date": "Mon, 02 Nov 2026 14:03:45 +0000"
-  },
-  {
-    "source": "Phoronix",
-    "title_en": "Radeon RADV Vulkan Driver Adopts An LLM Policy",
-    "title_pt": "Radeon RADV Vulkan Driver Adopts An LLM Policy",
-    "summary_en": "The Mesa RADV driver that provides Vulkan API support for AMD Radeon GPUs on Linux has adopted its own policy around AI / large language models (LLMs) for code contributions...",
-    "summary_pt": "The Mesa RADV driver that provides Vulkan API support for AMD Radeon GPUs on Linux has adopted its own policy around AI / large language models (LLMs) for code contributions...",
-    "link": "https://www.phoronix.com/news/RADV-Adopts-LLM-Policy",
-    "date": "Mon, 02 Nov 2026 06:16:22 -0500"
   }
 ]
