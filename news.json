@@ -1,5 +1,41 @@
 [
   {
+    "source": "9to5Linux",
+    "title_en": "PeaZip 11.6 Open-Source Archive Manager Introduces an Optional Details Pane",
+    "title_pt": "PeaZip 11.6 Open-Source Archive Manager Introduces an Optional Details Pane",
+    "summary_en": "PeaZip 11.6 open-source archive manager is now available for download with an optional Details pane, updated 7z and Pea backends, and various improvements. \n The post  PeaZip 11.6 Open-Source Archive Manager Introduces an Optional Details Pane  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "PeaZip 11.6 open-source archive manager is now available for download with an optional Details pane, updated 7z and Pea backends, and various improvements. \n The post  PeaZip 11.6 Open-Source Archive Manager Introduces an Optional Details Pane  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/peazip-11-6-open-source-archive-manager-introduces-an-optional-details-pane",
+    "date": "Sat, 02 Jan 2027 08:51:07 +0000"
+  },
+  {
+    "source": "9to5Linux",
+    "title_en": "Gentoo-Based MocaccinoOS 27.01 Released with Improved Language Support",
+    "title_pt": "Gentoo-Based MocaccinoOS 27.01 Released with Improved Language Support",
+    "summary_en": "MocaccinoOS 27.01 distribution is now available for download with Linux kernel 6.18.71 LTS, improved language support, Cinnamon 6.8.7, Mesa 26.3.2, and more. \n The post  Gentoo-Based MocaccinoOS 27.01 Released with Improved Language Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "summary_pt": "MocaccinoOS 27.01 distribution is now available for download with Linux kernel 6.18.71 LTS, improved language support, Cinnamon 6.8.7, Mesa 26.3.2, and more. \n The post  Gentoo-Based MocaccinoOS 27.01 Released with Improved Language Support  appeared first on  9to5Linux  - do not reproduce this article without permission. This RSS feed is intended for readers, not scrapers.",
+    "link": "https://9to5linux.com/gentoo-based-mocaccinoos-27-01-released-with-improved-language-support",
+    "date": "Sat, 02 Jan 2027 07:43:13 +0000"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "KDE Plasma 6.9 Screen Locker Consuming Less RAM, Other Nice Improvements",
+    "title_pt": "KDE Plasma 6.9 Screen Locker Consuming Less RAM, Other Nice Improvements",
+    "summary_en": "After taking a break during the holidays, This Week in Plasma is back in the swing of things to document some of the interesting Plasma 6.9 changes made by developers at the end of 2026...",
+    "summary_pt": "After taking a break during the holidays, This Week in Plasma is back in the swing of things to document some of the interesting Plasma 6.9 changes made by developers at the end of 2026...",
+    "link": "https://www.phoronix.com/news/Plasma-6.9-Locker-Less-RAM",
+    "date": "Sat, 02 Jan 2027 09:02:53 -0500"
+  },
+  {
+    "source": "Phoronix",
+    "title_en": "Mold 3.2 Released With Experimental MinGW-w64 Support, Windows ARM64 Program Linking",
+    "title_pt": "Mold 3.2 Released With Experimental MinGW-w64 Support, Windows ARM64 Program Linking",
+    "summary_en": "Debuting back in October was Mold 3.0 as the Rust rewrite to this high performance linker. On Christmas Eve was then Mold 3.1 with expanding the linker's support to macOS and Windows following the big rewrite. Out today is already Mold 3.2 with more features...",
+    "summary_pt": "Debuting back in October was Mold 3.0 as the Rust rewrite to this high performance linker. On Christmas Eve was then Mold 3.1 with expanding the linker's support to macOS and Windows following the big rewrite. Out today is already Mold 3.2 with more features...",
+    "link": "https://www.phoronix.com/news/Mold-3.2",
+    "date": "Sat, 02 Jan 2027 08:44:40 -0500"
+  },
+  {
     "source": "Phoronix",
     "title_en": "Steam On Linux Ends 2026 With 4.4% Marketshare",
     "title_pt": "Steam On Linux Ends 2026 With 4.4% Marketshare",
@@ -8962,41 +8998,5 @@
     "summary_pt": "The 7.4 merge window, which\n closed  on November 1,\nincluded a record-breaking 18,591 non-merge changesets.\nThat is almost as many as the entire 7.3 development cycle, which had 18,765, itself a record breaker. Of\nthose, 11,838 landed after  the article covering the\nfirst part of the merge window . Most of those were bug fixes of\nvarious forms; it seems as though bug fixes may be crowding out f...",
     "link": "https://lwn.net/Articles/1102739/",
     "date": "Mon, 02 Nov 2026 17:51:48 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Shutting the Door on the XCPE Botnet (Threat Intelligence)",
-    "title_pt": "Shutting the Door on the XCPE Botnet (Threat Intelligence)",
-    "summary_en": "The Google Threat Intelligence blog  describes,\nin great detail , the XCPE botnet, which has just been taken down.\n \n \n\tLast week, Google and industry partners dismantled the XCPE\n\tbackdoor which enrolled more than 1.3 million set-top boxes into a\n\tbotnet. We assess with high confidence that the backdoor and botnet\n\twere intentionally developed, deployed, and operated for financial\n\tgain by Vid...",
-    "summary_pt": "The Google Threat Intelligence blog  describes,\nin great detail , the XCPE botnet, which has just been taken down.\n \n \n\tLast week, Google and industry partners dismantled the XCPE\n\tbackdoor which enrolled more than 1.3 million set-top boxes into a\n\tbotnet. We assess with high confidence that the backdoor and botnet\n\twere intentionally developed, deployed, and operated for financial\n\tgain by Vid...",
-    "link": "https://lwn.net/Articles/1104847/",
-    "date": "Mon, 02 Nov 2026 14:29:37 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "[$] Managing the kernel CVE flood",
-    "title_pt": "[$] Managing the kernel CVE flood",
-    "summary_en": "We recently  looked  at how the\nkernel community is dealing with the firehose of vulnerability reports, but\nsaid little about how users of the kernel are responding.  At the  2026  Linux Plumbers Conference , Amazon employees\nDylan Johnson and Justinien Bouron discussed the problem from the point of\nview of engineers trying to keep AWS running and secure in the face of a\nstorm of CVE disclosure...",
-    "summary_pt": "We recently  looked  at how the\nkernel community is dealing with the firehose of vulnerability reports, but\nsaid little about how users of the kernel are responding.  At the  2026  Linux Plumbers Conference , Amazon employees\nDylan Johnson and Justinien Bouron discussed the problem from the point of\nview of engineers trying to keep AWS running and secure in the face of a\nstorm of CVE disclosure...",
-    "link": "https://lwn.net/Articles/1100894/",
-    "date": "Mon, 02 Nov 2026 14:28:39 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Tor Browser 16.0 released",
-    "title_pt": "Tor Browser 16.0 released",
-    "summary_en": "Version\n16.0  of the  Tor Browser \nhas been released. This is the first stable version based on Firefox ESR\n153. Notable changes in this release include support for Linux on 64-bit Arm,\nredesigned settings, and a \"generic window titles\" feature to help prevent other\napplications from snooping on one's browser activity.  Tor Browser for\nAndroid  has had a number of interface updates to Google's ...",
-    "summary_pt": "Version\n16.0  of the  Tor Browser \nhas been released. This is the first stable version based on Firefox ESR\n153. Notable changes in this release include support for Linux on 64-bit Arm,\nredesigned settings, and a \"generic window titles\" feature to help prevent other\napplications from snooping on one's browser activity.  Tor Browser for\nAndroid  has had a number of interface updates to Google's ...",
-    "link": "https://lwn.net/Articles/1104846/",
-    "date": "Mon, 02 Nov 2026 14:28:23 +0000"
-  },
-  {
-    "source": "LWN",
-    "title_en": "Security updates for Monday",
-    "title_pt": "Security updates for Monday",
-    "summary_en": "Security updates have been issued by  AlmaLinux  (firefox, java-17-openjdk, kernel, kernel-rt, mariadb:10.5, podman, python-jwt, python27:2.7, python38:3.8 and python38-devel:3.8, python39:3.9 and python39-devel:3.9, ruby:2.5, ruby:2.7, thunderbird, util-linux, and virt:rhel and virt-devel:rhel),  Debian  (chromium, eog, imagemagick, python-aiohttp, thunderbird, and vim),  Fedora  (asciinema, a...",
-    "summary_pt": "Security updates have been issued by  AlmaLinux  (firefox, java-17-openjdk, kernel, kernel-rt, mariadb:10.5, podman, python-jwt, python27:2.7, python38:3.8 and python38-devel:3.8, python39:3.9 and python39-devel:3.9, ruby:2.5, ruby:2.7, thunderbird, util-linux, and virt:rhel and virt-devel:rhel),  Debian  (chromium, eog, imagemagick, python-aiohttp, thunderbird, and vim),  Fedora  (asciinema, a...",
-    "link": "https://lwn.net/Articles/1104844/",
-    "date": "Mon, 02 Nov 2026 14:03:45 +0000"
   }
 ]
